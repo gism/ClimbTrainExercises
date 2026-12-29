@@ -8,7 +8,9 @@
 
 ## Look at it
 
-Download the repository (**Code → Download ZIP**), unpack it and double-click `preview/index.html`. It needs no server and no installation.
+**Online:** https://gism.github.io/ClimbTrainExercises/ (once GitHub Pages is on: Settings → Pages → Deploy from a branch → `main`, `/ (root)`).
+
+**On your computer:** download the repository (**Code → Download ZIP**), unpack it and double-click `preview/index.html`. It needs no server and no installation.
 
 ## What is added here
 
@@ -21,6 +23,7 @@ Download the repository (**Code → Download ZIP**), unpack it and double-click 
 
 | Folder | Content |
 | --- | --- |
+| `index.html` | Start page for GitHub Pages. It opens `app/` |
 | `app/` | Player, exercise list and 3D data, to use in an app. See [app/README.md](app/README.md) |
 | `preview/` | The same exercises as a page that opens with a double-click |
 | `tools/hangboard/` | Scripts that build the hangboard animation. See [their README](tools/hangboard/README.md) |
