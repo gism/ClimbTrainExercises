@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+tools/hangboard/out/
+tools/hangboard/talktofit-3d-exercises/
+tools/hangboard/*.stl
+*.xls*
+~$*

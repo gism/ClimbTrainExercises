@@ -1,0 +1,40 @@
+# ClimbTrainExercises
+
+3D animated exercises for climbing training: 355 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
+
+**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the hangboard hang come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
+
+![Hangboard hang: standing, reaching and hanging](docs/hangboard-hang.jpg)
+
+## Look at it
+
+Download the repository (**Code → Download ZIP**), unpack it and double-click `preview/index.html`. It needs no server and no installation.
+
+## What is added here
+
+- The exercises are chosen and grouped for climbers, with levels and a link from each exercise to its animation. Not every exercise has one.
+- A new animation, `hangboard-hang`: stand, reach, hook the fingers in, hang in a half-crimp and come down. It has four mistakes: bent elbows, sunken shoulders, arched lower back and head forward.
+- Lock-offs that pause a pull-up at the top.
+- A list with groups that open and close, search and filter.
+
+## Folders
+
+| Folder | Content |
+| --- | --- |
+| `app/` | Player, exercise list and 3D data, to use in an app. See [app/README.md](app/README.md) |
+| `preview/` | The same exercises as a page that opens with a double-click |
+| `tools/hangboard/` | Scripts that build the hangboard animation. See [their README](tools/hangboard/README.md) |
+
+## Licence
+
+[MIT](LICENSE), like the original project. These parts belong to others, and their licence texts in [app/licenses](app/licenses) have to stay with the files, also inside an app:
+
+| Part | Source | Licence |
+| --- | --- | --- |
+| Player, bodies, animations | [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises), commit `bb23e63` | MIT, © 2026 Mustafa Cihat Aykaş |
+| Gym machines and benches | [gym3d](https://github.com/devteamdrew/gym3d) | MIT, © 2026 devteamdrew |
+| 3D engine inside the player | [three.js](https://github.com/mrdoob/three.js) | MIT |
+
+The shape of the hangboard (`app/data/equipment/hangboard.*`, also inside `preview/`) was made from a separate 3D model and is not covered by the MIT licence above.
+
+The TalktoFit name and logo are not part of the licence. This project is not made or endorsed by TalktoFit.

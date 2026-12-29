@@ -1,0 +1,4 @@
+*.bin binary
+*.jpg binary
+app/exercise-player.js -diff linguist-generated
+preview/files/*.js -diff linguist-generated
