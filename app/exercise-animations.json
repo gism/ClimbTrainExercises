@@ -3837,10 +3837,57 @@
    "groupOrder": 1,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "one-arm-lock-off-overhand",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "The elbow opens and the body sinks",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -3867,10 +3914,57 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "one-arm-lock-off-underhand",
+     "muscles": [
+      {
+       "name": "Biceps",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.6
+      },
+      {
+       "name": "Chest",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "The elbow opens and the body sinks",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -3897,10 +3991,57 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "one-arm-lock-off-neutral",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 1.0
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "The elbow opens and the body sinks",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],

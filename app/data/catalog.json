@@ -7882,5 +7882,155 @@
   "frames": 114,
   "fps": 30,
   "set": "l_pulls"
+ },
+ {
+  "id": "one-arm-lock-off-overhand",
+  "name": "One-Arm Lock-Off, Overhand",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Obliques",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sink",
+    "label": "The elbow opens and the body sinks",
+    "region": "elbows"
+   },
+   {
+    "id": "twist",
+    "label": "Body turns around the arm",
+    "region": "torso"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 390,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "one-arm-lock-off-underhand",
+  "name": "One-Arm Lock-Off, Underhand",
+  "muscles": [
+   {
+    "name": "Biceps",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.9
+   },
+   {
+    "name": "Forearms",
+    "share": 0.7
+   },
+   {
+    "name": "Obliques",
+    "share": 0.7
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.6
+   },
+   {
+    "name": "Chest",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sink",
+    "label": "The elbow opens and the body sinks",
+    "region": "elbows"
+   },
+   {
+    "id": "twist",
+    "label": "Body turns around the arm",
+    "region": "torso"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 390,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "one-arm-lock-off-neutral",
+  "name": "One-Arm Lock-Off, Neutral",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 1.0
+   },
+   {
+    "name": "Forearms",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Obliques",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sink",
+    "label": "The elbow opens and the body sinks",
+    "region": "elbows"
+   },
+   {
+    "id": "twist",
+    "label": "Body turns around the arm",
+    "region": "torso"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 390,
+  "fps": 30,
+  "set": "l_pulls"
  }
 ]
