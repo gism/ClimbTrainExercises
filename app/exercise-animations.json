@@ -3997,12 +3997,12 @@
    "groupOrder": 1,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Shows the pull-up only, without the holds at 45°, 90° and 120°.",
+   "note": "Holds at 45°, 90° and 120° in the elbow, shown for 2 seconds each. In the exercise hold them for 5 seconds.",
    "animations": [
     {
-     "clip": "pull-ups",
+     "clip": "frenchies",
      "muscles": [
       {
        "name": "Lats",
@@ -4014,25 +4014,29 @@
       },
       {
        "name": "Biceps",
-       "share": 0.7
+       "share": 0.8
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
       },
       {
        "name": "Rear Delts",
        "share": 0.4
       },
       {
-       "name": "Forearms",
-       "share": 0.5
+       "name": "Traps",
+       "share": 0.4
       },
       {
-       "name": "Traps",
+       "name": "Core",
        "share": 0.3
       }
      ],
      "mistakes": [
       {
-       "id": "half",
-       "label": "Chin stays below the bar",
+       "id": "sink",
+       "label": "The elbow opens during the hold",
        "region": "elbows"
       },
       {
@@ -4041,9 +4045,9 @@
        "region": "hips"
       },
       {
-       "id": "neck",
-       "label": "Chin reaches for the bar",
-       "region": "neck"
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
       }
      ]
     }
@@ -4464,10 +4468,57 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Holds at 45°, 90° and 120° in the elbow, shown for 2 seconds each. In the exercise hold them for 3 seconds.",
+   "animations": [
+    {
+     "clip": "negative-one-arm-frenchies-overhand",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "The elbow opens during the hold",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -4494,10 +4545,57 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Holds at 45°, 90° and 120° in the elbow, shown for 2 seconds each. In the exercise hold them for 3 seconds.",
+   "animations": [
+    {
+     "clip": "negative-one-arm-frenchies-underhand",
+     "muscles": [
+      {
+       "name": "Biceps",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.6
+      },
+      {
+       "name": "Chest",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "The elbow opens during the hold",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -4523,10 +4621,57 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Holds at 45°, 90° and 120° in the elbow, shown for 2 seconds each. In the exercise hold them for 3 seconds.",
+   "animations": [
+    {
+     "clip": "negative-one-arm-frenchies-neutral",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 1.0
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "The elbow opens during the hold",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
