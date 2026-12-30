@@ -14960,10 +14960,241 @@
    "groupOrder": 2,
    "level": 3,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Five stages, from the easiest to the hardest. The hold is shown for about 2 seconds. In the exercise aim for 8 to 12 seconds.",
+   "animations": [
+    {
+     "clip": "front-lever-tuck",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Triceps",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arch",
+       "label": "Lower back arches and the hips drop",
+       "region": "back"
+      },
+      {
+       "id": "bent",
+       "label": "Arms bend",
+       "region": "elbows"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    },
+    {
+     "clip": "front-lever-advanced-tuck",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Triceps",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arch",
+       "label": "Lower back arches and the hips drop",
+       "region": "back"
+      },
+      {
+       "id": "bent",
+       "label": "Arms bend",
+       "region": "elbows"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    },
+    {
+     "clip": "front-lever-one-leg",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Triceps",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arch",
+       "label": "Lower back arches and the hips drop",
+       "region": "back"
+      },
+      {
+       "id": "bent",
+       "label": "Arms bend",
+       "region": "elbows"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    },
+    {
+     "clip": "front-lever-straddle",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Triceps",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arch",
+       "label": "Lower back arches and the hips drop",
+       "region": "back"
+      },
+      {
+       "id": "bent",
+       "label": "Arms bend",
+       "region": "elbows"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    },
+    {
+     "clip": "front-lever-full",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Triceps",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arch",
+       "label": "Lower back arches and the hips drop",
+       "region": "back"
+      },
+      {
+       "id": "bent",
+       "label": "Arms bend",
+       "region": "elbows"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
