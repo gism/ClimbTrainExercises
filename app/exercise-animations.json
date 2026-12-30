@@ -1845,10 +1845,57 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "typewriter-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Traps",
+       "share": 0.6
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
+      },
+      {
+       "name": "Obliques",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "Chin drops below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "short",
+       "label": "Stopping before the hand",
+       "region": "elbows"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -2701,10 +2748,57 @@
    "groupOrder": 6,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "square-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Traps",
+       "share": 0.6
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "Chin drops below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "short",
+       "label": "Stopping before the hand",
+       "region": "elbows"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -2731,10 +2825,57 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "ring-archer-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Straight arm bends and helps",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Chin stays below the rings",
+       "region": "elbows"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6772,36 +6913,6 @@
    "requirementTags": "Pull-Up bar, Rings, Hangboard",
    "type": "fitness",
    "muscleGroups": "Obliques, Rectus abdominis, Hip flexors, Latissimus dorsi, Forearm flexors"
-  },
-  {
-   "_id": "64b5275a742c2a1d7639c491",
-   "sheetRow": 132,
-   "displayName": "Ring Archer Pull-Up (duplicate)",
-   "aliases": [
-    "Ring Archer Pull-Up",
-    "Ring Archer Pull-Ups",
-    "Side-to-Side Ring Pull-Ups"
-   ],
-   "category": "Pull",
-   "group": "Archer Pull-Up",
-   "groupOrder": 4,
-   "level": 3,
-   "status": "in-app",
-   "animationMatch": "none",
-   "holdFrame": null,
-   "note": "",
-   "animations": [],
-   "sources": [
-    "marc"
-   ],
-   "videoId": null,
-   "tag": "Conditioning, Upper Body",
-   "description": "<p><strong>Neutral grip:</strong> Palms facing each other, aka parallel grip.</p><p><strong>Wide width:</strong> Hold the rings 1.5–2 times wider than shoulder width.</p><p></p><p><strong>Start position:</strong> Start by holding the rings in the above-described grip and arm position. Bring your shoulders down and squeeze your shoulder blades together (scapular depression and retraction). Push your chest out and keep your arms slightly bent and your head in line with your body. Remember to engage your abs and legs, your whole body should be rigid.</p><p></p><p><strong>Exercise Execution:</strong> Suspend yourself, then shift your body towards the left and straighten your right arm. Begin to pull your chest towards the left ring, keeping your right arm straight throughout. Think of doing a “Wide Ring Pull-Up” but with one arm straight while the other does most of the pulling. Lower under control and repeat to the other side; both sides together are one rep.</p><p></p><p><strong>Middle – Advanced Level Exercise:</strong> The goal is to load one arm far more than the other. This is a step up from “Uneven-Grip Pull-Ups” and a precursor to the “One-Arm Pull-Up”. Because of their intensity they can place a lot of stress on the brachioradialis, brachialis and biceps at the end of the move, but they also give your lats a lot of work since they are needed to start the move. On rings the straight arm can rotate, so keep it actively engaged to control the drift.</p><p></p><p><strong>Breathing:</strong> Inhale, start to pull and once you reach the top start exhaling and going down.</p>",
-   "shortDescription": "Grab the rings, palms facing each other at 1.5–2 times shoulder width. Pull with the left while keeping the right hand straight. Repeat with the right side.",
-   "notes": "1 rep: Grab the rings, palms facing each other at 1.5–2 times shoulder width. Pull with the left while keeping the right hand straight. Repeat with the right side.",
-   "requirementTags": "Pull-Up bar, Rings, Hangboard",
-   "type": "fitness",
-   "muscleGroups": "Latissimus dorsi, Brachioradialis, Brachialis, Biceps brachii, Obliques"
   },
   {
    "_id": "64b5275a742c2a1d7639c4aa",

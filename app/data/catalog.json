@@ -7486,5 +7486,155 @@
   "frames": 192,
   "fps": 30,
   "set": "l_pulls"
+ },
+ {
+  "id": "ring-archer-pull-up",
+  "name": "Ring Archer Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Forearms",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Obliques",
+    "share": 0.5
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Straight arm bends and helps",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Chin stays below the rings",
+    "region": "elbows"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "typewriter-pull-up",
+  "name": "Typewriter Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Traps",
+    "share": 0.6
+   },
+   {
+    "name": "Forearms",
+    "share": 0.6
+   },
+   {
+    "name": "Obliques",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sink",
+    "label": "Chin drops below the bar",
+    "region": "elbows"
+   },
+   {
+    "id": "short",
+    "label": "Stopping before the hand",
+    "region": "elbows"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 300,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "square-pull-up",
+  "name": "Square Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Traps",
+    "share": 0.6
+   },
+   {
+    "name": "Forearms",
+    "share": 0.6
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sink",
+    "label": "Chin drops below the bar",
+    "region": "elbows"
+   },
+   {
+    "id": "short",
+    "label": "Stopping before the hand",
+    "region": "elbows"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "l_pulls"
  }
 ]

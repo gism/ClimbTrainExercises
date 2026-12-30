@@ -4,6 +4,7 @@ Sheet1 is Marc's proposal, "To add" are the exercises from the TalktoFit library
 their header, so their order does not matter. Needs openpyxl (pip install openpyxl). Only the texts and ids
 listed below are copied, with the display name, aliases, group and level if the sheet has them. Animations are
 set in app/exercise-animations.json: where the workbook names another one, it is reported and not copied.
+Rows whose display name ends in "(duplicate)" are left out.
 The columns with the names and e-mail addresses of the authors stay out of the site."""
 import hashlib, json, re, shutil, sys
 from pathlib import Path
@@ -27,6 +28,7 @@ def read(sheet):
     for i, r in enumerate(rows[top + 1:], top + 2):
         row = {h: text(c.value) for h, c in zip(head, r) if h}
         if not row.get('name'): continue
+        if row.get('displayname', '').lower().endswith('(duplicate)'): continue      # marked in the workbook as a second copy: not on the site
         links = [c.hyperlink.location or '' for c in r if c.hyperlink] + [str(c.value) for c in r if c.value]
         clips = [m.group(1) for t in links for m in [re.search(r'(?:talktofit-3d-exercises/#|^)([a-z0-9]+(?:-[a-z0-9]+)*)(?:/|$)', t)] if m]
         yield i, row, clips
