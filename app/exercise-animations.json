@@ -1124,10 +1124,57 @@
    "groupOrder": 1,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "one-arm-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -1153,10 +1200,57 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "one-arm-chin-up",
+     "muscles": [
+      {
+       "name": "Biceps",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Forearms",
+       "share": 0.7
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.6
+      },
+      {
+       "name": "Obliques",
+       "share": 0.6
+      },
+      {
+       "name": "Chest",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -2901,10 +2995,53 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "one-arm-neutral-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.6
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -19978,6 +20115,160 @@
    "requirementTags": "Bodyweight",
    "type": "fitness",
    "muscleGroups": "Neck flexors, Rhomboids"
+  },
+  {
+   "_id": null,
+   "sheetRow": 291,
+   "displayName": "Assisted One-Arm Pull-Up",
+   "aliases": [
+    "Band-Assisted One-Arm Pull-Up",
+    "One-Arm Pull-Up with Band",
+    "Assisted OAP"
+   ],
+   "category": "Pull",
+   "group": "One-Arm Pull-Up",
+   "groupOrder": 4,
+   "level": 3,
+   "status": "new",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "",
+   "animations": [
+    {
+     "clip": "assisted-one-arm-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "marc"
+   ],
+   "videoId": null,
+   "tag": "Conditioning, Upper Body, Strength, Pronated Grip, Assisted",
+   "description": "<p><strong>Pronated grip:</strong> Your palm is facing away from your body, aka overhand grip.</p><p></p><p><strong>Start position:</strong> Loop a resistance band over the bar, about 30 cm to the side of your pulling hand. Hold the bar with your left hand in the above-described grip and take the lower end of the band with your right hand, at about head height. Bring your shoulder down and squeeze your shoulder blade towards your spine (scapular depression and retraction). Push your chest out and keep your arm slightly bent and your head in line with your body. Remember to engage your abs and legs, your whole body should be rigid.</p><p></p><p><strong>Exercise Execution:</strong> Suspend yourself and begin to pull your chest towards the bar with your left arm. At the same time pull down on the band with your right hand, only as much as you need to keep moving. The band is stretched the most at the bottom, so it helps you most in the hardest part. Your goal is to lift your chin over the bar. When you reach the final position, do not “hunch up” or “cave in” towards the bar, instead keep your chest out and the shoulder back. Lower under control and repeat with the right arm; both sides together are one repetition.</p><p></p><p><strong>Middle – Advanced Level Exercise:</strong> A step between the “Archer Pull-Up” and the “One-Arm Pull-Up”. To make it harder, use a lighter band or hold it higher, and let the free hand do less. Resist the rotation that the single-arm load creates. Check the band for damage before each session, because it is stretched close to your face.</p><p></p><p><strong>Breathing:</strong> Inhale, start to pull and once you reach the top start exhaling and going down.</p>",
+   "shortDescription": "1 rep: Hold the bar with the left hand, palm facing away, and a band looped over the bar with the right. Pull up with the left while the right hand pulls down on the band to help. Repeat on the other side.",
+   "notes": "1 rep: Hold the bar with the left hand, palm facing away, and a band looped over the bar with the right. Pull up with the left while the right hand pulls down on the band to help. Repeat on the other side.",
+   "requirementTags": "Pull-Up bar, Resistance Band",
+   "type": "fitness",
+   "muscleGroups": "Latissimus dorsi, Teres major, Biceps brachii, Forearm flexors, Obliques"
+  },
+  {
+   "_id": null,
+   "sheetRow": 292,
+   "displayName": "Weighted One-Arm Pull-Up",
+   "aliases": [
+    "One-Arm Pull-Up with Weight",
+    "One-Arm Weighted Pull-Up",
+    "Weighted OAP"
+   ],
+   "category": "Pull",
+   "group": "One-Arm Pull-Up",
+   "groupOrder": 5,
+   "level": 3,
+   "status": "new",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "",
+   "animations": [
+    {
+     "clip": "weighted-one-arm-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 1.0
+      },
+      {
+       "name": "Forearms",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "twist",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "marc"
+   ],
+   "videoId": null,
+   "tag": "Conditioning, Upper Body, Strength, Pronated Grip, Weighted",
+   "description": "<p><strong>Pronated grip:</strong> Your palm is facing away from your body, aka overhand grip.</p><p></p><p><strong>Start position:</strong> Hold a dumbbell in your right hand, with the arm hanging next to your body. Hold the bar with your left hand in the above-described grip. Use a box to reach the bar, so that you do not have to jump with the weight. Bring your shoulder down and squeeze your shoulder blade towards your spine (scapular depression and retraction). Push your chest out and keep your arm slightly bent and your head in line with your body. Remember to engage your abs and legs, your whole body should be rigid.</p><p></p><p><strong>Exercise Execution:</strong> Suspend yourself and begin to pull your chest towards the bar with your left arm. Keep the arm with the weight long and still, without swinging it to gain momentum. Your goal is to lift your chin over the bar. When you reach the final position, do not “hunch up” or “cave in” towards the bar, instead keep your chest out and the shoulder back. Lower under control, step back onto the box and repeat with the right arm; both sides together are one repetition.</p><p></p><p><strong>Middle – Advanced Level Exercise:</strong> A maximal exercise for climbers who can already do several clean “One-Arm Pull-Ups”: you lift more than your own body weight with one arm. Start with a very light weight and add it in small steps. The load on the elbow, shoulder and fingers is very high, so do few repetitions, rest long and stop at any sign of elbow or shoulder pain.</p><p></p><p><strong>Breathing:</strong> Inhale, start to pull and once you reach the top start exhaling and going down.</p>",
+   "shortDescription": "1 rep: Hold the bar with the left hand, palm facing away, and a dumbbell with the right. Pull up until your chin is over the bar, keeping the weight still. Repeat on the other side.",
+   "notes": "1 rep: Hold the bar with the left hand, palm facing away, and a dumbbell with the right. Pull up until your chin is over the bar, keeping the weight still. Repeat on the other side.",
+   "requirementTags": "Pull-Up bar, Dumbbells",
+   "type": "fitness",
+   "muscleGroups": "Latissimus dorsi, Teres major, Biceps brachii, Forearm flexors, Obliques"
   }
  ],
  "workbook": "climbasics_20261230.xlsm"

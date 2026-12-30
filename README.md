@@ -1,8 +1,8 @@
 # ClimbTrainExercises
 
-3D animated exercises for climbing training: 354 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
+3D animated exercises for climbing training: 356 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
 
-**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the hangboard hang, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups and the five pull-ups of the archer group come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
+**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the hangboard hang, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups the five pull-ups of the archer group and the five one-arm pull-ups come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
 
 ![Hangboard hang: standing, reaching and hanging](docs/hangboard-hang.jpg)
 
@@ -21,6 +21,7 @@
 - New animations `uneven-grip-pull-up` and `uneven-grip-chin-up`: one hand on each of two bars, 30 cm apart in height and set off like an overhang.
 - New animation `uneven-grip-neutral-pull-up`: two bars from front to back, one next to each shoulder and 30 cm apart in height, with the palms facing each other.
 - New animations `archer-pull-up` and `archer-chin-up`: pull to one hand while the other arm stays straight, then to the other side. `ring-archer-pull-up` does the same on rings, `typewriter-pull-up` travels along the bar with the chin over it, and `square-pull-up` goes up on one side and down on the other.
+- New animations `one-arm-pull-up`, `one-arm-chin-up` and `one-arm-neutral-pull-up`, `assisted-one-arm-pull-up` with a band for the free hand, and `weighted-one-arm-pull-up` with a dumbbell in it.
 - A second, less muscular man and woman (**Neutral body** under the animation). They use the same skeleton, so every animation works with them.
 - Lock-offs that pause a pull-up at the top.
 - A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
@@ -39,6 +40,7 @@
 | `tools/uneven/` | Script that builds the three uneven-grip animations |
 | `tools/soft-body/` | Script that builds the neutral man and woman from the MakeHuman base mesh |
 | `tools/archer/` | Script that builds the archer, ring archer, typewriter and square pull-ups |
+| `tools/one-arm/` | Script that builds the five one-arm pull-ups |
 | `tools/hangboard/` | Scripts that build the hangboard animation. See [their README](tools/hangboard/README.md) |
 
 ## Licence
