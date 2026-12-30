@@ -6994,5 +6994,101 @@
   "frames": 378,
   "fps": 30,
   "set": "climbasics"
+ },
+ {
+  "id": "close-grip-pull-up",
+  "name": "Close-Grip Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Forearms",
+    "share": 0.8
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.3
+   },
+   {
+    "name": "Traps",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Chin stays below the bar",
+    "region": "elbows"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "Chin reaches for the bar",
+    "region": "neck"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "close-grip-chin-up",
+  "name": "Close-Grip Chin-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 1.0
+   },
+   {
+    "name": "Forearms",
+    "share": 0.6
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.6
+   },
+   {
+    "name": "Chest",
+    "share": 0.2
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Chin stays below the bar",
+    "region": "elbows"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "Chin reaches for the bar",
+    "region": "neck"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "l_pulls"
  }
 ]

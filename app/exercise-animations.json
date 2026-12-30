@@ -398,32 +398,32 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Shoulder-width grip, not close.",
+   "note": "",
    "animations": [
     {
-     "clip": "pull-ups",
+     "clip": "close-grip-pull-up",
      "muscles": [
       {
        "name": "Lats",
        "share": 1.0
       },
       {
-       "name": "Upper Back",
+       "name": "Forearms",
        "share": 0.8
       },
       {
        "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
        "share": 0.7
       },
       {
        "name": "Rear Delts",
-       "share": 0.4
-      },
-      {
-       "name": "Forearms",
-       "share": 0.5
+       "share": 0.3
       },
       {
        "name": "Traps",
@@ -474,28 +474,28 @@
    "groupOrder": 3,
    "level": 1,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Shoulder-width grip, not close.",
+   "note": "",
    "animations": [
     {
-     "clip": "chin-ups",
+     "clip": "close-grip-chin-up",
      "muscles": [
       {
        "name": "Lats",
-       "share": 1.0
-      },
-      {
-       "name": "Biceps",
        "share": 0.9
       },
       {
-       "name": "Upper Back",
-       "share": 0.7
+       "name": "Biceps",
+       "share": 1.0
       },
       {
        "name": "Forearms",
-       "share": 0.5
+       "share": 0.6
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.6
       },
       {
        "name": "Chest",
