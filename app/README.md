@@ -11,6 +11,7 @@ In this folder, run `npx serve` and open the address it shows. Opening `index.ht
 | File | Use |
 | --- | --- |
 | `exercise-animations.json` | One entry per exercise: `_id`, display name, group, level and its animations |
+| `page.js`, `page.css` | The list, filters and texts of `index.html`. `preview/` has a copy, made by `tools/workbook/update.py` |
 | `climbasics-player.js` | `loadExercises`, `createPlayer` and `show` |
 | `exercise-player.js` | The TalktoFit web player with three.js included |
 | `player-source/` | The same player in TypeScript, if you bundle it yourself (needs `three`) |
@@ -32,8 +33,11 @@ Call `player.dispose()` when the screen closes.
 ## Fields to know
 
 - `animationMatch`: `exact`, `close` (same movement, but the grip or equipment differs), `related` (an example only) or `none`. Show `note` for `close` and `related`, or users may copy the wrong grip.
+- The list marks `close` and `related` as **3D?** in orange: available, but to be reviewed. After a review, set `animationMatch` to `exact`, or to `none` with empty `animations`.
 - `holdFrame`: pause here. Used for the lock-offs. `show` does it for you.
 - `hold`: first and last frame of the hang, for clips that also show the way in and out. Use `showMistake` instead of `player.compare`, so that a mistake stays in this part.
+- `videoId`: YouTube id, or `null`. `sources`: `marc` (Sheet1) or `talktofit` (To add).
+- `tag`, `description`, `shortDescription`, `notes`, `requirementTags`, `type`, `muscleGroups`: as in the workbook. `description` and `notes` can hold HTML.
 - `_id` is `null` for exercises that are not in your database yet. Fill it in after the import.
 
 ## iPhone and Android

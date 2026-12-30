@@ -17,7 +17,8 @@
 - The exercises are chosen and grouped for climbers, with levels and a link from each exercise to its animation. Not every exercise has one.
 - A new animation, `hangboard-hang`: stand, reach, hook the fingers in, hang in a half-crimp and come down. It has four mistakes: bent elbows, sunken shoulders, arched lower back and head forward.
 - Lock-offs that pause a pull-up at the top.
-- A list with groups that open and close, search and filter.
+- A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
+- The texts of each exercise, read from the exercise workbook.
 
 ## Folders
 
@@ -26,6 +27,7 @@
 | `index.html` | Start page for GitHub Pages. It opens `app/` |
 | `app/` | Player, exercise list and 3D data, to use in an app. See [app/README.md](app/README.md) |
 | `preview/` | The same exercises as a page that opens with a double-click |
+| `tools/workbook/` | `python3 tools/workbook/update.py <climbasics.xlsm>` reads the workbook into `app/` and `preview/` |
 | `tools/hangboard/` | Scripts that build the hangboard animation. See [their README](tools/hangboard/README.md) |
 
 ## Licence

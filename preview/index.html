@@ -1,16 +1,28 @@
-<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Climbasics exercises</title>
-<style>
-:root{--ink:#1d2730;--mute:#5d6b77;--line:#dbe1e6;--bg:#f4f6f8;--card:#fff;--on:#b8372c}
-[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,sans-serif;color:var(--ink);background:var(--bg);display:grid;grid-template-columns:380px 1fr;height:100vh}
-aside{overflow:auto;background:var(--card);border-right:1px solid var(--line);padding:16px}h1{font-size:20px;margin:0 0 12px}
-input,select{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px;background:#fff;margin-bottom:8px;color:inherit}
-h2{margin:0;border-top:1px solid var(--line)}h2 button{display:flex;align-items:center;gap:10px;width:100%;padding:10px 8px;border:0;background:none;font:inherit;font-size:14px;font-weight:600;text-align:left;color:inherit;cursor:pointer;border-radius:6px}h2 button:hover:enabled{background:var(--bg)}h2 button:disabled{cursor:default}h2 button::before{content:'';flex:none;width:7px;height:7px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(-45deg)}h2 button[aria-expanded=true]::before{transform:rotate(45deg)}h2 button:disabled::before{display:none}h2 small{display:block;color:var(--mute);font-weight:400}h2 .n{margin-left:auto;color:var(--mute);font-weight:400}h2 .has{color:var(--on)}.in{padding:0 0 10px 17px}#all{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px;background:#fff;color:inherit;cursor:pointer;margin-bottom:8px}#empty{color:var(--mute);padding:8px}
-.ex{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;border:0;background:none;font:inherit;padding:6px 8px;border-radius:6px;cursor:pointer;color:inherit}.ex:hover{background:var(--bg)}.ex[aria-current=true]{background:#fbe9e7;color:var(--on)}.ex span{color:var(--mute);font-size:12px;white-space:nowrap;align-self:center}
-main{display:flex;flex-direction:column;padding:20px;min-width:0}main h3{margin:0;font-size:24px}#meta,#note{color:var(--mute);margin:2px 0}
-#stage{flex:1;min-height:280px;position:relative}canvas{position:absolute;inset:0;width:100%;height:100%}#none{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute)}
-.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.bar button{font:inherit;padding:7px 12px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;color:inherit}.bar button[aria-pressed=true]{border-color:var(--on);color:var(--on)}
-@media(max-width:800px){body{grid-template-columns:1fr;height:auto}aside{height:45vh}main{height:80vh}}
-</style>
-<aside><h1>Climbasics exercises</h1><input id="q" type="search" placeholder="Search name or alias" aria-label="Search"><select id="s" aria-label="Show"><option value="">All exercises</option><option value="in-app">In the app now</option><option value="new">New in Sheet1</option><option value="proposed">Proposed from TalktoFit</option></select><button id="all" type="button">Expand all groups</button><div id="list"></div></aside>
-<main><h3 id="name"></h3><p id="meta"></p><p id="note"></p><div id="stage"><canvas id="c"></canvas><div id="none" hidden>No animation for this exercise</div></div><div class="bar" id="clips"></div><div class="bar" id="ctl"></div></main>
-<script src="files/exercises.js"></script><script src="files/app.js"></script></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Climbasics exercises in 3D</title>
+<meta name="description" content="3D animated exercises for climbing training, grouped, with common mistakes to compare.">
+<link rel="stylesheet" href="files/page.css">
+</head>
+<body>
+<aside>
+<h1>Climbasics exercises</h1>
+<input id="q" type="search" placeholder="Search name or alias" aria-label="Search">
+<table id="filters"><caption>Tick Yes or No. An exercise has to match every filter you tick.</caption>
+<thead><tr><th scope="col">Filter</th><th scope="col">Yes</th><th scope="col">No</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="total"><span id="total" role="status"></span><button id="clear" type="button" hidden>Clear filters</button></div>
+<button id="all" type="button">Expand all groups</button>
+<div id="list"></div>
+<footer><p id="source"></p>Based on <a href="https://github.com/cihataykas/talktofit-3d-exercises">talktofit-3d-exercises</a> by Mustafa Cihat Aykaş. <a href="https://github.com/gism/ClimbTrainExercises">Source and licences</a></footer>
+</aside>
+<main>
+<h3 id="name"></h3><p id="meta"></p><div id="flags"></div><p id="note"></p>
+<div id="stage"><canvas id="c"></canvas><div id="none" hidden></div></div>
+<div class="bar" id="clips"></div><div class="bar" id="ctl"></div>
+<dl id="text"></dl>
+</main>
+<script src="files/exercises.js"></script><script src="files/page.js"></script><script src="files/app.js"></script>
+</body>
+</html>
