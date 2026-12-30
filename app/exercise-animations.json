@@ -7048,20 +7048,20 @@
    "groupOrder": 1,
    "level": 1,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Heels on the floor, not on a box.",
+   "note": "",
    "animations": [
     {
-     "clip": "suspension-inverted-row",
+     "clip": "ring-row",
      "muscles": [
       {
-       "name": "Upper Back",
+       "name": "Lats",
        "share": 1.0
       },
       {
-       "name": "Lats",
-       "share": 0.8
+       "name": "Upper Back",
+       "share": 0.9
       },
       {
        "name": "Rear Delts",
@@ -7072,8 +7072,12 @@
        "share": 0.6
       },
       {
-       "name": "Core",
+       "name": "Traps",
        "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.4
       }
      ],
      "mistakes": [
@@ -7084,8 +7088,8 @@
       },
       {
        "id": "half",
-       "label": "Elbows stop too early",
-       "region": "elbows"
+       "label": "The chest stays low",
+       "region": "chest"
       },
       {
        "id": "shrug",
@@ -7120,32 +7124,36 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Elbows closer in; heels on the floor.",
+   "note": "",
    "animations": [
     {
-     "clip": "suspension-inverted-row",
+     "clip": "wide-ring-row",
      "muscles": [
       {
-       "name": "Upper Back",
+       "name": "Rear Delts",
        "share": 1.0
       },
       {
-       "name": "Lats",
-       "share": 0.8
+       "name": "Upper Back",
+       "share": 0.9
       },
       {
-       "name": "Rear Delts",
+       "name": "Lats",
        "share": 0.7
       },
       {
-       "name": "Biceps",
+       "name": "Traps",
        "share": 0.6
       },
       {
+       "name": "Biceps",
+       "share": 0.4
+      },
+      {
        "name": "Core",
-       "share": 0.5
+       "share": 0.4
       }
      ],
      "mistakes": [
@@ -7156,8 +7164,8 @@
       },
       {
        "id": "half",
-       "label": "Elbows stop too early",
-       "region": "elbows"
+       "label": "The chest stays low",
+       "region": "chest"
       },
       {
        "id": "shrug",
@@ -7192,10 +7200,57 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "ring-archer-row",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.9
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.8
+      },
+      {
+       "name": "Biceps",
+       "share": 0.6
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Straight arm bends and helps",
+       "region": "elbows"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "The chest stays low",
+       "region": "chest"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -7221,10 +7276,61 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "ring-archer-row-arm-in",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.9
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.8
+      },
+      {
+       "name": "Biceps",
+       "share": 0.6
+      },
+      {
+       "name": "Triceps",
+       "share": 0.4
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Straight arm bends and helps",
+       "region": "elbows"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "The chest stays low",
+       "region": "chest"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -7250,39 +7356,48 @@
    "groupOrder": 6,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Standing and leaning back, not horizontal.",
+   "note": "Shown with the left arm. Do the other side too.",
    "animations": [
     {
-     "clip": "suspension-single-arm-row",
+     "clip": "one-arm-ring-row",
      "muscles": [
       {
-       "name": "Upper Back",
+       "name": "Lats",
        "share": 1.0
       },
       {
-       "name": "Lats",
+       "name": "Upper Back",
        "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
       },
       {
        "name": "Rear Delts",
        "share": 0.6
       },
       {
-       "name": "Biceps",
+       "name": "Forearms",
        "share": 0.6
       },
       {
        "name": "Core",
-       "share": 0.4
-      },
-      {
-       "name": "Obliques",
-       "share": 0.4
+       "share": 0.6
       }
      ],
      "mistakes": [
+      {
+       "id": "roll",
+       "label": "Body rolls to one side",
+       "region": "torso"
+      },
       {
        "id": "sag",
        "label": "Hips sag",
@@ -7290,13 +7405,8 @@
       },
       {
        "id": "half",
-       "label": "Elbows stop too early",
-       "region": "elbows"
-      },
-      {
-       "id": "shrug",
-       "label": "Shoulders creep up to the ears",
-       "region": "shoulders"
+       "label": "The chest stays low",
+       "region": "chest"
       }
      ]
     }
@@ -7970,10 +8080,61 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "ring-archer-row-arm-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.9
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.8
+      },
+      {
+       "name": "Biceps",
+       "share": 0.6
+      },
+      {
+       "name": "Traps",
+       "share": 0.6
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Straight arm bends and helps",
+       "region": "elbows"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "The chest stays low",
+       "region": "chest"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],

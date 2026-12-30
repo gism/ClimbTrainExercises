@@ -8724,5 +8724,317 @@
   "frames": 708,
   "fps": 30,
   "set": "l_pulls"
+ },
+ {
+  "id": "ring-row",
+  "name": "Ring Row",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.7
+   },
+   {
+    "name": "Biceps",
+    "share": 0.6
+   },
+   {
+    "name": "Traps",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "The chest stays low",
+    "region": "chest"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "wide-ring-row",
+  "name": "Wide Ring Row",
+  "muscles": [
+   {
+    "name": "Rear Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Lats",
+    "share": 0.7
+   },
+   {
+    "name": "Traps",
+    "share": 0.6
+   },
+   {
+    "name": "Biceps",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "The chest stays low",
+    "region": "chest"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "ring-archer-row",
+  "name": "Ring Archer Row",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Biceps",
+    "share": 0.6
+   },
+   {
+    "name": "Obliques",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Straight arm bends and helps",
+    "region": "elbows"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "The chest stays low",
+    "region": "chest"
+   }
+  ],
+  "frames": 228,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "ring-archer-row-arm-in",
+  "name": "Ring Archer Row, Arm In",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Biceps",
+    "share": 0.6
+   },
+   {
+    "name": "Triceps",
+    "share": 0.4
+   },
+   {
+    "name": "Obliques",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Straight arm bends and helps",
+    "region": "elbows"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "The chest stays low",
+    "region": "chest"
+   }
+  ],
+  "frames": 228,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "ring-archer-row-arm-up",
+  "name": "Ring Archer Row, Arm Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Biceps",
+    "share": 0.6
+   },
+   {
+    "name": "Traps",
+    "share": 0.6
+   },
+   {
+    "name": "Obliques",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Straight arm bends and helps",
+    "region": "elbows"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "The chest stays low",
+    "region": "chest"
+   }
+  ],
+  "frames": 228,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "one-arm-ring-row",
+  "name": "One-Arm Ring Row",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Obliques",
+    "share": 0.7
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Forearms",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "roll",
+    "label": "Body rolls to one side",
+    "region": "torso"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "The chest stays low",
+    "region": "chest"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "l_pulls"
  }
 ]
