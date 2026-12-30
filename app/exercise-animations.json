@@ -2449,10 +2449,61 @@
    "groupOrder": 1,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "uneven-grip-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.4
+      },
+      {
+       "name": "Obliques",
+       "share": 0.4
+      },
+      {
+       "name": "Traps",
+       "share": 0.3
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      },
+      {
+       "id": "neck",
+       "label": "Chin reaches for the bar",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -2480,10 +2531,57 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "uneven-grip-chin-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
+      },
+      {
+       "name": "Obliques",
+       "share": 0.4
+      },
+      {
+       "name": "Chest",
+       "share": 0.2
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      },
+      {
+       "id": "neck",
+       "label": "Chin reaches for the bar",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
