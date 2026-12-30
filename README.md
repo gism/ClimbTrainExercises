@@ -2,7 +2,7 @@
 
 3D animated exercises for climbing training: 356 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
 
-**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the hangboard hang, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups the five pull-ups of the archer group the five one-arm pull-ups the three one-arm lock-offs and the seven power pull-ups come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
+**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the hangboard hang, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups, the five pull-ups of the archer group, the five one-arm pull-ups, the three one-arm lock-offs, the seven power pull-ups, the wide-grip chin-up, the towel pull-up and the climbing wall lock-off come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
 
 ![Hangboard hang: standing, reaching and hanging](docs/hangboard-hang.jpg)
 
@@ -24,6 +24,7 @@
 - New animations `one-arm-pull-up`, `one-arm-chin-up` and `one-arm-neutral-pull-up`, `assisted-one-arm-pull-up` with a band for the free hand, and `weighted-one-arm-pull-up` with a dumbbell in it.
 - New animations `one-arm-lock-off-overhand`, `-underhand` and `-neutral`: up with both hands, over to one hand, let go with the other and hold, on both sides.
 - New animations of the power pull-ups: `explosive-pull-up`, three with a clap or a tap in the air, and three that switch grip or width. The body flies while the hands are off the bar, at 80% of the real speed. They use bodies whose hands can open (`body-grip-open-*`).
+- New animations `wide-grip-chin-up`, `towel-pull-up` (one towel over the bar) and `climbing-wall-lock-off` (an overhanging wall with holds). The lock-offs on a bar, on rings and on a towel show their pull-up paused at the top.
 - A second, less muscular man and woman (**Neutral body** under the animation). They use the same skeleton, so every animation works with them.
 - Lock-offs that pause a pull-up at the top.
 - A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
@@ -45,6 +46,7 @@
 | `tools/one-arm/` | Script that builds the five one-arm pull-ups |
 | `tools/one-arm-lock-off/` | Script that builds the three one-arm lock-offs |
 | `tools/power/` | Scripts that build the power pull-ups and the hands that open |
+| `tools/lock-offs/` | Script that builds the wide-grip chin-up, the towel pull-up and the climbing wall lock-off |
 | `tools/hangboard/` | Scripts that build the hangboard animation. See [their README](tools/hangboard/README.md) |
 
 ## Licence

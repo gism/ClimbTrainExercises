@@ -133,10 +133,10 @@ def add(name):
 def opened(path, K, rigs):
     """Adds the two joints that open the hands to a finished clip."""
     raw = path.read_bytes(); start = struct.unpack('<I', raw[4:8])[0]; h = json.loads(raw[8:start]); parts = {k: raw[start + o:start + o + n] for k, (o, n) in h.pop('layout').items()}
-    amount = np.array([k['open'] for k in K] + [K[0]['open']]); name = h['rig'].replace('body-grip-', 'body-grip-open-'); header = json.loads((rigs / f'{name}.json').read_text()); J = header['joints']; n = len(J) - 2
+    amount = {s: np.array([k.get('open' + s, k.get('open')) for k in [*K, K[0]]]) for s in 'LR'}; name = h['rig'].replace('body-grip-', 'body-grip-open-'); header = json.loads((rigs / f'{name}.json').read_text()); J = header['joints']; n = len(J) - 2
     for mode in set(h['paths'].values()):
-        A = np.frombuffer(parts[mode], '<f4').reshape(-1, n, 3, 4); o = np.interp(np.linspace(0, 1, len(A)), np.linspace(0, 1, len(amount)), amount); B = np.zeros((len(A), n + 2, 3, 4), '<f4'); B[:, :n] = A
-        for i, s in enumerate('LR'): B[:, n + i, :, :3] = A[:, J.index('grip' + s), :, :3] * np.maximum(o, 1e-3)[:, None, None]
+        A = np.frombuffer(parts[mode], '<f4').reshape(-1, n, 3, 4); B = np.zeros((len(A), n + 2, 3, 4), '<f4'); B[:, :n] = A
+        for i, s in enumerate('LR'): o = np.interp(np.linspace(0, 1, len(A)), np.linspace(0, 1, len(amount[s])), amount[s]); B[:, n + i, :, :3] = A[:, J.index('grip' + s), :, :3] * np.maximum(o, 1e-3)[:, None, None]
         parts[mode] = B.tobytes()
     h['rig'] = name; h['rigHash'] = hashlib.sha256((rigs / f'{name}.bin').read_bytes()).hexdigest(); layout, out = {}, b''
     for k, x in parts.items(): layout[k] = [len(out), len(x)]; out += x + b'\0' * (-len(x) % 4)

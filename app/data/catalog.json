@@ -8370,5 +8370,155 @@
   "frames": 618,
   "fps": 48,
   "set": "l_pulls"
+ },
+ {
+  "id": "wide-grip-chin-up",
+  "name": "Wide-Grip Chin-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Forearms",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Chin stays below the bar",
+    "region": "elbows"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "towel-pull-up",
+  "name": "Towel Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Chin stays below the hands",
+    "region": "elbows"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "l_pulls"
+ },
+ {
+  "id": "climbing-wall-lock-off",
+  "name": "Climbing Wall Lock-Off",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Forearms",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.8
+   },
+   {
+    "name": "Obliques",
+    "share": 0.7
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sink",
+    "label": "The elbow opens and the body sinks",
+    "region": "elbows"
+   },
+   {
+    "id": "hips",
+    "label": "Hips hang away from the wall",
+    "region": "hips"
+   },
+   {
+    "id": "turn",
+    "label": "Body swings open like a door",
+    "region": "torso"
+   }
+  ],
+  "frames": 390,
+  "fps": 30,
+  "set": "l_pulls"
  }
 ]

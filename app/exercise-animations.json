@@ -622,12 +622,12 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Shoulder-width grip, not wide.",
+   "note": "",
    "animations": [
     {
-     "clip": "chin-ups",
+     "clip": "wide-grip-chin-up",
      "muscles": [
       {
        "name": "Lats",
@@ -642,12 +642,16 @@
        "share": 0.7
       },
       {
+       "name": "Rear Delts",
+       "share": 0.5
+      },
+      {
        "name": "Forearms",
        "share": 0.5
       },
       {
-       "name": "Chest",
-       "share": 0.2
+       "name": "Core",
+       "share": 0.3
       }
      ],
      "mistakes": [
@@ -662,9 +666,9 @@
        "region": "hips"
       },
       {
-       "id": "neck",
-       "label": "Chin reaches for the bar",
-       "region": "neck"
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
       }
      ]
     }
@@ -843,15 +847,19 @@
    "groupOrder": 8,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On a bar, not a towel.",
+   "note": "",
    "animations": [
     {
-     "clip": "neutral-grip-pull-up",
+     "clip": "towel-pull-up",
      "muscles": [
       {
        "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Forearms",
        "share": 1.0
       },
       {
@@ -860,17 +868,21 @@
       },
       {
        "name": "Upper Back",
-       "share": 0.8
+       "share": 0.7
       },
       {
-       "name": "Forearms",
-       "share": 0.6
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Core",
+       "share": 0.4
       }
      ],
      "mistakes": [
       {
        "id": "half",
-       "label": "Chin stays below the bar",
+       "label": "Chin stays below the hands",
        "region": "elbows"
       },
       {
@@ -879,9 +891,9 @@
        "region": "hips"
       },
       {
-       "id": "neck",
-       "label": "Chin reaches for the bar",
-       "region": "neck"
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
       }
      ]
     }
@@ -1426,32 +1438,32 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": 50,
-   "note": "Paused at the top. Hands at shoulder width, not close.",
+   "note": "Paused at the top.",
    "animations": [
     {
-     "clip": "pull-ups",
+     "clip": "close-grip-pull-up",
      "muscles": [
       {
        "name": "Lats",
        "share": 1.0
       },
       {
-       "name": "Upper Back",
+       "name": "Forearms",
        "share": 0.8
       },
       {
        "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
        "share": 0.7
       },
       {
        "name": "Rear Delts",
-       "share": 0.4
-      },
-      {
-       "name": "Forearms",
-       "share": 0.5
+       "share": 0.3
       },
       {
        "name": "Traps",
@@ -1502,28 +1514,28 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": 50,
-   "note": "Paused at the top. Hands at shoulder width, not close.",
+   "note": "Paused at the top.",
    "animations": [
     {
-     "clip": "chin-ups",
+     "clip": "close-grip-chin-up",
      "muscles": [
       {
        "name": "Lats",
-       "share": 1.0
-      },
-      {
-       "name": "Biceps",
        "share": 0.9
       },
       {
-       "name": "Upper Back",
-       "share": 0.7
+       "name": "Biceps",
+       "share": 1.0
       },
       {
        "name": "Forearms",
-       "share": 0.5
+       "share": 0.6
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.6
       },
       {
        "name": "Chest",
@@ -1650,12 +1662,12 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": 50,
-   "note": "Paused at the top. Hands at shoulder width, not wide.",
+   "note": "Paused at the top.",
    "animations": [
     {
-     "clip": "chin-ups",
+     "clip": "wide-grip-chin-up",
      "muscles": [
       {
        "name": "Lats",
@@ -1670,12 +1682,16 @@
        "share": 0.7
       },
       {
+       "name": "Rear Delts",
+       "share": 0.5
+      },
+      {
        "name": "Forearms",
        "share": 0.5
       },
       {
-       "name": "Chest",
-       "share": 0.2
+       "name": "Core",
+       "share": 0.3
       }
      ],
      "mistakes": [
@@ -1690,9 +1706,9 @@
        "region": "hips"
       },
       {
-       "id": "neck",
-       "label": "Chin reaches for the bar",
-       "region": "neck"
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
       }
      ]
     }
@@ -1870,15 +1886,19 @@
    "groupOrder": 8,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": 50,
-   "note": "Paused at the top. On parallel handles, not a towel.",
+   "note": "Paused at the top.",
    "animations": [
     {
-     "clip": "neutral-grip-pull-up",
+     "clip": "towel-pull-up",
      "muscles": [
       {
        "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Forearms",
        "share": 1.0
       },
       {
@@ -1887,17 +1907,21 @@
       },
       {
        "name": "Upper Back",
-       "share": 0.8
+       "share": 0.7
       },
       {
-       "name": "Forearms",
-       "share": 0.6
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Core",
+       "share": 0.4
       }
      ],
      "mistakes": [
       {
        "id": "half",
-       "label": "Chin stays below the bar",
+       "label": "Chin stays below the hands",
        "region": "elbows"
       },
       {
@@ -1906,9 +1930,9 @@
        "region": "hips"
       },
       {
-       "id": "neck",
-       "label": "Chin reaches for the bar",
-       "region": "neck"
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
       }
      ]
     }
@@ -3898,10 +3922,57 @@
    "groupOrder": 12,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "climbing-wall-lock-off",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.8
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "The elbow opens and the body sinks",
+       "region": "elbows"
+      },
+      {
+       "id": "hips",
+       "label": "Hips hang away from the wall",
+       "region": "hips"
+      },
+      {
+       "id": "turn",
+       "label": "Body swings open like a door",
+       "region": "torso"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -4077,10 +4148,61 @@
    "groupOrder": 11,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
-   "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "animationMatch": "exact",
+   "holdFrame": 50,
+   "note": "Paused at the top.",
+   "animations": [
+    {
+     "clip": "uneven-grip-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.4
+      },
+      {
+       "name": "Obliques",
+       "share": 0.4
+      },
+      {
+       "name": "Traps",
+       "share": 0.3
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      },
+      {
+       "id": "neck",
+       "label": "Chin reaches for the bar",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
