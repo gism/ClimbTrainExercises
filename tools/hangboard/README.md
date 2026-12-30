@@ -18,8 +18,13 @@ Copy `clips`, `rigs` and `equipment` from `out` into `app/data`.
 | --- | --- |
 | `hand.py` | Bends the open hand into a half-crimp on the edge |
 | `hang.py` | Positions, mistakes, movement, support frame and camera |
+| `grips.py` | The other grips: a body with finger joints, and the hang with the hands on the other holds or on pinch blocks. It starts from the finished `hangboard-hang` in `APP` and needs no STL |
 | `skinpy.py` | Moves the skin with the joints, joins shoulders and hands, smooths the wrist |
 | `board.py` | Turns the STL into equipment for the player |
 | `arm.py`, `clip.py`, `rig.py`, `paths.py` | Read the original files |
+
+```sh
+APP=../../app/data python grips.py    # after hang.py; add the neutral bodies with tools/soft-body
+```
 
 The pocket position in `hang.py` (`PX`, `LIP`, `FLOOR`) fits this board only.

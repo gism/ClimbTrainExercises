@@ -2114,12 +2114,12 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "related",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The body position is right, but the hand shows a half-crimp, not: open hand.",
+   "note": "",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "hangboard-hang-open-hand",
      "muscles": [
       {
        "name": "Forearms",
@@ -2149,11 +2149,6 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
@@ -2188,12 +2183,12 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "related",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The body position is right, but the hand shows a half-crimp, not: front three fingers.",
+   "note": "",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "hangboard-hang-front-three",
      "muscles": [
       {
        "name": "Forearms",
@@ -2223,11 +2218,6 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
@@ -2262,12 +2252,12 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "related",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The body position is right, but the hand shows a half-crimp, not: back three fingers.",
+   "note": "",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "hangboard-hang-back-three",
      "muscles": [
       {
        "name": "Forearms",
@@ -2297,11 +2287,6 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
@@ -2336,12 +2321,12 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "related",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The body position is right, but the hand shows a half-crimp, not: front two fingers.",
+   "note": "",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "hangboard-hang-front-two",
      "muscles": [
       {
        "name": "Forearms",
@@ -2371,11 +2356,6 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
@@ -2410,12 +2390,12 @@
    "groupOrder": 6,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "related",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The body position is right, but the hand shows a half-crimp, not: middle two fingers.",
+   "note": "",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "hangboard-hang-middle-two",
      "muscles": [
       {
        "name": "Forearms",
@@ -2445,11 +2425,6 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
@@ -2484,12 +2459,12 @@
    "groupOrder": 7,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "related",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The body position is right, but the hand shows a half-crimp, not: back two fingers.",
+   "note": "",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "hangboard-hang-back-two",
      "muscles": [
       {
        "name": "Forearms",
@@ -2519,11 +2494,6 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
@@ -4698,12 +4668,12 @@
    "groupOrder": 8,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "related",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The body position is right, but the hand shows a half-crimp, not: sloper.",
+   "note": "",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "hangboard-hang-sloper",
      "muscles": [
       {
        "name": "Forearms",
@@ -4733,11 +4703,6 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
@@ -4772,10 +4737,49 @@
    "groupOrder": 9,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Shown on pinch blocks under a beam.",
+   "animations": [
+    {
+     "clip": "hangboard-hang-wide-pinch",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.4
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.3
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "elbows",
+       "label": "Elbows bend too much",
+       "region": "elbows"
+      },
+      {
+       "id": "shoulders",
+       "label": "Shoulders sink up to the ears",
+       "region": "shoulders"
+      },
+      {
+       "id": "back",
+       "label": "Lower back arches",
+       "region": "back"
+      }
+     ],
+     "hold": [
+      120,
+      281
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -4802,10 +4806,49 @@
    "groupOrder": 10,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Shown on pinch blocks under a beam.",
+   "animations": [
+    {
+     "clip": "hangboard-hang-narrow-pinch",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.4
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.3
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "elbows",
+       "label": "Elbows bend too much",
+       "region": "elbows"
+      },
+      {
+       "id": "shoulders",
+       "label": "Shoulders sink up to the ears",
+       "region": "shoulders"
+      },
+      {
+       "id": "back",
+       "label": "Lower back arches",
+       "region": "back"
+      }
+     ],
+     "hold": [
+      120,
+      281
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],

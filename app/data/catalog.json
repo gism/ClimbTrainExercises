@@ -9286,5 +9286,347 @@
   "frames": 252,
   "fps": 30,
   "set": "l_pulls"
+ },
+ {
+  "id": "hangboard-hang-open-hand",
+  "name": "Hangboard Hang, Open Hand",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "climbasics"
+ },
+ {
+  "id": "hangboard-hang-front-three",
+  "name": "Hangboard Hang, Front Three",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "climbasics"
+ },
+ {
+  "id": "hangboard-hang-back-three",
+  "name": "Hangboard Hang, Back Three",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "climbasics"
+ },
+ {
+  "id": "hangboard-hang-front-two",
+  "name": "Hangboard Hang, Front Two",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "climbasics"
+ },
+ {
+  "id": "hangboard-hang-middle-two",
+  "name": "Hangboard Hang, Middle Two",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "climbasics"
+ },
+ {
+  "id": "hangboard-hang-back-two",
+  "name": "Hangboard Hang, Back Two",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "climbasics"
+ },
+ {
+  "id": "hangboard-hang-sloper",
+  "name": "Hangboard Hang, Sloper",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "climbasics"
+ },
+ {
+  "id": "hangboard-hang-wide-pinch",
+  "name": "Hang on Wide Pinches",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "climbasics"
+ },
+ {
+  "id": "hangboard-hang-narrow-pinch",
+  "name": "Hang on Narrow Pinches",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "climbasics"
  }
 ]
