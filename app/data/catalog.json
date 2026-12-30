@@ -8032,5 +8032,343 @@
   "frames": 390,
   "fps": 30,
   "set": "l_pulls"
+ },
+ {
+  "id": "explosive-pull-up",
+  "name": "Explosive Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.5
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "low",
+    "label": "The pull stops too low",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 144,
+  "fps": 48,
+  "set": "l_pulls"
+ },
+ {
+  "id": "over-the-bar-clapping-pull-up",
+  "name": "Over-the-Bar Clapping Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.6
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the bar with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 108,
+  "fps": 48,
+  "set": "l_pulls"
+ },
+ {
+  "id": "stomach-tap-pull-up",
+  "name": "Stomach-Tap Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.6
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the bar with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 106,
+  "fps": 48,
+  "set": "l_pulls"
+ },
+ {
+  "id": "behind-the-back-clapping-pull-up",
+  "name": "Behind-the-Back Clapping Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.6
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the bar with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 104,
+  "fps": 48,
+  "set": "l_pulls"
+ },
+ {
+  "id": "switch-grip-pull-up",
+  "name": "Switch-Grip Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Forearms",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Traps",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the bar with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 204,
+  "fps": 48,
+  "set": "l_pulls"
+ },
+ {
+  "id": "switch-width-pull-up",
+  "name": "Switch-Width Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Biceps",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the bar with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 414,
+  "fps": 48,
+  "set": "l_pulls"
+ },
+ {
+  "id": "switch-grip-and-width-pull-up",
+  "name": "Switch-Grip and Width Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Forearms",
+    "share": 0.8
+   },
+   {
+    "name": "Traps",
+    "share": 0.6
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the bar with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 618,
+  "fps": 48,
+  "set": "l_pulls"
  }
 ]

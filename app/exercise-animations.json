@@ -1277,53 +1277,53 @@
    "groupOrder": 1,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Normal speed, not explosive.",
+   "note": "",
    "animations": [
     {
-     "clip": "pull-ups",
+     "clip": "explosive-pull-up",
      "muscles": [
       {
        "name": "Lats",
        "share": 1.0
       },
       {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
        "name": "Upper Back",
        "share": 0.8
       },
       {
-       "name": "Biceps",
+       "name": "Traps",
        "share": 0.7
-      },
-      {
-       "name": "Rear Delts",
-       "share": 0.4
       },
       {
        "name": "Forearms",
        "share": 0.5
       },
       {
-       "name": "Traps",
-       "share": 0.3
+       "name": "Rear Delts",
+       "share": 0.4
       }
      ],
      "mistakes": [
       {
-       "id": "half",
-       "label": "Chin stays below the bar",
+       "id": "low",
+       "label": "The pull stops too low",
        "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
       },
       {
        "id": "kick",
        "label": "Legs kick to help",
        "region": "hips"
-      },
-      {
-       "id": "neck",
-       "label": "Chin reaches for the bar",
-       "region": "neck"
       }
      ]
     }
@@ -3142,10 +3142,57 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "over-the-bar-clapping-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the bar with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -3171,10 +3218,57 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "stomach-tap-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
+      },
+      {
+       "name": "Side Delts",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the bar with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -3200,10 +3294,57 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "behind-the-back-clapping-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the bar with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -3229,10 +3370,53 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "switch-grip-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Traps",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the bar with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -3258,10 +3442,53 @@
    "groupOrder": 6,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "switch-width-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Biceps",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the bar with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -3287,10 +3514,53 @@
    "groupOrder": 7,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "switch-grip-and-width-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Traps",
+       "share": 0.6
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.6
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the bar with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
