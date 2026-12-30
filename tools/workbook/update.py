@@ -5,7 +5,7 @@ their header, so their order does not matter. Needs openpyxl (pip install openpy
 listed below are copied, with the display name, aliases, group and level if the sheet has them. Animations are
 set in app/exercise-animations.json: where the workbook names another one, it is reported and not copied.
 The columns with the names and e-mail addresses of the authors stay out of the site."""
-import json, re, shutil, sys
+import hashlib, json, re, shutil, sys
 from pathlib import Path
 import openpyxl
 
@@ -108,7 +108,13 @@ def main(path):
     start = old.index(mark) + len(mark); _, end = json.JSONDecoder().raw_decode(old[start:])
     script.write_text(old[:start] + out + old[start + end:])
     for name in ('page.js', 'page.css'): shutil.copy(APP / name, PREVIEW / 'files' / name)
+    # A version after each file name: browsers that keep an old copy load the new one.
     page = (APP / 'index.html').read_text()
+    for name in ('page.css', 'page.js', 'climbasics-player.js'):
+        version = hashlib.sha256((APP / name).read_bytes()).hexdigest()[:8]
+        page = re.sub(rf'{re.escape(name)}(\?v=\w+)?(?=["\'])', f'{name}?v={version}', page)
+    (APP / 'index.html').write_text(page)
+    page = re.sub(r'\?v=\w+', '', page)
     a, b = page.index('<script src="page.js">'), page.index('</body>')
     page = page[:a] + '<script src="files/exercises.js"></script><script src="files/page.js"></script><script src="files/app.js"></script>\n' + page[b:]
     (PREVIEW / 'index.html').write_text(page.replace('href="page.css"', 'href="files/page.css"'))

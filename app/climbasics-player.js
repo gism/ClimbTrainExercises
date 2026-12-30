@@ -2,7 +2,7 @@
 import { ExercisePlayer } from './exercise-player.js'
 
 export async function loadExercises(url = './exercise-animations.json') {
-  const { groups, exercises, workbook } = await (await fetch(url)).json()
+  const { groups, exercises, workbook } = await (await fetch(url, { cache: 'no-cache' })).json() // always the newest list
   return { groups, exercises, workbook, byId: new Map(exercises.filter((e) => e._id).map((e) => [e._id, e])) }
 }
 
