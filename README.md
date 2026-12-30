@@ -20,6 +20,7 @@
 - New animations on gymnastics rings: `ring-pull-up`, `wide-ring-pull-up` and `close-ring-pull-up`, also used for the ring lock-offs.
 - New animations `uneven-grip-pull-up` and `uneven-grip-chin-up`: one hand on each of two bars, 30 cm apart in height and set off like an overhang.
 - New animation `uneven-grip-neutral-pull-up`: two bars from front to back, one next to each shoulder and 30 cm apart in height, with the palms facing each other.
+- A second, less muscular man and woman (**Neutral body** under the animation). They use the same skeleton, so every animation works with them.
 - Lock-offs that pause a pull-up at the top.
 - A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
 - The texts of each exercise, read from the exercise workbook.
@@ -35,6 +36,7 @@
 | `tools/close-grip/` | Script that builds the two close-grip animations |
 | `tools/rings/` | Script that builds the ring animations, also from a ring in a `.glb` file |
 | `tools/uneven/` | Script that builds the three uneven-grip animations |
+| `tools/soft-body/` | Script that builds the neutral man and woman from the MakeHuman base mesh |
 | `tools/hangboard/` | Scripts that build the hangboard animation. See [their README](tools/hangboard/README.md) |
 
 ## Licence
@@ -44,6 +46,7 @@
 | Part | Source | Licence |
 | --- | --- | --- |
 | Player, bodies, animations | [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises), commit `bb23e63` | MIT, © 2026 Mustafa Cihat Aykaş |
+| Shape of the neutral bodies (`app/data/rigs/soft-*`) | [MakeHuman / MPFB](https://github.com/makehumancommunity/mpfb2) base mesh and targets, laid over the bodies above; hands, feet and heads are from those | CC0 (shape), MIT (the rest) |
 | Gym machines and benches | [gym3d](https://github.com/devteamdrew/gym3d) | MIT, © 2026 devteamdrew |
 | 3D engine inside the player | [three.js](https://github.com/mrdoob/three.js) | MIT |
 

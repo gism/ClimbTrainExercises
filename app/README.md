@@ -28,6 +28,8 @@ const player = createPlayer(canvas)              // { data: 'https://your-server
 await show(player, byId.get(exercise._id), 'female')
 ```
 
+`setBody(player, 'neutral')` before `show` changes to the less muscular man and woman, `setBody(player, 'muscular')` changes back.
+
 Call `player.dispose()` when the screen closes.
 
 ## Fields to know
@@ -46,4 +48,4 @@ The repo has a Swift package (iOS 18 or newer) and an Android player (Android 12
 
 ## Licence
 
-The players, clips and bodies are MIT (TalktoFit), the gym machines MIT (gym3d), three.js MIT. Put the texts in `licenses/` on the licence page of your app. The TalktoFit name and logo are not included in the licence.
+The players, clips and bodies are MIT (TalktoFit), the gym machines MIT (gym3d), three.js MIT. The shape of the neutral bodies comes from MakeHuman (CC0, no credit needed). Put the texts in `licenses/` on the licence page of your app. The TalktoFit name and logo are not included in the licence.

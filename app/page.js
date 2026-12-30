@@ -1,5 +1,5 @@
 // The exercise list, the filters and the texts. Used by app/index.html and preview/index.html.
-window.startPage = async ({ loadExercises, createPlayer, show, showMistake }) => {
+window.startPage = async ({ loadExercises, createPlayer, show, showMistake, setBody }) => {
   const $ = (i) => document.getElementById(i), LEVEL = ['', 'Beginner', 'Intermediate', 'Advanced']
   const el = (tag, text, className) => { const n = document.createElement(tag); if (text != null) n.textContent = text; if (className) n.className = className; return n }
   // The animation shows another grip or equipment, or only a related exercise: somebody has to review it.
@@ -18,7 +18,7 @@ window.startPage = async ({ loadExercises, createPlayer, show, showMistake }) =>
   const { groups, exercises, workbook } = await loadExercises()
   let player = null, problem = ''
   try { player = createPlayer($('c')) } catch (error) { problem = 'This browser cannot show 3D: ' + error.message }
-  let now, sex = 'male', which = 0, mistake = null
+  let now, sex = 'male', shape = 'muscular', which = 0, mistake = null
   const ticks = Object.fromEntries(FILTERS.map((f) => [f.id, { yes: false, no: false }])), opened = new Set()
 
   // Yes and No both ticked, or neither: the filter is off. All filters together have to match.
@@ -115,7 +115,7 @@ window.startPage = async ({ loadExercises, createPlayer, show, showMistake }) =>
   function bars() {
     const a = now.animations[which]; $('clips').replaceChildren(); $('ctl').replaceChildren(); if (!a || !player) return
     if (now.animations.length > 1) now.animations.forEach((x, i) => $('clips').append(btn(x.clip.replaceAll('-', ' '), i === which, () => { which = i; open(now) })))
-    $('ctl').append(btn(sex === 'male' ? 'Show female body' : 'Show male body', null, () => { sex = sex === 'male' ? 'female' : 'male'; open(now) }))
+    $('ctl').append(btn(sex === 'male' ? 'Show female body' : 'Show male body', null, () => { sex = sex === 'male' ? 'female' : 'male'; open(now) }), btn('Neutral body', shape === 'neutral', () => { shape = shape === 'neutral' ? 'muscular' : 'neutral'; setBody(player, shape); open(now) }))
     if (now.holdFrame != null) return
     $('ctl').append(btn(player.playing ? 'Pause' : 'Play', null, () => { player.playing ? player.pause() : player.play(); bars() }), btn('Half speed', player.speed < 1, () => { player.speed = player.speed < 1 ? 1 : 0.5; bars() }))
     if (now.animationMatch === 'related') return

@@ -32,6 +32,18 @@ export function showMistake(player, animation, mistake) {
   player.compare(mistake)
 }
 
+// Two shapes of the man and the woman: 'muscular' shows every muscle, 'neutral' is a plain, less muscular body.
+// Both move with the same clips. Call it before `show`; it changes the body from the next `show` on.
+const PLAIN = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAAFElEQVR42mN88+YNAwwwMSAB3BwAi0wCzCXuH0IAAAAASUVORK5CYII='
+export function setBody(player, shape) {
+  const library = player.library, original = (library.original ??= { rig: library.rig, skin: library.skin })
+  const neutral = shape === 'neutral'
+  library.rig = neutral ? (name) => original.rig.call(library, 'soft-' + name) : original.rig
+  library.skin = neutral ? () => PLAIN : original.skin
+  for (const texture of player.skins.values()) texture.then((t) => t.dispose(), () => {})
+  player.skins.clear()
+}
+
 // `which` picks one of several clips. Returns false if the exercise has none.
 export async function show(player, exercise, sex = 'male', which = 0) {
   const animation = exercise.animations[which]
