@@ -3826,11 +3826,13 @@
   {
    "_id": "647f2e61c7c203eaefbca122",
    "sheetRow": 56,
-   "displayName": "One-Arm Lock-Off, Overhand",
+   "displayName": "One-Arm Lock-Off, Overhand (Pronated)",
    "aliases": [
     "One-Arm Lock-Off",
     "One-Arm Pull-Up Lock-Off",
-    "One-Arm Isometric Pull-Up"
+    "One-Arm Isometric Pull-Up",
+    "One-Arm Lock-Off Overhand",
+    "Pronated One-Arm Lock-Off"
    ],
    "category": "Pull",
    "group": "One-Arm Lock-Off",
@@ -3892,10 +3894,10 @@
     "marc"
    ],
    "videoId": null,
-   "tag": "Conditioning, Upper Body, Strength, Pronated Grip",
-   "description": "<p><strong>Pronated grip:</strong> Your palms are facing away from your body, aka overhand grip. </p><p></p><p><strong>Start position:</strong> Start by holding the bar in the above-described grip and arm position. Bring your shoulders down and squeeze your shoulder blades together (scapular depression and retraction). Push your chest out and keep your arms slightly bent and your head in line with your body. Remember to engage your abs and legs, your whole body should be rigid. </p><p></p><p><strong>Exercise Execution:</strong> Suspend yourself and begin to pull your chest towards the bar. Not only should your hands be pulling down but also inwards (imagine you want to bend the bar), this will help recruit all the agonist muscles. Transfer your body weight towards your left hand, let go of the right hand and lock-off with your shoulder engaged down (scapula depressed and retracted) your chest out, try to keep the lock off above 45°. </p><p></p><p><strong>Advanced Level Exercise:</strong> This is quite a maximal exercise and might be difficult to perform. The closer your locking-off arm is to your whole body the easier the exercise will feel. When you reach the final position, do not try to “hunch up” or “cave in” towards the bar, instead keep your chest out and the shoulders back. This variation will heavily rely on your latissimus dorsi. The biceps, brachialis, traps, and core muscles will also be recruited. If it’s too hard or painful you may change the lock-off angle to 90° or 120°.</p>",
-   "shortDescription": "Grab the bar, palms facing away. Pull-up and lock-off with the left hand while you let go of the other. Keep your whole body tight. Repeat with the right.",
-   "notes": "1 rep: Grab the bar, palms facing away. Pull-up and lock-off with the left hand while you let go of the other. Keep your whole body tight. Repeat with the right.",
+   "tag": "Conditioning, Upper Body, Strength, Pronated Grip, Overhand Grip",
+   "description": "<p><strong>Pronated grip:</strong> Your palms are facing away from your body. Pronated grip and overhand grip are the same thing. </p><p></p><p><strong>Start position:</strong> Start by holding the bar in the above-described grip and arm position. Bring your shoulders down and squeeze your shoulder blades together (scapular depression and retraction). Push your chest out and keep your arms slightly bent and your head in line with your body. Remember to engage your abs and legs, your whole body should be rigid. </p><p></p><p><strong>Exercise Execution:</strong> Suspend yourself and begin to pull your chest towards the bar. Not only should your hands be pulling down but also inwards (imagine you want to bend the bar), this will help recruit all the agonist muscles. Transfer your body weight towards your left hand, let go of the right hand and lock-off with your shoulder engaged down (scapula depressed and retracted) your chest out, try to keep the lock off above 45°. </p><p></p><p><strong>Advanced Level Exercise:</strong> This is quite a maximal exercise and might be difficult to perform. The closer your locking-off arm is to your whole body the easier the exercise will feel. When you reach the final position, do not try to “hunch up” or “cave in” towards the bar, instead keep your chest out and the shoulders back. This variation will heavily rely on your latissimus dorsi. The biceps, brachialis, traps, and core muscles will also be recruited. If it’s too hard or painful you may change the lock-off angle to 90° or 120°.</p>",
+   "shortDescription": "Grab the bar, palms facing away (overhand = pronated grip). Pull-up and lock-off with the left hand while you let go of the other. Keep your whole body tight. Repeat with the right.",
+   "notes": "1 rep: Grab the bar, palms facing away (overhand = pronated grip). Pull-up and lock-off with the left hand while you let go of the other. Keep your whole body tight. Repeat with the right.",
    "requirementTags": "Pull-Up bar, Rings, Hangboard",
    "type": "fitness",
    "muscleGroups": "Latissimus dorsi, Teres major, Biceps brachii, Obliques, Core"
@@ -3903,11 +3905,13 @@
   {
    "_id": "647f2e61c7c203eaefbca125",
    "sheetRow": 57,
-   "displayName": "One-Arm Lock-Off, Underhand",
+   "displayName": "One-Arm Lock-Off, Underhand (Supinated)",
    "aliases": [
     "One-Arm Lock-Off",
     "One-Arm Chin-Up Lock-Off",
-    "One-Arm Isometric Pull-Up"
+    "One-Arm Isometric Pull-Up",
+    "One-Arm Lock-Off Underhand",
+    "Supinated One-Arm Lock-Off"
    ],
    "category": "Pull",
    "group": "One-Arm Lock-Off",
@@ -3969,10 +3973,10 @@
     "marc"
    ],
    "videoId": null,
-   "tag": "Conditioning, Upper Body, Strength, Supinated Grip",
-   "description": "<p><strong>Supinated grip:</strong> Your palms are facing toward your body, aka underhand grip. </p><p></p><p><strong>Start position:</strong> Start by holding the bar in the above-described grip and arm position. Bring your shoulders down and squeeze your shoulder blades together (scapular depression and retraction). Push your chest out and keep your arms slightly bent and your head in line with your body. Remember to engage your abs and legs, your whole body should be rigid. </p><p></p><p><strong>Exercise Execution:</strong> Suspend yourself and begin to pull your chest towards the bar. Not only should your hands be pulling down but also inwards (imagine you want to bend the bar), this will help recruit all the agonist muscles. Transfer your body weight towards your left hand, let go of the right hand and lock-off with your shoulder engaged down (scapula depressed and retracted) your chest out, try to keep the lock off above 45°. </p><p></p><p><strong>Advanced Level Exercise:</strong> This is quite a maximal exercise and might be difficult to perform. The closer your locking-off arm is to your whole body the easier the exercise will feel. When you reach the final position, do not try to “hunch up” or “cave in” towards the bar, instead keep your chest out and the shoulders back. Because of the grip position, the biceps will do most of the work. The latissimus dorsi, brachialis, traps and core muscles will also be recruited. If it’s too hard or painful you may change the lock-off angle to 90° or 120°.</p>",
-   "shortDescription": "1 rep: Grab the bar, palms facing inwards. Pull-up and lock-off with the left hand while you let go of the other. Keep your whole body tight. Repeat with the right.",
-   "notes": "1 rep: Grab the bar, palms facing inwards. Pull-up and lock-off with the left hand while you let go of the other. Keep your whole body tight. Repeat with the right.",
+   "tag": "Conditioning, Upper Body, Strength, Supinated Grip, Underhand Grip",
+   "description": "<p><strong>Supinated grip:</strong> Your palms are facing toward your body. Supinated grip and underhand grip are the same thing. </p><p></p><p><strong>Start position:</strong> Start by holding the bar in the above-described grip and arm position. Bring your shoulders down and squeeze your shoulder blades together (scapular depression and retraction). Push your chest out and keep your arms slightly bent and your head in line with your body. Remember to engage your abs and legs, your whole body should be rigid. </p><p></p><p><strong>Exercise Execution:</strong> Suspend yourself and begin to pull your chest towards the bar. Not only should your hands be pulling down but also inwards (imagine you want to bend the bar), this will help recruit all the agonist muscles. Transfer your body weight towards your left hand, let go of the right hand and lock-off with your shoulder engaged down (scapula depressed and retracted) your chest out, try to keep the lock off above 45°. </p><p></p><p><strong>Advanced Level Exercise:</strong> This is quite a maximal exercise and might be difficult to perform. The closer your locking-off arm is to your whole body the easier the exercise will feel. When you reach the final position, do not try to “hunch up” or “cave in” towards the bar, instead keep your chest out and the shoulders back. Because of the grip position, the biceps will do most of the work. The latissimus dorsi, brachialis, traps and core muscles will also be recruited. If it’s too hard or painful you may change the lock-off angle to 90° or 120°.</p>",
+   "shortDescription": "1 rep: Grab the bar, palms facing you (underhand = supinated grip). Pull-up and lock-off with the left hand while you let go of the other. Keep your whole body tight. Repeat with the right.",
+   "notes": "1 rep: Grab the bar, palms facing you (underhand = supinated grip). Pull-up and lock-off with the left hand while you let go of the other. Keep your whole body tight. Repeat with the right.",
    "requirementTags": "Pull-Up bar, Rings, Hangboard",
    "type": "fitness",
    "muscleGroups": "Biceps brachii, Pectoralis major, Latissimus dorsi, Obliques, Core"
@@ -4046,10 +4050,10 @@
     "marc"
    ],
    "videoId": null,
-   "tag": "Conditioning, Upper Body, Strength, Neutral Grip",
-   "description": "<p><strong>Neutral grip:</strong> Palms facing each other, aka parallel grip. </p><p></p><p><strong>Start position:</strong> Start by holding the bar in the above-described grip and arm position. Bring your shoulders down and squeeze your shoulder blades together (scapular depression and retraction). Push your chest out and keep your arms slightly bent and your head in line with your body. Remember to engage your abs and legs, your whole body should be rigid. </p><p></p><p><strong>Exercise Execution:</strong> Suspend yourself and begin to pull your chest towards the bar. Not only should your hands be pulling down but also inwards (imagine you want to bend the bar), this will help recruit all the agonist muscles. Transfer your body weight towards your left hand, let go of the right hand and lock-off with your shoulder engaged down (scapula depressed and retracted) your chest out, try to keep the lock off above 45°. </p><p></p><p><strong>Advanced Level Exercise:</strong> This is quite a maximal exercise and might be difficult to perform. The closer your locking-off arm is to your whole body the easier the exercise will feel. When you reach the final position, do not try to “hunch up” or “cave in” towards the bar, instead keep your chest out and the shoulders back. Because of the grip position, the biceps and latissimus dorsi will do most of the work. The brachialis, traps and core muscles will also be recruited. If it’s too hard or painful you may change the lock-off angle to 90° or 120°.</p>",
-   "shortDescription": "Pull-up with both hands and then lock-off with the left hand in neutral grip while you let go of the other. Keep your whole body tight. Repeat with the right.",
-   "notes": "Pull-up with both hands and then lock-off with the left hand in neutral grip while you let go of the other. Keep your whole body tight. Repeat with the right.",
+   "tag": "Conditioning, Upper Body, Strength, Neutral Grip, Parallel Grip",
+   "description": "<p><strong>Neutral grip:</strong> Palms facing each other, aka parallel grip. It is halfway between pronated (overhand) and supinated (underhand). </p><p></p><p><strong>Start position:</strong> Start by holding the bar in the above-described grip and arm position. Bring your shoulders down and squeeze your shoulder blades together (scapular depression and retraction). Push your chest out and keep your arms slightly bent and your head in line with your body. Remember to engage your abs and legs, your whole body should be rigid. </p><p></p><p><strong>Exercise Execution:</strong> Suspend yourself and begin to pull your chest towards the bar. Not only should your hands be pulling down but also inwards (imagine you want to bend the bar), this will help recruit all the agonist muscles. Transfer your body weight towards your left hand, let go of the right hand and lock-off with your shoulder engaged down (scapula depressed and retracted) your chest out, try to keep the lock off above 45°. </p><p></p><p><strong>Advanced Level Exercise:</strong> This is quite a maximal exercise and might be difficult to perform. The closer your locking-off arm is to your whole body the easier the exercise will feel. When you reach the final position, do not try to “hunch up” or “cave in” towards the bar, instead keep your chest out and the shoulders back. Because of the grip position, the biceps and latissimus dorsi will do most of the work. The brachialis, traps and core muscles will also be recruited. If it’s too hard or painful you may change the lock-off angle to 90° or 120°.</p>",
+   "shortDescription": "Pull-up with both hands and then lock-off with the left hand in neutral grip (palms facing each other) while you let go of the other. Keep your whole body tight. Repeat with the right.",
+   "notes": "Pull-up with both hands and then lock-off with the left hand in neutral grip (palms facing each other) while you let go of the other. Keep your whole body tight. Repeat with the right.",
    "requirementTags": "Pull-Up bar, Rings, Hangboard",
    "type": "fitness",
    "muscleGroups": "Latissimus dorsi, Brachialis, Biceps brachii, Obliques, Core"
