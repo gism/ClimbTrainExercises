@@ -1,4 +1,4 @@
-"""Builds the clip ring-pull-up: a neutral-grip pull-up on two gymnastics rings.
+"""Builds the clips ring-pull-up, wide-ring-pull-up and close-ring-pull-up: neutral-grip pull-ups on gymnastics rings.
 
     TALKTOFIT=/path/to/talktofit-3d-exercises OUT=out [RING=/path/to/ring.glb] python3 tools/rings/build.py
 
@@ -53,13 +53,30 @@ def rings(g):
     g.beam([-.78, TOP, p[2]], [.78, TOP, p[2]], .07)
 
 
+def hands(ex, sex):
+    """The free space between the hands, and how far they slide sideways. Both in cm."""
+    b, _, _ = build.body(ex['rig'], sex); Ms, Ws, _ = build.solve(b, ex, ex['spec'], 51)
+    right = b.rig.weight.argmax(1) == b.rig.joints.index('gripR')
+    gap = [200 * b.rig.pose(M)[right][:, 0].min() for M in Ms]; at = [100 * w['gripR'][0] for w in Ws]
+    return f'gap {min(gap):.1f}..{max(gap):.1f} slide {max(at) - min(at):.1f}'
+
+
+# gw: half of the distance between the hands, as a share of the body height. top: where the rings are at
+# the top, up and forward from the shoulders.
+GRIPS = {'Ring Pull-Up': ('la bi.8 ub.8 fa.6 rd.3', {}, {}),
+         'Wide Ring Pull-Up': ('la ub.9 bi.6 rd.5 fa.5 tp.3', dict(gw=.200, el=(1, -.8, 0)), {}),
+         'Close Ring Pull-Up': ('la bi.9 fa.7 ub.7 rd.3', dict(gw=.036, top=dict(bar=(.045, .235), lean=-17)), dict(female=dict(gw=.028),
+             male=dict(low=dict(bar=(.75, .06), lean=-6), top=dict(bar=(.045, .26), lean=-19))))}
+
+
 def main():
     out = Path(os.environ.get('OUT', 'out')).resolve()
     for d in ('clips', 'equipment'): (out / d).mkdir(parents=True, exist_ok=True)
     build.DATA = out
-    how = {**pulls.NEUT, 'gear': rings}
-    pulls.pullup('Ring Pull-Up', 'la bi.8 ub.8 fa.6 rd.3', **how); lib.ALL[-1]['set'] = 'l_pulls'
-    for sex in ('male', 'female'): print(build.build((len(lib.ALL) - 1, sex)))
+    for name, (muscles, how, own) in GRIPS.items():
+        for sex in ('male', 'female'):
+            pulls.pullup(name, muscles, **{**pulls.NEUT, 'gear': rings, **how, **own.get(sex, {})}); lib.ALL[-1]['set'] = 'l_pulls'
+            print(build.build((len(lib.ALL) - 1, sex)), hands(lib.ALL[-1], sex))
 
 
 if __name__ == '__main__': main()

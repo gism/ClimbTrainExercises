@@ -767,28 +767,36 @@
    "groupOrder": 7,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On a bar, not rings, and not wide.",
+   "note": "",
    "animations": [
     {
-     "clip": "neutral-grip-pull-up",
+     "clip": "wide-ring-pull-up",
      "muscles": [
       {
        "name": "Lats",
        "share": 1.0
       },
       {
-       "name": "Biceps",
-       "share": 0.8
+       "name": "Upper Back",
+       "share": 0.9
       },
       {
-       "name": "Upper Back",
-       "share": 0.8
+       "name": "Biceps",
+       "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.5
       },
       {
        "name": "Forearms",
-       "share": 0.6
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.3
       }
      ],
      "mistakes": [
@@ -1527,12 +1535,12 @@
    "groupOrder": 6,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": 50,
-   "note": "Paused at the top. On parallel handles, not rings.",
+   "note": "Paused at the top.",
    "animations": [
     {
-     "clip": "neutral-grip-pull-up",
+     "clip": "ring-pull-up",
      "muscles": [
       {
        "name": "Lats",
@@ -1549,6 +1557,10 @@
       {
        "name": "Forearms",
        "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.3
       }
      ],
      "mistakes": [
@@ -1595,28 +1607,36 @@
    "groupOrder": 7,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": 50,
-   "note": "Paused at the top. Parallel handles at shoulder width, not wide rings.",
+   "note": "Paused at the top.",
    "animations": [
     {
-     "clip": "neutral-grip-pull-up",
+     "clip": "wide-ring-pull-up",
      "muscles": [
       {
        "name": "Lats",
        "share": 1.0
       },
       {
-       "name": "Biceps",
-       "share": 0.8
+       "name": "Upper Back",
+       "share": 0.9
       },
       {
-       "name": "Upper Back",
-       "share": 0.8
+       "name": "Biceps",
+       "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.5
       },
       {
        "name": "Forearms",
-       "share": 0.6
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.3
       }
      ],
      "mistakes": [
@@ -2355,12 +2375,12 @@
    "groupOrder": 10,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On a bar, not rings, and not close.",
+   "note": "",
    "animations": [
     {
-     "clip": "neutral-grip-pull-up",
+     "clip": "close-ring-pull-up",
      "muscles": [
       {
        "name": "Lats",
@@ -2368,15 +2388,19 @@
       },
       {
        "name": "Biceps",
-       "share": 0.8
-      },
-      {
-       "name": "Upper Back",
-       "share": 0.8
+       "share": 0.9
       },
       {
        "name": "Forearms",
-       "share": 0.6
+       "share": 0.7
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.3
       }
      ],
      "mistakes": [
@@ -3060,12 +3084,12 @@
    "groupOrder": 10,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": 50,
-   "note": "Paused at the top. Parallel handles, hands further apart.",
+   "note": "Paused at the top.",
    "animations": [
     {
-     "clip": "neutral-grip-pull-up",
+     "clip": "close-ring-pull-up",
      "muscles": [
       {
        "name": "Lats",
@@ -3073,15 +3097,19 @@
       },
       {
        "name": "Biceps",
-       "share": 0.8
-      },
-      {
-       "name": "Upper Back",
-       "share": 0.8
+       "share": 0.9
       },
       {
        "name": "Forearms",
-       "share": 0.6
+       "share": 0.7
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.3
       }
      ],
      "mistakes": [
