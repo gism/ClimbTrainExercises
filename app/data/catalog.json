@@ -7090,5 +7090,51 @@
   "frames": 102,
   "fps": 30,
   "set": "l_pulls"
+ },
+ {
+  "id": "ring-pull-up",
+  "name": "Ring Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Forearms",
+    "share": 0.6
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Chin stays below the bar",
+    "region": "elbows"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "Chin reaches for the bar",
+    "region": "neck"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "l_pulls"
  }
 ]

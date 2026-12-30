@@ -2,7 +2,7 @@
 
 3D animated exercises for climbing training: 355 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
 
-**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the hangboard hang and the two close-grip pull-ups come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
+**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the hangboard hang, the two close-grip pull-ups and the ring pull-up come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
 
 ![Hangboard hang: standing, reaching and hanging](docs/hangboard-hang.jpg)
 
@@ -17,6 +17,7 @@
 - The exercises are chosen and grouped for climbers, with levels and a link from each exercise to its animation. Not every exercise has one.
 - A new animation, `hangboard-hang`: stand, reach, hook the fingers in, hang in a half-crimp and come down. It has four mistakes: bent elbows, sunken shoulders, arched lower back and head forward.
 - New animations `close-grip-pull-up` and `close-grip-chin-up`: the hands almost touch on the bar.
+- A new animation `ring-pull-up`, on gymnastics rings.
 - Lock-offs that pause a pull-up at the top.
 - A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
 - The texts of each exercise, read from the exercise workbook.
@@ -30,6 +31,7 @@
 | `preview/` | The same exercises as a page that opens with a double-click |
 | `tools/workbook/` | `python3 tools/workbook/update.py <climbasics.xlsm>` reads the workbook into `app/` and `preview/` |
 | `tools/close-grip/` | Script that builds the two close-grip animations |
+| `tools/rings/` | Script that builds the ring animation, also from a ring in a `.glb` file |
 | `tools/hangboard/` | Scripts that build the hangboard animation. See [their README](tools/hangboard/README.md) |
 
 ## Licence

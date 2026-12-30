@@ -695,12 +695,12 @@
    "groupOrder": 6,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On a bar, not rings.",
+   "note": "",
    "animations": [
     {
-     "clip": "neutral-grip-pull-up",
+     "clip": "ring-pull-up",
      "muscles": [
       {
        "name": "Lats",
@@ -717,6 +717,10 @@
       {
        "name": "Forearms",
        "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.3
       }
      ],
      "mistakes": [
