@@ -2,7 +2,7 @@
 
 3D animated exercises for climbing training: 355 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
 
-**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the hangboard hang, the two close-grip pull-ups, the three ring pull-ups and the two uneven-grip pull-ups come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
+**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the hangboard hang, the two close-grip pull-ups, the three ring pull-ups and the three uneven-grip pull-ups come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
 
 ![Hangboard hang: standing, reaching and hanging](docs/hangboard-hang.jpg)
 
@@ -19,6 +19,7 @@
 - New animations `close-grip-pull-up` and `close-grip-chin-up`: the hands almost touch on the bar.
 - New animations on gymnastics rings: `ring-pull-up`, `wide-ring-pull-up` and `close-ring-pull-up`, also used for the ring lock-offs.
 - New animations `uneven-grip-pull-up` and `uneven-grip-chin-up`: one hand on each of two bars, 30 cm apart in height and set off like an overhang.
+- New animation `uneven-grip-neutral-pull-up`: two bars from front to back, one next to each shoulder and 30 cm apart in height, with the palms facing each other.
 - Lock-offs that pause a pull-up at the top.
 - A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
 - The texts of each exercise, read from the exercise workbook.
@@ -33,7 +34,7 @@
 | `tools/workbook/` | `python3 tools/workbook/update.py <climbasics.xlsm>` reads the workbook into `app/` and `preview/` |
 | `tools/close-grip/` | Script that builds the two close-grip animations |
 | `tools/rings/` | Script that builds the ring animations, also from a ring in a `.glb` file |
-| `tools/uneven/` | Script that builds the two uneven-grip animations |
+| `tools/uneven/` | Script that builds the three uneven-grip animations |
 | `tools/hangboard/` | Scripts that build the hangboard animation. See [their README](tools/hangboard/README.md) |
 
 ## Licence
