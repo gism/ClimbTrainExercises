@@ -971,10 +971,57 @@
    "groupOrder": 1,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "archer-pull-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Straight arm bends and helps",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -1001,10 +1048,57 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "archer-chin-up",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 1.0
+      },
+      {
+       "name": "Forearms",
+       "share": 0.7
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.6
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      },
+      {
+       "name": "Chest",
+       "share": 0.3
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Straight arm bends and helps",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Chin stays below the bar",
+       "region": "elbows"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
