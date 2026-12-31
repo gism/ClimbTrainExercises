@@ -10750,5 +10750,189 @@
   "frames": 150,
   "fps": 30,
   "set": "ring-press"
+ },
+ {
+  "id": "elevated-pike-push-up",
+  "name": "Elevated Pike Push-Up",
+  "muscles": [
+   {
+    "name": "Front Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.8
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Traps",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Elbows point to the sides",
+    "region": "elbows"
+   },
+   {
+    "id": "hips",
+    "label": "Hips sink, the back is not over the hands",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way down",
+    "region": "elbows"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "handstand"
+ },
+ {
+  "id": "wall-handstand-push-up",
+  "name": "Wall Handstand Push-Up",
+  "muscles": [
+   {
+    "name": "Front Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.8
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Traps",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Elbows point to the sides",
+    "region": "elbows"
+   },
+   {
+    "id": "arch",
+    "label": "Body arches",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "Head looks at the floor",
+    "region": "neck"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "handstand"
+ },
+ {
+  "id": "wall-handstand-push-up-lowering-only",
+  "name": "Wall Handstand Push-Up, Lowering Only",
+  "muscles": [
+   {
+    "name": "Front Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.8
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Traps",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Elbows point to the sides",
+    "region": "elbows"
+   },
+   {
+    "id": "arch",
+    "label": "Body arches",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "Head looks at the floor",
+    "region": "neck"
+   }
+  ],
+  "frames": 228,
+  "fps": 30,
+  "set": "handstand"
+ },
+ {
+  "id": "wall-handstand-push-up-on-parallettes",
+  "name": "Wall Handstand Push-Up on Parallettes",
+  "muscles": [
+   {
+    "name": "Front Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.8
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Traps",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "flare",
+    "label": "Elbows point to the sides",
+    "region": "elbows"
+   },
+   {
+    "id": "arch",
+    "label": "Body arches",
+    "region": "back"
+   },
+   {
+    "id": "neck",
+    "label": "Head looks at the floor",
+    "region": "neck"
+   }
+  ],
+  "frames": 138,
+  "fps": 30,
+  "set": "handstand"
  }
 ]

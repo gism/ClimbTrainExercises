@@ -8288,43 +8288,48 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Feet on the floor, not elevated.",
+   "note": "",
    "animations": [
     {
-     "clip": "pike-push-up",
+     "clip": "elevated-pike-push-up",
      "muscles": [
       {
        "name": "Front Delts",
        "share": 1.0
       },
       {
-       "name": "Side Delts",
-       "share": 0.6
-      },
-      {
        "name": "Triceps",
        "share": 0.8
       },
       {
+       "name": "Side Delts",
+       "share": 0.6
+      },
+      {
        "name": "Traps",
-       "share": 0.3
+       "share": 0.5
       },
       {
        "name": "Core",
-       "share": 0.3
+       "share": 0.4
       }
      ],
      "mistakes": [
       {
-       "id": "half",
-       "label": "Only half of the way down",
+       "id": "flare",
+       "label": "Elbows point to the sides",
        "region": "elbows"
       },
       {
-       "id": "flare",
-       "label": "Elbows flare out",
+       "id": "hips",
+       "label": "Hips sink, the back is not over the hands",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "Only half of the way down",
        "region": "elbows"
       }
      ]
@@ -8355,10 +8360,53 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "A partner lifts you back up.",
+   "animations": [
+    {
+     "clip": "wall-handstand-push-up-lowering-only",
+     "muscles": [
+      {
+       "name": "Front Delts",
+       "share": 1.0
+      },
+      {
+       "name": "Triceps",
+       "share": 0.8
+      },
+      {
+       "name": "Side Delts",
+       "share": 0.6
+      },
+      {
+       "name": "Traps",
+       "share": 0.6
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "flare",
+       "label": "Elbows point to the sides",
+       "region": "elbows"
+      },
+      {
+       "id": "arch",
+       "label": "Body arches",
+       "region": "back"
+      },
+      {
+       "id": "neck",
+       "label": "Head looks at the floor",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -8384,10 +8432,53 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "wall-handstand-push-up",
+     "muscles": [
+      {
+       "name": "Front Delts",
+       "share": 1.0
+      },
+      {
+       "name": "Triceps",
+       "share": 0.8
+      },
+      {
+       "name": "Side Delts",
+       "share": 0.6
+      },
+      {
+       "name": "Traps",
+       "share": 0.6
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "flare",
+       "label": "Elbows point to the sides",
+       "region": "elbows"
+      },
+      {
+       "id": "arch",
+       "label": "Body arches",
+       "region": "back"
+      },
+      {
+       "id": "neck",
+       "label": "Head looks at the floor",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -8412,10 +8503,53 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "wall-handstand-push-up-on-parallettes",
+     "muscles": [
+      {
+       "name": "Front Delts",
+       "share": 1.0
+      },
+      {
+       "name": "Triceps",
+       "share": 0.8
+      },
+      {
+       "name": "Side Delts",
+       "share": 0.6
+      },
+      {
+       "name": "Traps",
+       "share": 0.6
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "flare",
+       "label": "Elbows point to the sides",
+       "region": "elbows"
+      },
+      {
+       "id": "arch",
+       "label": "Body arches",
+       "region": "back"
+      },
+      {
+       "id": "neck",
+       "label": "Head looks at the floor",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
