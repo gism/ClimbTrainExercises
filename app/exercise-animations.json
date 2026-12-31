@@ -23942,7 +23942,699 @@
    "requirementTags": "Pull-Up bar, Dumbbells",
    "type": "fitness",
    "muscleGroups": "Latissimus dorsi, Teres major, Biceps brachii, Forearm flexors, Obliques"
+  },
+  {
+   "_id": null,
+   "sheetRow": 5,
+   "displayName": "Band Finger Extension",
+   "aliases": [
+    "Rubber Band Finger Extension",
+    "Finger Extensor Band",
+    "Finger Opens"
+   ],
+   "category": "Arms & Forearms",
+   "group": "Wrist",
+   "groupOrder": 8,
+   "level": 1,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Shown with the right hand. Repeat with the left hand.",
+   "animations": [
+    {
+     "clip": "band-finger-extension",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Fingers open only a little",
+       "region": "wrists"
+      },
+      {
+       "id": "wrist",
+       "label": "Wrist bends back to help",
+       "region": "wrists"
+      },
+      {
+       "id": "thumb",
+       "label": "Thumb stays still",
+       "region": "wrists"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Prehab, Warm Up, Finger Strength",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Bring the tips of the five fingers together and put a rubber band around them, just behind the nails.</p></li><li><p>Keep the wrist straight and the forearm relaxed.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Open all the fingers and the thumb as wide as you can against the band.</p></li><li><p>Hold for one second, then close slowly over about two seconds.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>Warm-up: 1 set of 15–25 repetitions with a light band.</p></li><li><p>Strength: 2–3 sets of 15–25 repetitions. Use a stronger band when the last repetitions are easy.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>Move the thumb too. It should open as far as the fingers.</p></li><li><p>A rubber band is enough to warm up and to start. For more load, continue with Wide Pinch with Wrist Extension or Wrist Extension.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>Fingers open only a little.</p></li><li><p>The wrist bends back to help.</p></li><li><p>The thumb stays still.</p></li></ul></li></ol>",
+   "shortDescription": "Opens the fingers against a rubber band. Trains the muscles that open the hand, which climbing hardly uses.",
+   "notes": "",
+   "requirementTags": "Resistance Band",
+   "type": "fitness",
+   "muscleGroups": "Finger extensors, Thumb abductors"
+  },
+  {
+   "_id": null,
+   "sheetRow": 6,
+   "displayName": "Tendon Glides",
+   "aliases": [
+    "Tendon Gliding",
+    "Finger Tendon Glides",
+    "Finger Glides"
+   ],
+   "category": "Mobility & Recovery",
+   "group": "Warm-Up",
+   "groupOrder": 8,
+   "level": 1,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Shown with the right hand. Do both hands.",
+   "animations": [
+    {
+     "clip": "tendon-glides",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "wrist",
+       "label": "Wrist bends",
+       "region": "wrists"
+      },
+      {
+       "id": "half",
+       "label": "Fingers do not close all the way",
+       "region": "wrists"
+      },
+      {
+       "id": "knuckles",
+       "label": "In the hook, the knuckles bend too",
+       "region": "wrists"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Warm Up, Prehab, Mobility",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Hold the hand up with the wrist straight and all the fingers straight.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Hook: bend the middle and end joints, keep the knuckles straight. Then open the hand.</p></li><li><p>Full fist: close all the joints. Then open the hand.</p></li><li><p>Table: bend only the knuckles to 90 degrees, keep the fingers straight.</p></li><li><p>Straight fist: from the table, bring the fingertips down to the lower part of the palm, with the end joints straight. Then open the hand.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>5–10 slow rounds with each hand, holding each shape for 1–2 seconds.</p></li><li><p>No weight and no force from the other hand.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>Good at the start of the finger warm-up and on rest days.</p></li><li><p>Move without pain. If a finger hurts, clicks or swells, stop and ask a physiotherapist.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The wrist bends.</p></li><li><p>The fingers do not close all the way.</p></li><li><p>In the hook, the knuckles bend too.</p></li></ul></li></ol>",
+   "shortDescription": "A row of hand shapes that moves the finger tendons through their full range. A warm-up without load.",
+   "notes": "",
+   "requirementTags": "Bodyweight",
+   "type": "fitness",
+   "muscleGroups": "Finger flexors, Finger extensors, Lumbricals"
+  },
+  {
+   "_id": null,
+   "sheetRow": 7,
+   "displayName": "Wide Pinch with Wrist Extension",
+   "aliases": [
+    "Extended Wrist Pinch",
+    "Pinch with Wrist Extension"
+   ],
+   "category": "Fingers & Grip",
+   "group": "Finger Curl & Grip",
+   "groupOrder": 7,
+   "level": 2,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Shown with the left hand. Repeat with the right hand. The hold is shorter here than in the text.",
+   "animations": [
+    {
+     "clip": "wide-pinch-with-wrist-extension",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "wrist",
+       "label": "Wrist folds towards the palm",
+       "region": "wrists"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Finger Strength, Prehab",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Hang weight from a wide pinch block. Stand with the feet apart and hold the block with straight fingers on one side and the thumb on the other.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Stand up with a straight arm and a straight back.</p></li><li><p>Bend the wrist back, so that the back of the hand moves towards the forearm, and hold.</p></li><li><p>Bring the wrist back to straight before you put the weight down.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>Start: 3 holds of 30 seconds with each hand with a light weight, and at least 1 minute of rest.</p></li><li><p>Later: 3 sets of three 10-second holds, with about 30 seconds between holds and 3 minutes between sets.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>The weight is much lower than in a normal wide pinch, because the wrist limits the hold.</p></li><li><p>End the hold when the wrist starts to fold forward.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The wrist folds towards the palm.</p></li><li><p>The arm bends to pull.</p></li><li><p>The body leans to the side.</p></li></ul></li></ol>",
+   "shortDescription": "A wide pinch lift with the wrist held back. Trains the thumb and the muscles that keep the wrist stable on slopers and pinches.",
+   "notes": "",
+   "requirementTags": "Pinch Block, Weight Plates",
+   "type": "fitness",
+   "muscleGroups": "Finger extensors, Wrist extensors, Thumb adductor, Forearm flexors"
+  },
+  {
+   "_id": null,
+   "sheetRow": 8,
+   "displayName": "Recruitment Pull",
+   "aliases": [
+    "Recruitment Pulls",
+    "Overcoming Isometric Finger Pull",
+    "Finger Isometric Pull"
+   ],
+   "category": "Fingers & Grip",
+   "group": "Max Lift (No-Hang)",
+   "groupOrder": 11,
+   "level": 3,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Shown with the left hand. Repeat with the right hand.",
+   "animations": [
+    {
+     "clip": "recruitment-pull",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Finger Strength",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Tie a portable edge to something that cannot move: a bolt in the floor, the base of a rack, or a sling under both feet.</p></li><li><p>Set the length so that you stand almost upright with a straight arm, the fingers in a half-crimp and the sling nearly tight.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Take up the slack, then build up force for about one second.</p></li><li><p>Try to curl the fingers into the edge as hard as you can for 3–5 seconds. Nothing moves.</p></li><li><p>Let go of the force slowly and rest.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>3–5 pulls with each hand, with 2–3 minutes of rest between pulls with the same hand.</p></li><li><p>Do it when the fingers are fresh, after a full finger warm-up, no more than twice a week.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>The force comes from the fingers. The legs, the back and the arm only hold the position.</p></li><li><p>A scale between the edge and the anchor shows the force and makes progress visible.</p></li><li><p>Only for climbers who already train the fingers regularly. Stop at any pain in a finger.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The arm bends to pull.</p></li><li><p>The lower back rounds and pulls.</p></li><li><p>The body leans to the side.</p></li><li><p>Jerking on the edge.</p></li></ul></li></ol>",
+   "shortDescription": "A short maximum pull with the fingers against an edge that is tied down. High force without hanging and without a fixed weight.",
+   "notes": "",
+   "requirementTags": "Portable Hangboard, Sling",
+   "type": "fitness",
+   "muscleGroups": "Flexor digitorum profundus, Flexor digitorum superficialis, Forearm flexors"
+  },
+  {
+   "_id": null,
+   "sheetRow": 9,
+   "displayName": "Low-Intensity Hangs",
+   "aliases": [
+    "Abrahangs",
+    "Low Intensity Hangs",
+    "No-Hangs with Feet On",
+    "Submaximal Hangs"
+   ],
+   "category": "Fingers & Grip",
+   "group": "Tendon Health",
+   "groupOrder": 3,
+   "level": 1,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Shown in the half-crimp. The hang is shorter here than in the text.",
+   "animations": [
+    {
+     "clip": "low-intensity-hang",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.5
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.4
+      },
+      {
+       "name": "Core",
+       "share": 0.2
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "load",
+       "label": "Too much weight: the feet leave the floor",
+       "region": "hips"
+      },
+      {
+       "id": "grip",
+       "label": "The grip opens",
+       "region": "wrists"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Finger Strength, Prehab, Warm Up",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Use an edge of about 20 mm at a height where the arms are almost straight and both feet stay on the floor.</p></li><li><p>Engage the shoulders and bend the elbows a little.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Bend the knees a little and put some of your weight on the fingers, only until you feel a light strain in the forearms.</p></li><li><p>Hold for 10 seconds without moving, then stand up and rest for 20 seconds.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>About 10 minutes in total, 20 hangs: 6 half-crimp, 6 front three open, 2 front two open, 2 middle two open, 2 front two half-crimp, 2 middle two half-crimp.</p></li><li><p>About 40% of your maximum. Leave at least 6 hours before the next finger session or climbing.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>It should never feel hard. If it does, put more weight on the feet.</p></li><li><p>In one study with climbers who logged their training in an app, it improved grip strength as much as max hangs. The groups were not random, so take the result with care.</p></li><li><p>Stop if a finger hurts.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>Too much weight: the feet leave the floor.</p></li><li><p>The grip opens.</p></li><li><p>Shoulders creep up to the ears.</p></li></ul></li></ol>",
+   "shortDescription": "Short, easy hangs with both feet on the floor, in several grips. Loads the fingers often without making them tired.",
+   "notes": "",
+   "requirementTags": "Hangboard",
+   "type": "fitness",
+   "muscleGroups": "Flexor digitorum profundus, Flexor digitorum superficialis, Forearm flexors"
+  },
+  {
+   "_id": null,
+   "sheetRow": 10,
+   "displayName": "One-Arm Hang",
+   "aliases": [
+    "One-Arm Dead Hang",
+    "Single-Arm Hang",
+    "One Arm Hang"
+   ],
+   "category": "Pull",
+   "group": "One-Arm Lock-Off",
+   "groupOrder": 4,
+   "level": 2,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "The first animation is on a bar, the second on a hangboard edge. The hang is shorter here than in the text.",
+   "animations": [
+    {
+     "clip": "one-arm-hang",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "slack",
+       "label": "Shoulder is loose, up at the ear",
+       "region": "shoulders"
+      },
+      {
+       "id": "spin",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      }
+     ]
+    },
+    {
+     "clip": "one-arm-edge-hang",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "slack",
+       "label": "Shoulder is loose, up at the ear",
+       "region": "shoulders"
+      },
+      {
+       "id": "spin",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Upper Body, Finger Strength",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Hang from a bar with both hands, overhand (pronated), with the shoulders pulled down.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Move your weight under one hand, then let go slowly with the other.</p></li><li><p>Hang with the arm almost straight and the shoulder pulled down.</p></li><li><p>Take the bar again with both hands before you change sides.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>3–4 hangs of 5–20 seconds with each arm, with 1–2 minutes of rest.</p></li><li><p>To make it easier, keep one foot on a box or hold a band with the free hand.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>The body may turn a little. Control it, do not spin.</p></li><li><p>First step before one-arm lock-offs and one-arm pull-ups.</p></li><li><p>On a hangboard edge the load on one hand is very high. Try it only when max hangs with both hands and added weight are familiar.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The shoulder is loose, up at the ear.</p></li><li><p>The body turns around the arm.</p></li><li><p>The body swings.</p></li></ul></li></ol>",
+   "shortDescription": "A hang on one arm with an active shoulder, on a bar or on a hangboard edge. Trains the grip and the shoulder for one-arm moves.",
+   "notes": "",
+   "requirementTags": "Pull-Up bar, Hangboard",
+   "type": "fitness",
+   "muscleGroups": "Latissimus dorsi, Forearm flexors, Lower trapezius, Obliques"
+  },
+  {
+   "_id": null,
+   "sheetRow": 11,
+   "displayName": "Heel Hook Bridge",
+   "aliases": [
+    "Single-Leg Heel Hook Bridge",
+    "Heel Hook Hamstring Bridge",
+    "Toes-Out Heel Bridge"
+   ],
+   "category": "Legs",
+   "group": "Bridge & Hamstring Curl",
+   "groupOrder": 9,
+   "level": 2,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Shown on the left side. Repeat on the right side.",
+   "animations": [
+    {
+     "clip": "heel-hook-bridge",
+     "muscles": [
+      {
+       "name": "Hamstrings",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.8
+      },
+      {
+       "name": "Calves",
+       "share": 0.3
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Hips stay low",
+       "region": "hips"
+      },
+      {
+       "id": "straight",
+       "label": "Toes point up, not out",
+       "region": "feet"
+      },
+      {
+       "id": "drop",
+       "label": "The free side of the hips drops",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Lower Body, Prehab",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Lie on your back with one heel on a box, about knee high, and the toes turned out as in a heel hook.</p></li><li><p>Bend the other knee over the hips. The arms lie next to the body.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Pull the heel down into the box and lift the hips until the body is straight from the shoulder to the knee.</p></li><li><p>Hold for one second, then lower over about three seconds.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>3 sets of 6–10 repetitions with each leg.</p></li><li><p>To make it easier, use both heels. To make it harder, move the box further away, so that the knee is straighter.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>Pull with the heel all the time, as on the wall.</p></li><li><p>Heel hooks load the back of the thigh and the outside of the knee. Increase slowly, and stop at any pain at the knee.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>Hips stay low.</p></li><li><p>Toes point up, not out.</p></li><li><p>The free side of the hips drops.</p></li></ul></li></ol>",
+   "shortDescription": "A one-leg bridge with the heel on a box and the toes turned out. Prepares the hamstrings for heel hooks.",
+   "notes": "",
+   "requirementTags": "Box, Mat",
+   "type": "fitness",
+   "muscleGroups": "Hamstrings, Gluteus maximus, Calves, Core"
+  },
+  {
+   "_id": null,
+   "sheetRow": 12,
+   "displayName": "Toe Hook Pull",
+   "aliases": [
+    "Banded Toe Hook",
+    "Toe Hook Knee Drive",
+    "Band Toe Hook Pull"
+   ],
+   "category": "Legs",
+   "group": "Calf Raise",
+   "groupOrder": 4,
+   "level": 1,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Shown on the left side. Repeat on the right side.",
+   "animations": [
+    {
+     "clip": "toe-hook-pull",
+     "muscles": [
+      {
+       "name": "Hip Flexors",
+       "share": 1.0
+      },
+      {
+       "name": "Tibialis",
+       "share": 0.9
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      },
+      {
+       "name": "Quads",
+       "share": 0.3
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "toes",
+       "label": "Toes point away, the band can slip",
+       "region": "feet"
+      },
+      {
+       "id": "half",
+       "label": "Knee stays far from the chest",
+       "region": "knees"
+      },
+      {
+       "id": "arch",
+       "label": "Lower back arches",
+       "region": "back"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Lower Body, Core",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Fix a band low on a rack and put it around the top of one foot, near the toes.</p></li><li><p>Lie on your back with both legs straight, far enough away to stretch the band.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Pull the toes up towards the shin first.</p></li><li><p>Keep them there and pull the knee towards the chest.</p></li><li><p>Straighten the leg slowly, with the toes still pulled up.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>3 sets of 8–12 repetitions with each leg.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>The foot stays bent the whole time, as on a toe hook. If the toes let go, the band slips off.</p></li><li><p>Keep the lower back on the floor.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>Toes point away, so the band can slip.</p></li><li><p>The knee stays far from the chest.</p></li><li><p>The lower back arches.</p></li></ul></li></ol>",
+   "shortDescription": "Pulls the knee to the chest against a band on the toes. Trains the shin and the hip flexors for toe hooks.",
+   "notes": "",
+   "requirementTags": "Resistance Band, Mat",
+   "type": "fitness",
+   "muscleGroups": "Tibialis anterior, Hip flexors, Core"
+  },
+  {
+   "_id": null,
+   "sheetRow": 13,
+   "displayName": "Mantle Press",
+   "aliases": [
+    "Mantle",
+    "Box Mantle",
+    "Mantel Press"
+   ],
+   "category": "Push",
+   "group": "Dip",
+   "groupOrder": 8,
+   "level": 2,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "",
+   "animations": [
+    {
+     "clip": "mantle-press",
+     "muscles": [
+      {
+       "name": "Triceps",
+       "share": 1.0
+      },
+      {
+       "name": "Chest",
+       "share": 0.8
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.8
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Arms do not get straight",
+       "region": "elbows"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      },
+      {
+       "id": "away",
+       "label": "Hips are far from the edge",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Upper Body",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Stand in front of a stable box or wall at chest height.</p></li><li><p>Put the palms flat on top, near the edge, with the fingers turned in.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Bend the knees a little, push off and press until the arms are straight and the hips are at the edge.</p></li><li><p>Hold for one second with the shoulders pushed down.</p></li><li><p>Lower slowly until the feet are on the floor.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>3 sets of 4–8 repetitions.</p></li><li><p>To make it easier, jump more or use a lower box. To make it harder, press without the help of the legs.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>Lean the chest over the hands, then press.</p></li><li><p>Keep the hips close to the edge.</p></li><li><p>Check that the box cannot tip over. Stop at any pain in the wrist or the front of the shoulder.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The arms do not get straight.</p></li><li><p>Shoulders creep up to the ears.</p></li><li><p>The hips are far from the edge.</p></li></ul></li></ol>",
+   "shortDescription": "A press from chest height up to straight arms on top of a box, as when you top out a boulder.",
+   "notes": "",
+   "requirementTags": "Box",
+   "type": "fitness",
+   "muscleGroups": "Triceps, Chest, Anterior deltoid, Core"
+  },
+  {
+   "_id": null,
+   "sheetRow": 14,
+   "displayName": "One-Arm Tension Hold",
+   "aliases": [
+    "One Arm Tension Hold",
+    "Door Frame Tension Hold",
+    "Body Tension Hang"
+   ],
+   "category": "Fingers & Grip",
+   "group": "Max Hang",
+   "groupOrder": 13,
+   "level": 3,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "The hold is shorter here than in the text.",
+   "animations": [
+    {
+     "clip": "one-arm-tension-hold",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.8
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      },
+      {
+       "name": "Abductors",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "slack",
+       "label": "Shoulder is loose, up at the ear",
+       "region": "shoulders"
+      },
+      {
+       "id": "spin",
+       "label": "Body turns around the arm",
+       "region": "torso"
+      },
+      {
+       "id": "slip",
+       "label": "A foot slips off the frame",
+       "region": "feet"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Finger Strength, Core",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Use a hangboard over a strong door frame.</p></li><li><p>Hang with both hands on an edge that is hard for you, and press the outside of both feet against the sides of the frame.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Tighten the hips, the core and the shoulders until hands and feet work together.</p></li><li><p>Let go slowly with one hand and hold for 7 seconds.</p></li><li><p>Take the edge again with both hands, then change sides.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>4 sets of 4 holds with each arm: 7 seconds of hold, 1 minute of rest between holds and 4 minutes between sets.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>Press the feet all the time. Less contact with the feet makes it harder.</p></li><li><p>Do not drop onto one arm. If a foot slips, the fingers take a sudden load.</p></li><li><p>Check that the frame and the hangboard can hold your weight. Get coaching first if you have never trained like this.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The shoulder is loose, up at the ear.</p></li><li><p>The body turns around the arm.</p></li><li><p>A foot slips off the frame.</p></li></ul></li></ol>",
+   "shortDescription": "A one-arm hold on an edge while both feet press against a door frame. Connects hands and feet like body tension on a steep wall.",
+   "notes": "",
+   "requirementTags": "Hangboard, Door Frame",
+   "type": "fitness",
+   "muscleGroups": "Forearm flexors, Core, Obliques, Latissimus dorsi, Gluteus medius"
   }
  ],
- "workbook": "climbasics_20261230.xlsm"
+ "workbook": "climbasics_20261231.xlsm"
 }

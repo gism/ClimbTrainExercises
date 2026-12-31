@@ -12,6 +12,7 @@ window.startPage = async ({ loadExercises, createPlayer, show, showMistake, setB
     { id: 'app', label: 'Already in the app', test: (e) => Boolean(e._id) },
     { id: 'marc', label: 'Marc proposal', test: (e) => e.sources.includes('marc') },
     { id: 'talktofit', label: 'TalktoFit library', test: (e) => e.sources.includes('talktofit') },
+    { id: 'climbing', label: 'New climbing proposal', test: (e) => e.sources.includes('climbing') },
   ]
   const TEXTS = ['tag', 'description', 'shortDescription', 'notes', 'requirementTags', 'type', 'muscleGroups']
 

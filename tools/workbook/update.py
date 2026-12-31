@@ -1,6 +1,7 @@
 """Reads the exercise workbook into the site: python3 tools/workbook/update.py <climbasics.xlsm>
 
-Sheet1 is Marc's proposal, "To add" are the exercises from the TalktoFit library. Columns are found by
+Sheet1 is Marc's proposal, "To add" are the exercises from the TalktoFit library, "New climbing" are
+new climbing exercises that nobody has approved yet. Columns are found by
 their header, so their order does not matter. Needs openpyxl (pip install openpyxl). Only the texts and ids
 listed below are copied, with the display name, aliases, group and level if the sheet has them. Animations are
 set in app/exercise-animations.json: where the workbook names another one, it is reported and not copied.
@@ -95,8 +96,11 @@ def main(path):
     use('marc', 'Sheet1', read(sheet('Sheet1')))
     if sheet('To add'): use('talktofit', 'To add', read(sheet('To add')))
     else: print('No sheet "To add": the TalktoFit exercises stay as they are, without new texts')
-    # Entries that no sheet lists any more leave the site. Without "To add" the TalktoFit ones stay.
-    gone = [e for e in site if id(e) not in taken and (sheet('To add') or 'talktofit' not in before[id(e)])]
+    if sheet('New climbing'): use('climbing', 'New climbing', read(sheet('New climbing')))
+    else: print('No sheet "New climbing": those exercises stay as they are')
+    # Entries that no sheet lists any more leave the site. Without "To add" the TalktoFit ones stay, and without "New climbing" those.
+    kept = [s for s, title in (('talktofit', 'To add'), ('climbing', 'New climbing')) if not sheet(title)]
+    gone = [e for e in site if id(e) not in taken and not set(kept) & set(before[id(e)])]
     for e in site:
         if id(e) not in taken: e.setdefault('sources', before[id(e)]); e.setdefault('videoId', None); [e.setdefault(t, '') for t in TEXTS]
     data['exercises'] = site = [e for e in site if not any(e is g for g in gone)]
@@ -125,7 +129,7 @@ def main(path):
         if items: print(f'{title} ({len(items)}):', *items, sep='\n  ')
     count = lambda f: sum(map(bool, map(f, site)))
     print(f"Total {len(site)}: video {count(lambda e: e['videoId'])}, animation {count(lambda e: e['animations'])}, in the app {count(lambda e: e['_id'])}, "
-          f"Marc {count(lambda e: 'marc' in e['sources'])}, TalktoFit {count(lambda e: 'talktofit' in e['sources'])}")
+          f"Marc {count(lambda e: 'marc' in e['sources'])}, TalktoFit {count(lambda e: 'talktofit' in e['sources'])}, new climbing {count(lambda e: 'climbing' in e['sources'])}")
 
 
 if __name__ == '__main__':

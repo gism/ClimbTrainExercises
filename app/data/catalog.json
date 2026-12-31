@@ -13650,5 +13650,431 @@
   "frames": 360,
   "fps": 30,
   "set": "holds and tempo"
+ },
+ {
+  "id": "band-finger-extension",
+  "name": "Band Finger Extension",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Fingers open only a little",
+    "region": "wrists"
+   },
+   {
+    "id": "wrist",
+    "label": "Wrist bends back to help",
+    "region": "wrists"
+   },
+   {
+    "id": "thumb",
+    "label": "Thumb stays still",
+    "region": "wrists"
+   }
+  ],
+  "frames": 129,
+  "fps": 30,
+  "set": "finger health"
+ },
+ {
+  "id": "low-intensity-hang",
+  "name": "Low-Intensity Hangs",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.5
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.2
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "load",
+    "label": "Too much weight: the feet leave the floor",
+    "region": "hips"
+   },
+   {
+    "id": "grip",
+    "label": "The grip opens",
+    "region": "wrists"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 381,
+  "fps": 30,
+  "set": "finger health"
+ },
+ {
+  "id": "one-arm-edge-hang",
+  "name": "One-Arm Hang",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.7
+   },
+   {
+    "name": "Obliques",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slack",
+    "label": "Shoulder is loose, up at the ear",
+    "region": "shoulders"
+   },
+   {
+    "id": "spin",
+    "label": "Body turns around the arm",
+    "region": "torso"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   }
+  ],
+  "frames": 414,
+  "fps": 30,
+  "set": "finger health"
+ },
+ {
+  "id": "one-arm-tension-hold",
+  "name": "One-Arm Tension Hold",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.8
+   },
+   {
+    "name": "Obliques",
+    "share": 0.7
+   },
+   {
+    "name": "Abductors",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slack",
+    "label": "Shoulder is loose, up at the ear",
+    "region": "shoulders"
+   },
+   {
+    "id": "spin",
+    "label": "Body turns around the arm",
+    "region": "torso"
+   },
+   {
+    "id": "slip",
+    "label": "A foot slips off the frame",
+    "region": "feet"
+   }
+  ],
+  "frames": 414,
+  "fps": 30,
+  "set": "finger health"
+ },
+ {
+  "id": "recruitment-pull",
+  "name": "Recruitment Pull",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 216,
+  "fps": 30,
+  "set": "finger health"
+ },
+ {
+  "id": "tendon-glides",
+  "name": "Tendon Glides",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "wrist",
+    "label": "Wrist bends",
+    "region": "wrists"
+   },
+   {
+    "id": "half",
+    "label": "Fingers do not close all the way",
+    "region": "wrists"
+   },
+   {
+    "id": "knuckles",
+    "label": "In the hook, the knuckles bend too",
+    "region": "wrists"
+   }
+  ],
+  "frames": 444,
+  "fps": 30,
+  "set": "finger health"
+ },
+ {
+  "id": "wide-pinch-with-wrist-extension",
+  "name": "Wide Pinch with Wrist Extension",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "wrist",
+    "label": "Wrist folds towards the palm",
+    "region": "wrists"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 390,
+  "fps": 30,
+  "set": "finger health"
+ },
+ {
+  "id": "heel-hook-bridge",
+  "name": "Heel Hook Bridge",
+  "muscles": [
+   {
+    "name": "Hamstrings",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.8
+   },
+   {
+    "name": "Calves",
+    "share": 0.3
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Hips stay low",
+    "region": "hips"
+   },
+   {
+    "id": "straight",
+    "label": "Toes point up, not out",
+    "region": "feet"
+   },
+   {
+    "id": "drop",
+    "label": "The free side of the hips drops",
+    "region": "hips"
+   }
+  ],
+  "frames": 138,
+  "fps": 30,
+  "set": "climbing strength"
+ },
+ {
+  "id": "mantle-press",
+  "name": "Mantle Press",
+  "muscles": [
+   {
+    "name": "Triceps",
+    "share": 1.0
+   },
+   {
+    "name": "Chest",
+    "share": 0.8
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Arms do not get straight",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "away",
+    "label": "Hips are far from the edge",
+    "region": "hips"
+   }
+  ],
+  "frames": 198,
+  "fps": 30,
+  "set": "climbing strength"
+ },
+ {
+  "id": "one-arm-hang",
+  "name": "One-Arm Hang",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.7
+   },
+   {
+    "name": "Obliques",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "slack",
+    "label": "Shoulder is loose, up at the ear",
+    "region": "shoulders"
+   },
+   {
+    "id": "spin",
+    "label": "Body turns around the arm",
+    "region": "torso"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   }
+  ],
+  "frames": 420,
+  "fps": 30,
+  "set": "climbing strength"
+ },
+ {
+  "id": "toe-hook-pull",
+  "name": "Toe Hook Pull",
+  "muscles": [
+   {
+    "name": "Hip Flexors",
+    "share": 1.0
+   },
+   {
+    "name": "Tibialis",
+    "share": 0.9
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   },
+   {
+    "name": "Quads",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "toes",
+    "label": "Toes point away, the band can slip",
+    "region": "feet"
+   },
+   {
+    "id": "half",
+    "label": "Knee stays far from the chest",
+    "region": "knees"
+   },
+   {
+    "id": "arch",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "climbing strength"
  }
 ]

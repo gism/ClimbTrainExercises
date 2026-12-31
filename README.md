@@ -2,7 +2,7 @@
 
 3D animated exercises for climbing training: 356 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
 
-**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the ten hangboard hangs, the five hangboard repeaters, the ten ring push-ups, ring dips and ring support, the elevated pike push-up, the three wall handstand push-ups, the four scapular circles, the six shoulder and the twelve core exercises in the slings, the fourteen core exercises on the floor and with an ab wheel, the thirteen campus board exercises, the four finger exercises, the tempo pull-up, the density hang, the clap push-up, the deep squat hold, the hip flexor stretch, the hanging leg raise to L-sit, knees to elbows, inverted knees to elbows, the hanging windshield wiper, the landmine rotation, the overhead squat with slings, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups, the five pull-ups of the archer group, the five one-arm pull-ups, the three one-arm lock-offs, the seven power pull-ups, the wide-grip chin-up, the towel pull-up, the climbing wall lock-off, the four Frenchies, the six ring rows, the five front levers and the ten finger lifts come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
+**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the ten hangboard hangs, the five hangboard repeaters, the ten ring push-ups, ring dips and ring support, the elevated pike push-up, the three wall handstand push-ups, the four scapular circles, the six shoulder and the twelve core exercises in the slings, the fourteen core exercises on the floor and with an ab wheel, the thirteen campus board exercises, the four finger exercises, the ten new climbing exercises, the tempo pull-up, the density hang, the clap push-up, the deep squat hold, the hip flexor stretch, the hanging leg raise to L-sit, knees to elbows, inverted knees to elbows, the hanging windshield wiper, the landmine rotation, the overhead squat with slings, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups, the five pull-ups of the archer group, the five one-arm pull-ups, the three one-arm lock-offs, the seven power pull-ups, the wide-grip chin-up, the towel pull-up, the climbing wall lock-off, the four Frenchies, the six ring rows, the five front levers and the ten finger lifts come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
 
 ![Hangboard hang: standing, reaching and hanging](docs/hangboard-hang.jpg)
 
@@ -41,9 +41,10 @@
 - New animations `inverted-knees-to-elbows`, `hanging-windshield-wiper`, `landmine-rotation` and `sling-overhead-squat`.
 - New animations where only the fingers work: `finger-curl`, `edge-finger-curl`, `hand-gripper` and `finger-pulley-rehab-isometrics`.
 - New animations `tempo-pull-up`, `knees-to-elbows`, `clap-push-up`, `hanging-leg-raise-to-l-sit`, `hip-flexor-stretch`, `deep-squat-hold` and `density-hang`. The long holds are shorter than in the texts.
+- Ten new climbing exercises, proposed for the workbook and not yet reviewed by a coach: `band-finger-extension`, `tendon-glides`, `wide-pinch-with-wrist-extension`, `recruitment-pull`, `low-intensity-hang`, `one-arm-hang` (also `one-arm-edge-hang`), `heel-hook-bridge`, `toe-hook-pull`, `mantle-press` and `one-arm-tension-hold`.
 - A second, less muscular man and woman (**Neutral body** under the animation). They use the same skeleton, so every animation works with them.
 - Lock-offs that pause a pull-up at the top.
-- A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
+- A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal, TalktoFit library and new climbing proposal, with the number of exercises they give.
 - The texts of each exercise, read from the exercise workbook.
 
 ## Folders
@@ -77,6 +78,8 @@
 | `tools/campus/` | Script that builds the thirteen exercises on the campus board |
 | `tools/bar-sling-landmine/` | Script that builds the two exercises on the pull-up bar, the landmine rotation and the overhead squat with slings |
 | `tools/finger-curls/` | Script that builds the four finger exercises |
+| `tools/climbing-strength/` | Script that builds the one-arm hang on a bar, the mantle press, the heel hook bridge and the toe hook pull |
+| `tools/finger-health/` | Script that builds the finger extension with a band, the tendon glides, the wide pinch with wrist extension, the recruitment pull, the low-intensity hang, the one-arm hang on an edge and the one-arm tension hold |
 | `tools/holds-and-tempo/` | Script that builds the tempo pull-up, knees to elbows, the clap push-up, the hanging leg raise to L-sit, the hip flexor stretch, the deep squat hold and the density hang |
 | `tools/hangboard/` | Scripts that build the hangboard animations and the hands with finger joints. See [their README](tools/hangboard/README.md) |
 
