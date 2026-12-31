@@ -12450,5 +12450,611 @@
   "frames": 270,
   "fps": 30,
   "set": "floor-core"
+ },
+ {
+  "id": "campus-double-dyno-big-rungs",
+  "name": "Campus Double Dyno, Big Rungs",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Forearms",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 334,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-double-dyno-feet-on",
+  "name": "Campus Double Dyno, Feet On",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Forearms",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "away",
+    "label": "Hips hang away from the board",
+    "region": "hips"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 226,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-double-dyno-small-rungs",
+  "name": "Campus Double Dyno, Small Rungs",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 334,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-drop-double-dyno-jugs",
+  "name": "Campus Drop Double Dyno, Jugs",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Forearms",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 342,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-drop-double-dyno-small-rungs",
+  "name": "Campus Drop Double Dyno, Small Rungs",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 342,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-grabs",
+  "name": "Campus Grabs",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Forearms",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 412,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-ladder-big-rungs",
+  "name": "Campus Ladder, Big Rungs",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Forearms",
+    "share": 0.6
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 294,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-ladder-feet-on-for-time",
+  "name": "Campus Ladder, Feet On for Time",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.8
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "away",
+    "label": "Hips hang away from the board",
+    "region": "hips"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 288,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-ladder-feet-on",
+  "name": "Campus Ladder, Feet On",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "away",
+    "label": "Hips hang away from the board",
+    "region": "hips"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 258,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-ladder-small-rungs",
+  "name": "Campus Ladder, Small Rungs",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 294,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-one-arm-lunge",
+  "name": "Campus One-Arm Lunge",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.6
+   },
+   {
+    "name": "Obliques",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 158,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-switch-hands-jugs",
+  "name": "Campus Switch-Hands, Jugs",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 134,
+  "fps": 30,
+  "set": "campus"
+ },
+ {
+  "id": "campus-switch-hands-small-rungs",
+  "name": "Campus Switch-Hands, Small Rungs",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Catching the rung with straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "hips"
+   }
+  ],
+  "frames": 134,
+  "fps": 30,
+  "set": "campus"
  }
 ]

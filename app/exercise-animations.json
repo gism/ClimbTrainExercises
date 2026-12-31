@@ -3656,10 +3656,53 @@
    "groupOrder": 1,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-switch-hands-jugs",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -3685,10 +3728,53 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-drop-double-dyno-jugs",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -3714,10 +3800,53 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-double-dyno-big-rungs",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Forearms",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5790,10 +5919,57 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Shown with the left hand. Repeat with the right hand.",
+   "animations": [
+    {
+     "clip": "campus-one-arm-lunge",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.6
+      },
+      {
+       "name": "Obliques",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5818,10 +5994,53 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-grabs",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Forearms",
+       "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5848,10 +6067,53 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-ladder-small-rungs",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5877,10 +6139,53 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-switch-hands-small-rungs",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5906,10 +6211,53 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-double-dyno-small-rungs",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -9237,10 +9585,57 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-ladder-big-rungs",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Forearms",
+       "share": 0.6
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.4
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -9266,10 +9661,53 @@
    "groupOrder": 1,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-double-dyno-feet-on",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Forearms",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.6
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "away",
+       "label": "Hips hang away from the board",
+       "region": "hips"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -9296,10 +9734,53 @@
    "groupOrder": 1,
    "level": 1,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-ladder-feet-on",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.6
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "away",
+       "label": "Hips hang away from the board",
+       "region": "hips"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -9746,10 +10227,53 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-drop-double-dyno-small-rungs",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -10882,10 +11406,53 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "campus-ladder-feet-on-for-time",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.8
+      },
+      {
+       "name": "Biceps",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.6
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Catching the rung with straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "away",
+       "label": "Hips hang away from the board",
+       "region": "hips"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],

@@ -2,7 +2,7 @@
 
 3D animated exercises for climbing training: 356 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
 
-**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the ten hangboard hangs, the five hangboard repeaters, the ten ring push-ups, ring dips and ring support, the elevated pike push-up, the three wall handstand push-ups, the four scapular circles, the six shoulder and the twelve core exercises in the slings, the fourteen core exercises on the floor and with an ab wheel, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups, the five pull-ups of the archer group, the five one-arm pull-ups, the three one-arm lock-offs, the seven power pull-ups, the wide-grip chin-up, the towel pull-up, the climbing wall lock-off, the four Frenchies, the six ring rows, the five front levers and the ten finger lifts come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
+**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the ten hangboard hangs, the five hangboard repeaters, the ten ring push-ups, ring dips and ring support, the elevated pike push-up, the three wall handstand push-ups, the four scapular circles, the six shoulder and the twelve core exercises in the slings, the fourteen core exercises on the floor and with an ab wheel, the thirteen campus board exercises, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups, the five pull-ups of the archer group, the five one-arm pull-ups, the three one-arm lock-offs, the seven power pull-ups, the wide-grip chin-up, the towel pull-up, the climbing wall lock-off, the four Frenchies, the six ring rows, the five front levers and the ten finger lifts come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
 
 ![Hangboard hang: standing, reaching and hanging](docs/hangboard-hang.jpg)
 
@@ -37,6 +37,7 @@
 - New animations of shoulder exercises in the slings: `sling-lambda-fly`, `sling-snow-angel`, `sling-external-rotation`, `sling-cuban-rotation`, `sling-cuban-press` and `sling-wall-slide`.
 - New animations of core exercises with the feet in the slings: the four `sling-side-plank-with-*`, `sling-pendulum-pike`, `sling-oblique-crunch`, `sling-single-leg-side-crunch`, `sling-knee-tuck-body-saw`, `sling-knee-tuck-superman`, `sling-l-sit-to-reverse-plank`, `sling-reverse-mountain-climber` and `sling-back-bridge`.
 - New animations of core exercises on the floor: `flutter-kicks`, `lying-windshield-wiper`, `hollow-rock`, `side-v-up`, `swimming-superman`, `slow-mountain-climber`, `long-lever-plank`, `three-point-and-two-point-plank`, `high-plank-with-opposite-arm-and-leg-raise`, `plank-pull-through`, and with an ab wheel: `ab-wheel-plank`, `ab-wheel-knee-tuck`, `kneeling-ab-wheel-rollout`, `standing-ab-wheel-rollout`.
+- New animations `campus-*` on a campus board with six rungs: ladders, double dynos, drops, switching hands, grabs and one-arm lunges, on big or small rungs and with the feet on. On the small rungs the hands have finger joints and hold a half-crimp.
 - A second, less muscular man and woman (**Neutral body** under the animation). They use the same skeleton, so every animation works with them.
 - Lock-offs that pause a pull-up at the top.
 - A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
@@ -70,6 +71,7 @@
 | `tools/sling-shoulders/` | Script that builds the six shoulder exercises in the slings |
 | `tools/sling-core/` | Script that builds the twelve core exercises with the feet in the slings |
 | `tools/floor-core/` | Script that builds the fourteen core exercises on the floor and with an ab wheel |
+| `tools/campus/` | Script that builds the thirteen exercises on the campus board |
 | `tools/hangboard/` | Scripts that build the hangboard animations and the hands with finger joints. See [their README](tools/hangboard/README.md) |
 
 ## Licence
