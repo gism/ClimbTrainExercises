@@ -10128,5 +10128,195 @@
   "frames": 525,
   "fps": 30,
   "set": "max-lift"
+ },
+ {
+  "id": "repeaters-30",
+  "name": "Repeaters 7:3 at 30%",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 300,
+  "fps": 30,
+  "set": "repeaters"
+ },
+ {
+  "id": "repeaters-40",
+  "name": "Repeaters 7:3 at 40%",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 300,
+  "fps": 30,
+  "set": "repeaters"
+ },
+ {
+  "id": "repeaters-60",
+  "name": "Repeaters 7:3 at 60%",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 300,
+  "fps": 30,
+  "set": "repeaters"
+ },
+ {
+  "id": "repeaters-80",
+  "name": "Repeaters 7:3 at 80%",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 300,
+  "fps": 30,
+  "set": "repeaters"
+ },
+ {
+  "id": "repeaters",
+  "name": "Repeaters 7:3",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "elbows",
+    "label": "Elbows bend too much",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders sink up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Lower back arches",
+    "region": "back"
+   }
+  ],
+  "frames": 300,
+  "fps": 30,
+  "set": "repeaters"
  }
 ]

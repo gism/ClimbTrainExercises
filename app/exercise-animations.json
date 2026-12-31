@@ -9577,12 +9577,12 @@
    "groupOrder": 3,
    "level": 1,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The edge shown is about 34 mm deep. This protocol uses about 20 mm.",
+   "note": "The weights are an example: a climber of 70 kg who adds 30 kg in the test. The pulley takes 30 kg off.",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "repeaters-40",
      "muscles": [
       {
        "name": "Forearms",
@@ -9612,16 +9612,11 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
-      120,
-      281
+      23,
+      190
      ]
     }
    ],
@@ -9701,12 +9696,12 @@
    "groupOrder": 2,
    "level": 1,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The edge shown is about 34 mm deep. This protocol uses about 20 mm.",
+   "note": "The weights are an example: a climber of 70 kg who adds 30 kg in the test. The pulley takes 40 kg off.",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "repeaters-30",
      "muscles": [
       {
        "name": "Forearms",
@@ -9736,16 +9731,11 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
-      120,
-      281
+      23,
+      190
      ]
     }
    ],
@@ -9827,12 +9817,12 @@
    "groupOrder": 6,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Shows one hang, not the timing of the test.",
+   "note": "",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "repeaters",
      "muscles": [
       {
        "name": "Forearms",
@@ -9862,16 +9852,11 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
-      120,
-      281
+      23,
+      190
      ]
     }
    ],
@@ -10057,12 +10042,12 @@
    "groupOrder": 4,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The edge shown is about 34 mm deep. This protocol uses about 20 mm.",
+   "note": "The weights are an example: a climber of 70 kg who adds 30 kg in the test. The pulley takes 10 kg off.",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "repeaters-60",
      "muscles": [
       {
        "name": "Forearms",
@@ -10092,16 +10077,11 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
-      120,
-      281
+      23,
+      190
      ]
     }
    ],
@@ -10157,12 +10137,12 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "The edge shown is about 34 mm deep. This protocol uses about 20 mm.",
+   "note": "The weights are an example: a climber of 70 kg who adds 30 kg in the test. 10 kg hang from the belt.",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "repeaters-80",
      "muscles": [
       {
        "name": "Forearms",
@@ -10192,16 +10172,11 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
-      120,
-      281
+      23,
+      190
      ]
     }
    ],
@@ -15366,10 +15341,10 @@
    "status": "new",
    "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
+   "note": "Shows the 7/3 protocol.",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "repeaters",
      "muscles": [
       {
        "name": "Forearms",
@@ -15399,16 +15374,11 @@
        "id": "back",
        "label": "Lower back arches",
        "region": "back"
-      },
-      {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
       }
      ],
      "hold": [
-      120,
-      281
+      23,
+      190
      ]
     }
    ],

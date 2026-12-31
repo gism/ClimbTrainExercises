@@ -2,7 +2,7 @@
 
 3D animated exercises for climbing training: 356 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
 
-**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the ten hangboard hangs, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups, the five pull-ups of the archer group, the five one-arm pull-ups, the three one-arm lock-offs, the seven power pull-ups, the wide-grip chin-up, the towel pull-up, the climbing wall lock-off, the four Frenchies, the six ring rows, the five front levers and the ten finger lifts come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
+**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the ten hangboard hangs, the five hangboard repeaters, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups, the five pull-ups of the archer group, the five one-arm pull-ups, the three one-arm lock-offs, the seven power pull-ups, the wide-grip chin-up, the towel pull-up, the climbing wall lock-off, the four Frenchies, the six ring rows, the five front levers and the ten finger lifts come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
 
 ![Hangboard hang: standing, reaching and hanging](docs/hangboard-hang.jpg)
 
@@ -30,6 +30,7 @@
 - New animations of the front lever in five stages: `front-lever-tuck`, `-advanced-tuck`, `-one-leg`, `-straddle` and `-full`. The centre of mass stays under the bar.
 - New animations of the hangboard hang with other grips: `hangboard-hang-open-hand`, `-front-three`, `-back-three`, `-front-two`, `-middle-two`, `-back-two`, `-sloper`, `-wide-pinch` and `-narrow-pinch`. Their bodies `body-palm-fingers-*` have three joints in each finger and in the thumb.
 - New animations of the finger lifts from the floor `max-lift-*`, in ten grips, on a portable board, a sloper block and pinch blocks. This equipment was drawn for this repository by the script.
+- New animations of the hangboard repeaters `repeaters-*`, in the real rhythm of 7 seconds hanging and 3 seconds rest, on an edge of 20 mm, with a pulley and counterweight or a plate on a belt. This equipment was drawn for this repository by the script.
 - A second, less muscular man and woman (**Neutral body** under the animation). They use the same skeleton, so every animation works with them.
 - Lock-offs that pause a pull-up at the top.
 - A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
@@ -56,6 +57,7 @@
 | `tools/ring-rows/` | Script that builds the six ring rows |
 | `tools/front-lever/` | Script that builds the five stages of the front lever |
 | `tools/max-lift/` | Script that builds the ten finger lifts and their blocks, board and loading pin |
+| `tools/repeaters/` | Script that builds the hangboard repeaters, their board with a 20 mm edge, belt, pulleys and plates |
 | `tools/hangboard/` | Scripts that build the hangboard animations and the hands with finger joints. See [their README](tools/hangboard/README.md) |
 
 ## Licence
