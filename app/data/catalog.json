@@ -10318,5 +10318,437 @@
   "frames": 300,
   "fps": 30,
   "set": "repeaters"
+ },
+ {
+  "id": "ring-archer-dip",
+  "name": "Ring Archer Dip",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.9
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.7
+   },
+   {
+    "name": "Obliques",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Straight arm bends and helps",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "legs",
+    "label": "Legs swing to the front",
+    "region": "hips"
+   }
+  ],
+  "frames": 240,
+  "fps": 30,
+  "set": "ring-press"
+ },
+ {
+  "id": "ring-archer-push-up",
+  "name": "Ring Archer Push-Up",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.8
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Obliques",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Straight arm bends and helps",
+    "region": "elbows"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way down",
+    "region": "chest"
+   }
+  ],
+  "frames": 240,
+  "fps": 30,
+  "set": "ring-press"
+ },
+ {
+  "id": "ring-bulgarian-dip",
+  "name": "Ring Bulgarian Dip",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.8
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Only half of the way down",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "legs",
+    "label": "Legs swing to the front",
+    "region": "hips"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "ring-press"
+ },
+ {
+  "id": "ring-bulgarian-push-up",
+  "name": "Ring Bulgarian Push-Up",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Triceps",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way down",
+    "region": "chest"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "ring-press"
+ },
+ {
+  "id": "ring-dip",
+  "name": "Ring Dip",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.9
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Only half of the way down",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "legs",
+    "label": "Legs swing to the front",
+    "region": "hips"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "ring-press"
+ },
+ {
+  "id": "ring-dip-turned-out",
+  "name": "Ring Dip, Turned Out",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.9
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.7
+   },
+   {
+    "name": "Biceps",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "turn",
+    "label": "Hands turn back to neutral",
+    "region": "wrists"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way down",
+    "region": "elbows"
+   },
+   {
+    "id": "legs",
+    "label": "Legs swing to the front",
+    "region": "hips"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "ring-press"
+ },
+ {
+  "id": "ring-pseudo-planche-push-up",
+  "name": "Ring Pseudo Planche Push-Up",
+  "muscles": [
+   {
+    "name": "Front Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Chest",
+    "share": 0.9
+   },
+   {
+    "name": "Triceps",
+    "share": 0.8
+   },
+   {
+    "name": "Biceps",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "behind",
+    "label": "Shoulders stay over the hands",
+    "region": "shoulders"
+   },
+   {
+    "id": "turn",
+    "label": "Hands turn back to neutral",
+    "region": "wrists"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "ring-press"
+ },
+ {
+  "id": "ring-push-up",
+  "name": "Ring Push-Up",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.8
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "wide",
+    "label": "Hands drift away from the body",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way down",
+    "region": "chest"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "ring-press"
+ },
+ {
+  "id": "ring-revolver-push-up",
+  "name": "Ring Revolver Push-Up",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.8
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "turn",
+    "label": "Hands turn back to neutral",
+    "region": "wrists"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way down",
+    "region": "chest"
+   }
+  ],
+  "frames": 126,
+  "fps": 30,
+  "set": "ring-press"
+ },
+ {
+  "id": "ring-support-turned-out",
+  "name": "Ring Support, Turned Out",
+  "muscles": [
+   {
+    "name": "Triceps",
+    "share": 1.0
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Biceps",
+    "share": 0.5
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "soft",
+    "label": "Elbows stay bent",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "legs",
+    "label": "Legs swing to the front",
+    "region": "hips"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "ring-press"
  }
 ]

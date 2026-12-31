@@ -7054,12 +7054,12 @@
    "groupOrder": 1,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On the floor, not rings.",
+   "note": "",
    "animations": [
     {
-     "clip": "push-up",
+     "clip": "ring-push-up",
      "muscles": [
       {
        "name": "Chest",
@@ -7075,7 +7075,7 @@
       },
       {
        "name": "Core",
-       "share": 0.4
+       "share": 0.5
       }
      ],
      "mistakes": [
@@ -7085,14 +7085,14 @@
        "region": "hips"
       },
       {
-       "id": "pike",
-       "label": "Hips are too high",
-       "region": "hips"
+       "id": "wide",
+       "label": "Hands drift away from the body",
+       "region": "elbows"
       },
       {
        "id": "half",
        "label": "Only half of the way down",
-       "region": "elbows"
+       "region": "chest"
       }
      ]
     }
@@ -7122,10 +7122,49 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "ring-revolver-push-up",
+     "muscles": [
+      {
+       "name": "Chest",
+       "share": 1.0
+      },
+      {
+       "name": "Triceps",
+       "share": 0.8
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      },
+      {
+       "id": "turn",
+       "label": "Hands turn back to neutral",
+       "region": "wrists"
+      },
+      {
+       "id": "half",
+       "label": "Only half of the way down",
+       "region": "chest"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -7151,10 +7190,53 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "ring-pseudo-planche-push-up",
+     "muscles": [
+      {
+       "name": "Front Delts",
+       "share": 1.0
+      },
+      {
+       "name": "Chest",
+       "share": 0.9
+      },
+      {
+       "name": "Triceps",
+       "share": 0.8
+      },
+      {
+       "name": "Biceps",
+       "share": 0.4
+      },
+      {
+       "name": "Core",
+       "share": 0.6
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "behind",
+       "label": "Shoulders stay over the hands",
+       "region": "shoulders"
+      },
+      {
+       "id": "turn",
+       "label": "Hands turn back to neutral",
+       "region": "wrists"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -7180,12 +7262,12 @@
    "groupOrder": 3,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On the floor, not rings.",
+   "note": "",
    "animations": [
     {
-     "clip": "wide-push-up",
+     "clip": "ring-bulgarian-push-up",
      "muscles": [
       {
        "name": "Chest",
@@ -7193,15 +7275,15 @@
       },
       {
        "name": "Front Delts",
-       "share": 0.7
+       "share": 0.8
       },
       {
        "name": "Triceps",
-       "share": 0.5
+       "share": 0.6
       },
       {
        "name": "Core",
-       "share": 0.4
+       "share": 0.5
       }
      ],
      "mistakes": [
@@ -7211,14 +7293,14 @@
        "region": "hips"
       },
       {
-       "id": "pike",
-       "label": "Hips are too high",
-       "region": "hips"
-      },
-      {
        "id": "half",
        "label": "Only half of the way down",
-       "region": "elbows"
+       "region": "chest"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
       }
      ]
     }
@@ -7248,12 +7330,12 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On the floor, not rings.",
+   "note": "",
    "animations": [
     {
-     "clip": "archer-push-up",
+     "clip": "ring-archer-push-up",
      "muscles": [
       {
        "name": "Chest",
@@ -7265,28 +7347,32 @@
       },
       {
        "name": "Front Delts",
-       "share": 0.7
+       "share": 0.8
+      },
+      {
+       "name": "Obliques",
+       "share": 0.4
       },
       {
        "name": "Core",
-       "share": 0.5
+       "share": 0.6
       }
      ],
      "mistakes": [
+      {
+       "id": "bent",
+       "label": "Straight arm bends and helps",
+       "region": "elbows"
+      },
       {
        "id": "sag",
        "label": "Hips sag",
        "region": "hips"
       },
       {
-       "id": "pike",
-       "label": "Hips are too high",
-       "region": "hips"
-      },
-      {
        "id": "half",
        "label": "Only half of the way down",
-       "region": "elbows"
+       "region": "chest"
       }
      ]
     }
@@ -7316,12 +7402,12 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On bars, not rings.",
+   "note": "",
    "animations": [
     {
-     "clip": "parallel-bar-dips",
+     "clip": "ring-dip",
      "muscles": [
       {
        "name": "Chest",
@@ -7348,9 +7434,9 @@
        "region": "shoulders"
       },
       {
-       "id": "flare",
-       "label": "Elbows flare out",
-       "region": "elbows"
+       "id": "legs",
+       "label": "Legs swing to the front",
+       "region": "hips"
       }
      ]
     }
@@ -7380,12 +7466,12 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On bars, not rings, and not wide.",
+   "note": "",
    "animations": [
     {
-     "clip": "parallel-bar-dips",
+     "clip": "ring-bulgarian-dip",
      "muscles": [
       {
        "name": "Chest",
@@ -7393,11 +7479,15 @@
       },
       {
        "name": "Triceps",
-       "share": 0.9
+       "share": 0.8
       },
       {
        "name": "Front Delts",
-       "share": 0.6
+       "share": 0.8
+      },
+      {
+       "name": "Core",
+       "share": 0.3
       }
      ],
      "mistakes": [
@@ -7412,9 +7502,9 @@
        "region": "shoulders"
       },
       {
-       "id": "flare",
-       "label": "Elbows flare out",
-       "region": "elbows"
+       "id": "legs",
+       "label": "Legs swing to the front",
+       "region": "hips"
       }
      ]
     }
@@ -7444,10 +7534,53 @@
    "groupOrder": 6,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "ring-archer-dip",
+     "muscles": [
+      {
+       "name": "Chest",
+       "share": 1.0
+      },
+      {
+       "name": "Triceps",
+       "share": 0.9
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.4
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Straight arm bends and helps",
+       "region": "elbows"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      },
+      {
+       "id": "legs",
+       "label": "Legs swing to the front",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -7473,12 +7606,12 @@
    "groupOrder": 7,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On bars, no turned-out rings.",
+   "note": "",
    "animations": [
     {
-     "clip": "parallel-bar-dips",
+     "clip": "ring-dip-turned-out",
      "muscles": [
       {
        "name": "Chest",
@@ -7490,24 +7623,28 @@
       },
       {
        "name": "Front Delts",
-       "share": 0.6
+       "share": 0.7
+      },
+      {
+       "name": "Biceps",
+       "share": 0.5
       }
      ],
      "mistakes": [
+      {
+       "id": "turn",
+       "label": "Hands turn back to neutral",
+       "region": "wrists"
+      },
       {
        "id": "half",
        "label": "Only half of the way down",
        "region": "elbows"
       },
       {
-       "id": "shrug",
-       "label": "Shoulders creep up to the ears",
-       "region": "shoulders"
-      },
-      {
-       "id": "flare",
-       "label": "Elbows flare out",
-       "region": "elbows"
+       "id": "legs",
+       "label": "Legs swing to the front",
+       "region": "hips"
       }
      ]
     }
@@ -7537,12 +7674,12 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "On bars, no turned-out rings.",
+   "note": "",
    "animations": [
     {
-     "clip": "parallel-bar-support-hold",
+     "clip": "ring-support-turned-out",
      "muscles": [
       {
        "name": "Triceps",
@@ -7550,6 +7687,10 @@
       },
       {
        "name": "Front Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Biceps",
        "share": 0.5
       },
       {
@@ -7563,14 +7704,19 @@
      ],
      "mistakes": [
       {
+       "id": "soft",
+       "label": "Elbows stay bent",
+       "region": "elbows"
+      },
+      {
        "id": "shrug",
        "label": "Shoulders creep up to the ears",
        "region": "shoulders"
       },
       {
-       "id": "slouch",
-       "label": "Upper back slouches",
-       "region": "back"
+       "id": "legs",
+       "label": "Legs swing to the front",
+       "region": "hips"
       }
      ]
     }
