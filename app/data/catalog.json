@@ -11366,5 +11366,517 @@
   "frames": 120,
   "fps": 30,
   "set": "sling-shoulders"
+ },
+ {
+  "id": "sling-back-bridge",
+  "name": "Sling Back Bridge",
+  "muscles": [
+   {
+    "name": "Glutes",
+    "share": 1.0
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.8
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Hips stay low",
+    "region": "hips"
+   },
+   {
+    "id": "knees",
+    "label": "Knees bend",
+    "region": "knees"
+   },
+   {
+    "id": "neck",
+    "label": "Head lifts off the floor",
+    "region": "neck"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-knee-tuck-body-saw",
+  "name": "Sling Knee Tuck + Body Saw",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.6
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Lats",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "Hips are too high",
+    "region": "hips"
+   }
+  ],
+  "frames": 360,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-knee-tuck-superman",
+  "name": "Sling Knee Tuck + Superman",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.6
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Lats",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "hips"
+   },
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   }
+  ],
+  "frames": 270,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-l-sit-to-reverse-plank",
+  "name": "Sling L-Sit to Reverse Plank",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.7
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.6
+   },
+   {
+    "name": "Triceps",
+    "share": 0.5
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Hips stay low",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "Head falls back",
+    "region": "neck"
+   }
+  ],
+  "frames": 195,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-oblique-crunch",
+  "name": "Sling Oblique Crunch",
+  "muscles": [
+   {
+    "name": "Obliques",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.7
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Knees stay far from the elbows",
+    "region": "knees"
+   },
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-pendulum-pike",
+  "name": "Sling Pendulum Pike",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Obliques",
+    "share": 0.9
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.7
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "hips"
+   },
+   {
+    "id": "knees",
+    "label": "Knees bend",
+    "region": "knees"
+   }
+  ],
+  "frames": 270,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-reverse-mountain-climber",
+  "name": "Sling Reverse Mountain Climber",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.8
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.7
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.5
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips drop",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Knee comes only half of the way",
+    "region": "knees"
+   },
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   }
+  ],
+  "frames": 180,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-side-plank-with-knee-tuck",
+  "name": "Sling Side Plank with Knee Tuck",
+  "muscles": [
+   {
+    "name": "Obliques",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.6
+   },
+   {
+    "name": "Abductors",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips drop",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Elbow and knee do not meet",
+    "region": "knees"
+   },
+   {
+    "id": "roll",
+    "label": "Chest rolls forward",
+    "region": "torso"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-side-plank-with-leg-raise",
+  "name": "Sling Side Plank with Leg Raise",
+  "muscles": [
+   {
+    "name": "Abductors",
+    "share": 1.0
+   },
+   {
+    "name": "Obliques",
+    "share": 0.9
+   },
+   {
+    "name": "Core",
+    "share": 0.7
+   },
+   {
+    "name": "Glutes",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips drop",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Leg lifts only a little",
+    "region": "hips"
+   },
+   {
+    "id": "roll",
+    "label": "Chest rolls forward",
+    "region": "torso"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-side-plank-with-rotating-crunch",
+  "name": "Sling Side Plank with Rotating Crunch",
+  "muscles": [
+   {
+    "name": "Obliques",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.6
+   },
+   {
+    "name": "Abductors",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips drop",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "Head drops forward",
+    "region": "neck"
+   }
+  ],
+  "frames": 162,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-side-plank-with-rotation",
+  "name": "Sling Side Plank with Rotation",
+  "muscles": [
+   {
+    "name": "Obliques",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.8
+   },
+   {
+    "name": "Abductors",
+    "share": 0.5
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips drop",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Arm reaches only half of the way",
+    "region": "shoulders"
+   },
+   {
+    "id": "neck",
+    "label": "Head drops forward",
+    "region": "neck"
+   }
+  ],
+  "frames": 138,
+  "fps": 30,
+  "set": "sling-core"
+ },
+ {
+  "id": "sling-single-leg-side-crunch",
+  "name": "Sling Single-Leg Side Crunch",
+  "muscles": [
+   {
+    "name": "Obliques",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.6
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Leg stays low",
+    "region": "hips"
+   },
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "sling-core"
  }
 ]

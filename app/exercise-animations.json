@@ -5999,12 +5999,12 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Knee tuck first, body saw second.",
+   "note": "",
    "animations": [
     {
-     "clip": "suspension-knee-tuck",
+     "clip": "sling-knee-tuck-body-saw",
      "muscles": [
       {
        "name": "Core",
@@ -6012,49 +6012,15 @@
       },
       {
        "name": "Hip Flexors",
-       "share": 0.7
-      },
-      {
-       "name": "Front Delts",
-       "share": 0.4
-      }
-     ],
-     "mistakes": [
-      {
-       "id": "sag",
-       "label": "Hips sag",
-       "region": "hips"
-      },
-      {
-       "id": "half",
-       "label": "Only half of the way",
-       "region": "hips"
-      },
-      {
-       "id": "neck",
-       "label": "Head drops forward",
-       "region": "neck"
-      }
-     ]
-    },
-    {
-     "clip": "suspension-body-saw",
-     "muscles": [
-      {
-       "name": "Core",
-       "share": 1.0
-      },
-      {
-       "name": "Front Delts",
        "share": 0.6
       },
       {
-       "name": "Lats",
-       "share": 0.4
+       "name": "Front Delts",
+       "share": 0.5
       },
       {
-       "name": "Glutes",
-       "share": 0.3
+       "name": "Lats",
+       "share": 0.5
       }
      ],
      "mistakes": [
@@ -6066,7 +6032,7 @@
       {
        "id": "half",
        "label": "Only half of the way",
-       "region": "shoulders"
+       "region": "hips"
       },
       {
        "id": "pike",
@@ -6101,12 +6067,12 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "First half only; superman part not shown.",
+   "note": "",
    "animations": [
     {
-     "clip": "suspension-knee-tuck",
+     "clip": "sling-knee-tuck-superman",
      "muscles": [
       {
        "name": "Core",
@@ -6114,11 +6080,15 @@
       },
       {
        "name": "Hip Flexors",
-       "share": 0.7
+       "share": 0.6
       },
       {
        "name": "Front Delts",
-       "share": 0.4
+       "share": 0.5
+      },
+      {
+       "name": "Lats",
+       "share": 0.5
       }
      ],
      "mistakes": [
@@ -6133,9 +6103,9 @@
        "region": "hips"
       },
       {
-       "id": "neck",
-       "label": "Head drops forward",
-       "region": "neck"
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
       }
      ]
     }
@@ -6165,10 +6135,49 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-side-plank-with-rotation",
+     "muscles": [
+      {
+       "name": "Obliques",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.8
+      },
+      {
+       "name": "Abductors",
+       "share": 0.5
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.3
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sag",
+       "label": "Hips drop",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "Arm reaches only half of the way",
+       "region": "shoulders"
+      },
+      {
+       "id": "neck",
+       "label": "Head drops forward",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6194,10 +6203,49 @@
    "groupOrder": 4,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-side-plank-with-knee-tuck",
+     "muscles": [
+      {
+       "name": "Obliques",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.6
+      },
+      {
+       "name": "Abductors",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sag",
+       "label": "Hips drop",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "Elbow and knee do not meet",
+       "region": "knees"
+      },
+      {
+       "id": "roll",
+       "label": "Chest rolls forward",
+       "region": "torso"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6223,10 +6271,49 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-side-plank-with-rotating-crunch",
+     "muscles": [
+      {
+       "name": "Obliques",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.6
+      },
+      {
+       "name": "Abductors",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sag",
+       "label": "Hips drop",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "Only half of the way",
+       "region": "hips"
+      },
+      {
+       "id": "neck",
+       "label": "Head drops forward",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6252,10 +6339,53 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-l-sit-to-reverse-plank",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.7
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.6
+      },
+      {
+       "name": "Triceps",
+       "share": 0.5
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Hips stay low",
+       "region": "hips"
+      },
+      {
+       "id": "neck",
+       "label": "Head falls back",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6281,10 +6411,53 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-reverse-mountain-climber",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.8
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.7
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.5
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sag",
+       "label": "Hips drop",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "Knee comes only half of the way",
+       "region": "knees"
+      },
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6311,12 +6484,12 @@
    "groupOrder": 1,
    "level": 1,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Knees bent, not straight legs.",
+   "note": "",
    "animations": [
     {
-     "clip": "suspension-hip-press",
+     "clip": "sling-back-bridge",
      "muscles": [
       {
        "name": "Glutes",
@@ -6324,7 +6497,11 @@
       },
       {
        "name": "Hamstrings",
-       "share": 0.9
+       "share": 0.8
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.7
       },
       {
        "name": "Core",
@@ -6334,13 +6511,18 @@
      "mistakes": [
       {
        "id": "half",
-       "label": "Hips stop too low",
+       "label": "Hips stay low",
        "region": "hips"
       },
       {
-       "id": "tempo",
-       "label": "Rushing the reps",
-       "region": "torso"
+       "id": "knees",
+       "label": "Knees bend",
+       "region": "knees"
+      },
+      {
+       "id": "neck",
+       "label": "Head lifts off the floor",
+       "region": "neck"
       }
      ]
     }
@@ -6495,10 +6677,49 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-pendulum-pike",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Obliques",
+       "share": 0.9
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.7
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Only half of the way",
+       "region": "hips"
+      },
+      {
+       "id": "knees",
+       "label": "Knees bend",
+       "region": "knees"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6524,10 +6745,49 @@
    "groupOrder": 4,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-single-leg-side-crunch",
+     "muscles": [
+      {
+       "name": "Obliques",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.6
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "Leg stays low",
+       "region": "hips"
+      },
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6617,10 +6877,49 @@
    "groupOrder": 5,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-oblique-crunch",
+     "muscles": [
+      {
+       "name": "Obliques",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.7
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "Knees stay far from the elbows",
+       "region": "knees"
+      },
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -15193,36 +15492,44 @@
    "groupOrder": 6,
    "level": 2,
    "status": "new",
-   "animationMatch": "related",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Leg raise lying on the side, no straps and no plank.",
+   "note": "The top foot is out of the sling, so that this leg can go up.",
    "animations": [
     {
-     "clip": "bodyweight-hip-abduction",
+     "clip": "sling-side-plank-with-leg-raise",
      "muscles": [
       {
        "name": "Abductors",
        "share": 1.0
       },
       {
+       "name": "Obliques",
+       "share": 0.9
+      },
+      {
+       "name": "Core",
+       "share": 0.7
+      },
+      {
        "name": "Glutes",
-       "share": 0.8
+       "share": 0.4
       }
      ],
      "mistakes": [
       {
-       "id": "side",
-       "label": "Body leans away",
-       "region": "torso"
-      },
-      {
-       "id": "roll",
-       "label": "Hips roll back",
+       "id": "sag",
+       "label": "Hips drop",
        "region": "hips"
       },
       {
-       "id": "tempo",
-       "label": "Rushing the reps",
+       "id": "half",
+       "label": "Leg lifts only a little",
+       "region": "hips"
+      },
+      {
+       "id": "roll",
+       "label": "Chest rolls forward",
        "region": "torso"
       }
      ]
