@@ -9526,10 +9526,53 @@
    "groupOrder": 2,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "inverted-knees-to-elbows",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.8
+      },
+      {
+       "name": "Obliques",
+       "share": 0.8
+      },
+      {
+       "name": "Lats",
+       "share": 0.7
+      },
+      {
+       "name": "Forearms",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Knee stays far from the elbow",
+       "region": "knees"
+      },
+      {
+       "id": "sink",
+       "label": "Upper body drops",
+       "region": "back"
+      },
+      {
+       "id": "straight",
+       "label": "Knees stay straight",
+       "region": "knees"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -9555,10 +9598,53 @@
    "groupOrder": 6,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "hanging-windshield-wiper",
+     "muscles": [
+      {
+       "name": "Obliques",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Lats",
+       "share": 0.8
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.6
+      },
+      {
+       "name": "Forearms",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "sink",
+       "label": "Upper body drops",
+       "region": "back"
+      },
+      {
+       "id": "short",
+       "label": "Legs go only half of the way down",
+       "region": "hips"
+      },
+      {
+       "id": "knees",
+       "label": "Knees bend",
+       "region": "knees"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -13379,10 +13465,37 @@
    "groupOrder": 1,
    "level": 1,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "finger-curl",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "wrist",
+       "label": "Wrist curls too",
+       "region": "wrists"
+      },
+      {
+       "id": "half",
+       "label": "Fingers open only a little",
+       "region": "wrists"
+      },
+      {
+       "id": "lift",
+       "label": "Forearms lift off the legs",
+       "region": "elbows"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -15368,10 +15481,49 @@
    "groupOrder": 4,
    "level": 2,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "landmine-rotation",
+     "muscles": [
+      {
+       "name": "Obliques",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Glutes",
+       "share": 0.3
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arms",
+       "label": "Only the arms move",
+       "region": "torso"
+      },
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      },
+      {
+       "id": "round",
+       "label": "Lower back rounds",
+       "region": "back"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -15994,10 +16146,53 @@
    "groupOrder": 3,
    "level": 2,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-overhead-squat",
+     "muscles": [
+      {
+       "name": "Quads",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.8
+      },
+      {
+       "name": "Side Delts",
+       "share": 0.6
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arms",
+       "label": "Arms drop forward",
+       "region": "shoulders"
+      },
+      {
+       "id": "arch",
+       "label": "Lower back arches",
+       "region": "back"
+      },
+      {
+       "id": "knees",
+       "label": "Knees fall in",
+       "region": "knees"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -16975,10 +17170,37 @@
    "groupOrder": 3,
    "level": 1,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Shown with the right hand. Repeat with the left hand.",
+   "animations": [
+    {
+     "clip": "hand-gripper",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "wrist",
+       "label": "Wrist bends",
+       "region": "wrists"
+      },
+      {
+       "id": "half",
+       "label": "Handles do not touch",
+       "region": "wrists"
+      },
+      {
+       "id": "shoulder",
+       "label": "Shoulder helps",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -18523,10 +18745,37 @@
    "groupOrder": 2,
    "level": 1,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Shown with an open hand on a hangboard, with both feet on the floor. A table edge or a block works too. This is not a treatment plan.",
+   "animations": [
+    {
+     "clip": "finger-pulley-rehab-isometrics",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "load",
+       "label": "Too much weight: the feet leave the floor",
+       "region": "hips"
+      },
+      {
+       "id": "crimp",
+       "label": "Full crimp",
+       "region": "wrists"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -18720,10 +18969,37 @@
    "groupOrder": 2,
    "level": 2,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "Shown with the left hand. Repeat with the right hand.",
+   "animations": [
+    {
+     "clip": "edge-finger-curl",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "wrist",
+       "label": "Wrist curls too",
+       "region": "wrists"
+      },
+      {
+       "id": "half",
+       "label": "Fingers open only a little",
+       "region": "wrists"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],

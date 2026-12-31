@@ -12494,7 +12494,7 @@
    }
   ],
   "frames": 334,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12540,7 +12540,7 @@
    }
   ],
   "frames": 226,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12586,7 +12586,7 @@
    }
   ],
   "frames": 334,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12632,7 +12632,7 @@
    }
   ],
   "frames": 342,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12678,7 +12678,7 @@
    }
   ],
   "frames": 342,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12724,7 +12724,7 @@
    }
   ],
   "frames": 412,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12774,7 +12774,7 @@
    }
   ],
   "frames": 294,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12820,7 +12820,7 @@
    }
   ],
   "frames": 288,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12866,7 +12866,7 @@
    }
   ],
   "frames": 258,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12912,7 +12912,7 @@
    }
   ],
   "frames": 294,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -12962,7 +12962,7 @@
    }
   ],
   "frames": 158,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -13008,7 +13008,7 @@
    }
   ],
   "frames": 134,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
  },
  {
@@ -13054,7 +13054,307 @@
    }
   ],
   "frames": 134,
-  "fps": 30,
+  "fps": 48,
   "set": "campus"
+ },
+ {
+  "id": "hanging-windshield-wiper",
+  "name": "Hanging Windshield Wiper",
+  "muscles": [
+   {
+    "name": "Obliques",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Lats",
+    "share": 0.8
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.6
+   },
+   {
+    "name": "Forearms",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sink",
+    "label": "Upper body drops",
+    "region": "back"
+   },
+   {
+    "id": "short",
+    "label": "Legs go only half of the way down",
+    "region": "hips"
+   },
+   {
+    "id": "knees",
+    "label": "Knees bend",
+    "region": "knees"
+   }
+  ],
+  "frames": 285,
+  "fps": 30,
+  "set": "bar-sling-landmine"
+ },
+ {
+  "id": "inverted-knees-to-elbows",
+  "name": "Inverted Knees to Elbows",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.8
+   },
+   {
+    "name": "Obliques",
+    "share": 0.8
+   },
+   {
+    "name": "Lats",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Knee stays far from the elbow",
+    "region": "knees"
+   },
+   {
+    "id": "sink",
+    "label": "Upper body drops",
+    "region": "back"
+   },
+   {
+    "id": "straight",
+    "label": "Knees stay straight",
+    "region": "knees"
+   }
+  ],
+  "frames": 228,
+  "fps": 30,
+  "set": "bar-sling-landmine"
+ },
+ {
+  "id": "landmine-rotation",
+  "name": "Landmine Rotation",
+  "muscles": [
+   {
+    "name": "Obliques",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Glutes",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arms",
+    "label": "Only the arms move",
+    "region": "torso"
+   },
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   },
+   {
+    "id": "round",
+    "label": "Lower back rounds",
+    "region": "back"
+   }
+  ],
+  "frames": 144,
+  "fps": 30,
+  "set": "bar-sling-landmine"
+ },
+ {
+  "id": "sling-overhead-squat",
+  "name": "Sling Overhead Squat",
+  "muscles": [
+   {
+    "name": "Quads",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.8
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arms",
+    "label": "Arms drop forward",
+    "region": "shoulders"
+   },
+   {
+    "id": "arch",
+    "label": "Lower back arches",
+    "region": "back"
+   },
+   {
+    "id": "knees",
+    "label": "Knees fall in",
+    "region": "knees"
+   }
+  ],
+  "frames": 132,
+  "fps": 30,
+  "set": "bar-sling-landmine"
+ },
+ {
+  "id": "edge-finger-curl",
+  "name": "Edge Finger Curl",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "wrist",
+    "label": "Wrist curls too",
+    "region": "wrists"
+   },
+   {
+    "id": "half",
+    "label": "Fingers open only a little",
+    "region": "wrists"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "finger-curls"
+ },
+ {
+  "id": "finger-curl",
+  "name": "Finger Curl",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "wrist",
+    "label": "Wrist curls too",
+    "region": "wrists"
+   },
+   {
+    "id": "half",
+    "label": "Fingers open only a little",
+    "region": "wrists"
+   },
+   {
+    "id": "lift",
+    "label": "Forearms lift off the legs",
+    "region": "elbows"
+   }
+  ],
+  "frames": 108,
+  "fps": 30,
+  "set": "finger-curls"
+ },
+ {
+  "id": "finger-pulley-rehab-isometrics",
+  "name": "Finger Pulley Rehab Isometrics",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "load",
+    "label": "Too much weight: the feet leave the floor",
+    "region": "hips"
+   },
+   {
+    "id": "crimp",
+    "label": "Full crimp",
+    "region": "wrists"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 378,
+  "fps": 30,
+  "set": "finger-curls"
+ },
+ {
+  "id": "hand-gripper",
+  "name": "Hand Gripper",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "wrist",
+    "label": "Wrist bends",
+    "region": "wrists"
+   },
+   {
+    "id": "half",
+    "label": "Handles do not touch",
+    "region": "wrists"
+   },
+   {
+    "id": "shoulder",
+    "label": "Shoulder helps",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 102,
+  "fps": 30,
+  "set": "finger-curls"
  }
 ]
