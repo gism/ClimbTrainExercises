@@ -10934,5 +10934,437 @@
   "frames": 138,
   "fps": 30,
   "set": "handstand"
+ },
+ {
+  "id": "plank-scapular-circles",
+  "name": "Plank Scapular Circles",
+  "muscles": [
+   {
+    "name": "Upper Back",
+    "share": 1.0
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.7
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Shoulders hardly move",
+    "region": "shoulders"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "scapular"
+ },
+ {
+  "id": "quadruped-scapular-circles",
+  "name": "Quadruped Scapular Circles",
+  "muscles": [
+   {
+    "name": "Upper Back",
+    "share": 1.0
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Shoulders hardly move",
+    "region": "shoulders"
+   },
+   {
+    "id": "sag",
+    "label": "Lower back sags",
+    "region": "back"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "scapular"
+ },
+ {
+  "id": "ring-plank-scapular-circles",
+  "name": "Ring Plank Scapular Circles",
+  "muscles": [
+   {
+    "name": "Upper Back",
+    "share": 1.0
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.8
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Shoulders hardly move",
+    "region": "shoulders"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "scapular"
+ },
+ {
+  "id": "sling-plank-scapular-circles",
+  "name": "Sling Plank Scapular Circles",
+  "muscles": [
+   {
+    "name": "Upper Back",
+    "share": 1.0
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.8
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Shoulders hardly move",
+    "region": "shoulders"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "scapular"
+ },
+ {
+  "id": "sling-cuban-press",
+  "name": "Sling Cuban Press",
+  "muscles": [
+   {
+    "name": "Rear Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.6
+   },
+   {
+    "name": "Triceps",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "low",
+    "label": "Elbows drop below the shoulders",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   }
+  ],
+  "frames": 180,
+  "fps": 30,
+  "set": "sling-shoulders"
+ },
+ {
+  "id": "sling-cuban-rotation",
+  "name": "Sling Cuban Rotation",
+  "muscles": [
+   {
+    "name": "Rear Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Traps",
+    "share": 0.6
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "low",
+    "label": "Elbows drop below the shoulders",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "shoulders"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "sling-shoulders"
+ },
+ {
+  "id": "sling-external-rotation",
+  "name": "Sling External Rotation",
+  "muscles": [
+   {
+    "name": "Rear Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.6
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "away",
+    "label": "Elbows leave the body",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "shoulders"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "sling-shoulders"
+ },
+ {
+  "id": "sling-lambda-fly",
+  "name": "Sling Lambda Fly",
+  "muscles": [
+   {
+    "name": "Traps",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "shoulders"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   }
+  ],
+  "frames": 114,
+  "fps": 30,
+  "set": "sling-shoulders"
+ },
+ {
+  "id": "sling-snow-angel",
+  "name": "Sling Snow Angel",
+  "muscles": [
+   {
+    "name": "Rear Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Traps",
+    "share": 0.8
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   }
+  ],
+  "frames": 180,
+  "fps": 30,
+  "set": "sling-shoulders"
+ },
+ {
+  "id": "sling-wall-slide",
+  "name": "Sling Wall Slide",
+  "muscles": [
+   {
+    "name": "Front Delts",
+    "share": 1.0
+   },
+   {
+    "name": "Side Delts",
+    "share": 0.7
+   },
+   {
+    "name": "Traps",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "Lower back arches",
+    "region": "back"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "shoulders"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "sling-shoulders"
  }
 ]

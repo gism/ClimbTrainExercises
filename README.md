@@ -2,7 +2,7 @@
 
 3D animated exercises for climbing training: 356 exercises in 62 groups, on a male and a female body, with common mistakes to compare.
 
-**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the ten hangboard hangs, the five hangboard repeaters, the ten ring push-ups, ring dips and ring support, the elevated pike push-up, the three wall handstand push-ups, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups, the five pull-ups of the archer group, the five one-arm pull-ups, the three one-arm lock-offs, the seven power pull-ups, the wide-grip chin-up, the towel pull-up, the climbing wall lock-off, the four Frenchies, the six ring rows, the five front levers and the ten finger lifts come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
+**This project is based on [talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) by Mustafa Cihat Aykaş.** The player, the bodies and all animations except the ten hangboard hangs, the five hangboard repeaters, the ten ring push-ups, ring dips and ring support, the elevated pike push-up, the three wall handstand push-ups, the four scapular circles, the six shoulder exercises in the slings, the two close-grip pull-ups, the three ring pull-ups, the three uneven-grip pull-ups, the five pull-ups of the archer group, the five one-arm pull-ups, the three one-arm lock-offs, the seven power pull-ups, the wide-grip chin-up, the towel pull-up, the climbing wall lock-off, the four Frenchies, the six ring rows, the five front levers and the ten finger lifts come from that repository. If you want the full library of 680 exercises, or the players for iPhone and Android, go there.
 
 ![Hangboard hang: standing, reaching and hanging](docs/hangboard-hang.jpg)
 
@@ -33,6 +33,8 @@
 - New animations of the hangboard repeaters `repeaters-*`, in the real rhythm of 7 seconds hanging and 3 seconds rest, on an edge of 20 mm, with a pulley and counterweight or a plate on a belt. This equipment was drawn for this repository by the script.
 - New animations of the push-ups, dips and support on gymnastics rings: `ring-push-up`, `ring-revolver-push-up`, `ring-pseudo-planche-push-up`, `ring-bulgarian-push-up`, `ring-archer-push-up`, `ring-dip`, `ring-bulgarian-dip`, `ring-archer-dip`, `ring-dip-turned-out` and `ring-support-turned-out`.
 - New animations of the vertical push-ups: `elevated-pike-push-up`, `wall-handstand-push-up`, `wall-handstand-push-up-lowering-only` and `wall-handstand-push-up-on-parallettes`.
+- New animations of the circles of the shoulder blades `*-scapular-circles`, on the knees, in a plank, with the feet in slings and on rings.
+- New animations of shoulder exercises in the slings: `sling-lambda-fly`, `sling-snow-angel`, `sling-external-rotation`, `sling-cuban-rotation`, `sling-cuban-press` and `sling-wall-slide`.
 - A second, less muscular man and woman (**Neutral body** under the animation). They use the same skeleton, so every animation works with them.
 - Lock-offs that pause a pull-up at the top.
 - A list with groups that open and close, search, and filters for video, animation, in the app, Marc proposal and TalktoFit library, with the number of exercises they give.
@@ -62,6 +64,8 @@
 | `tools/repeaters/` | Script that builds the hangboard repeaters, their board with a 20 mm edge, belt, pulleys and plates |
 | `tools/ring-press/` | Script that builds the ten push-ups, dips and support on rings |
 | `tools/handstand/` | Script that builds the elevated pike push-up and the wall handstand push-ups |
+| `tools/scapular-circles/` | Script that builds the four scapular circles |
+| `tools/sling-shoulders/` | Script that builds the six shoulder exercises in the slings |
 | `tools/hangboard/` | Scripts that build the hangboard animations and the hands with finger joints. See [their README](tools/hangboard/README.md) |
 
 ## Licence

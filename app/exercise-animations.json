@@ -6841,10 +6841,49 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-lambda-fly",
+     "muscles": [
+      {
+       "name": "Traps",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.9
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.8
+      },
+      {
+       "name": "Core",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Only half of the way",
+       "region": "shoulders"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6870,10 +6909,49 @@
    "groupOrder": 4,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-wall-slide",
+     "muscles": [
+      {
+       "name": "Front Delts",
+       "share": 1.0
+      },
+      {
+       "name": "Side Delts",
+       "share": 0.7
+      },
+      {
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arch",
+       "label": "Lower back arches",
+       "region": "back"
+      },
+      {
+       "id": "half",
+       "label": "Only half of the way",
+       "region": "shoulders"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -6899,12 +6977,12 @@
    "groupOrder": 1,
    "level": 1,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "One arm on a cable, not straps.",
+   "note": "",
    "animations": [
     {
-     "clip": "cable-external-rotation",
+     "clip": "sling-external-rotation",
      "muscles": [
       {
        "name": "Rear Delts",
@@ -6912,24 +6990,28 @@
       },
       {
        "name": "Upper Back",
-       "share": 0.5
+       "share": 0.6
+      },
+      {
+       "name": "Core",
+       "share": 0.3
       }
      ],
      "mistakes": [
       {
        "id": "away",
-       "label": "Elbow leaves the side",
+       "label": "Elbows leave the body",
        "region": "elbows"
       },
       {
        "id": "half",
        "label": "Only half of the way",
-       "region": "arms"
+       "region": "shoulders"
       },
       {
-       "id": "tempo",
-       "label": "Rushing the reps",
-       "region": "torso"
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
       }
      ]
     }
@@ -6958,45 +7040,49 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Starts from straight arms.",
+   "note": "",
    "animations": [
     {
-     "clip": "suspension-shoulder-scarecrow",
+     "clip": "sling-cuban-rotation",
      "muscles": [
       {
        "name": "Rear Delts",
        "share": 1.0
       },
       {
-       "name": "Upper Back",
-       "share": 0.8
+       "name": "Side Delts",
+       "share": 0.6
       },
       {
        "name": "Traps",
        "share": 0.6
       },
       {
+       "name": "Upper Back",
+       "share": 0.6
+      },
+      {
        "name": "Core",
-       "share": 0.4
+       "share": 0.3
       }
      ],
      "mistakes": [
       {
-       "id": "sag",
-       "label": "Hips sag",
-       "region": "hips"
-      },
-      {
-       "id": "half",
-       "label": "Elbows stop too early",
+       "id": "low",
+       "label": "Elbows drop below the shoulders",
        "region": "elbows"
       },
       {
-       "id": "shrug",
-       "label": "Shoulders creep up to the ears",
+       "id": "half",
+       "label": "Only half of the way",
        "region": "shoulders"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
       }
      ]
     }
@@ -7025,10 +7111,53 @@
    "groupOrder": 5,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-snow-angel",
+     "muscles": [
+      {
+       "name": "Rear Delts",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.9
+      },
+      {
+       "name": "Traps",
+       "share": 0.8
+      },
+      {
+       "name": "Side Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -8134,10 +8263,49 @@
    "groupOrder": 2,
    "level": 1,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "quadruped-scapular-circles",
+     "muscles": [
+      {
+       "name": "Upper Back",
+       "share": 1.0
+      },
+      {
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Shoulders hardly move",
+       "region": "shoulders"
+      },
+      {
+       "id": "sag",
+       "label": "Lower back sags",
+       "region": "back"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -8163,10 +8331,49 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "plank-scapular-circles",
+     "muscles": [
+      {
+       "name": "Upper Back",
+       "share": 1.0
+      },
+      {
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.7
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Shoulders hardly move",
+       "region": "shoulders"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -8192,10 +8399,49 @@
    "groupOrder": 4,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "sling-plank-scapular-circles",
+     "muscles": [
+      {
+       "name": "Upper Back",
+       "share": 1.0
+      },
+      {
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.8
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Shoulders hardly move",
+       "region": "shoulders"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -8993,10 +9239,49 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "ring-plank-scapular-circles",
+     "muscles": [
+      {
+       "name": "Upper Back",
+       "share": 1.0
+      },
+      {
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Core",
+       "share": 0.8
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
+      },
+      {
+       "id": "half",
+       "label": "Shoulders hardly move",
+       "region": "shoulders"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -9086,49 +9371,53 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "With a light bar, not straps.",
+   "note": "",
    "animations": [
     {
-     "clip": "cuban-press",
+     "clip": "sling-cuban-press",
      "muscles": [
       {
-       "name": "Front Delts",
+       "name": "Rear Delts",
        "share": 1.0
       },
       {
        "name": "Side Delts",
-       "share": 0.9
+       "share": 0.8
       },
       {
-       "name": "Rear Delts",
+       "name": "Traps",
+       "share": 0.7
+      },
+      {
+       "name": "Upper Back",
        "share": 0.6
       },
       {
        "name": "Triceps",
-       "share": 0.5
+       "share": 0.4
       },
       {
-       "name": "Traps",
-       "share": 0.5
+       "name": "Core",
+       "share": 0.4
       }
      ],
      "mistakes": [
       {
-       "id": "arch",
-       "label": "Lower back arches",
-       "region": "back"
+       "id": "low",
+       "label": "Elbows drop below the shoulders",
+       "region": "elbows"
       },
       {
-       "id": "neck",
-       "label": "Head drops forward",
-       "region": "neck"
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
       },
       {
-       "id": "tempo",
-       "label": "Rushing the reps",
-       "region": "torso"
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
       }
      ]
     }
