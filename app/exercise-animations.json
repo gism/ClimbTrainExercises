@@ -13360,12 +13360,12 @@
    "groupOrder": 2,
    "level": 2,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Standard plank, arms not extended.",
+   "note": "",
    "animations": [
     {
-     "clip": "front-plank-on-elbows",
+     "clip": "long-lever-plank",
      "muscles": [
       {
        "name": "Core",
@@ -13373,22 +13373,22 @@
       },
       {
        "name": "Front Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Lats",
        "share": 0.4
       },
       {
        "name": "Glutes",
-       "share": 0.3
-      },
-      {
-       "name": "Quads",
-       "share": 0.3
+       "share": 0.4
       }
      ],
      "mistakes": [
       {
        "id": "sag",
-       "label": "Hips sag",
-       "region": "hips"
+       "label": "Lower back sags",
+       "region": "back"
       },
       {
        "id": "pike",
@@ -13397,7 +13397,7 @@
       },
       {
        "id": "neck",
-       "label": "Head drops forward",
+       "label": "Head hangs down",
        "region": "neck"
       }
      ]
@@ -13427,10 +13427,49 @@
    "groupOrder": 3,
    "level": 2,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "",
-   "animations": [],
+   "note": "The hand lies on the handle of the dumbbell, the fingers do not close around it.",
+   "animations": [
+    {
+     "clip": "plank-pull-through",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Obliques",
+       "share": 0.8
+      },
+      {
+       "name": "Lats",
+       "share": 0.5
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "roll",
+       "label": "Hips turn",
+       "region": "hips"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      },
+      {
+       "id": "pike",
+       "label": "Hips are too high",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -13589,10 +13628,41 @@
    "groupOrder": 2,
    "level": 1,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "flutter-kicks",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.9
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arch",
+       "label": "Lower back arches",
+       "region": "back"
+      },
+      {
+       "id": "high",
+       "label": "Legs kick too high",
+       "region": "hips"
+      },
+      {
+       "id": "knees",
+       "label": "Knees bend",
+       "region": "knees"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -13618,12 +13688,12 @@
    "groupOrder": 2,
    "level": 1,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Both arms and legs lift together, not alternating.",
+   "note": "",
    "animations": [
     {
-     "clip": "supermans",
+     "clip": "swimming-superman",
      "muscles": [
       {
        "name": "Lower Back",
@@ -13648,19 +13718,19 @@
      ],
      "mistakes": [
       {
-       "id": "over",
-       "label": "Going up too far",
-       "region": "back"
-      },
-      {
        "id": "neck",
-       "label": "Head is thrown back",
+       "label": "Head tips back",
        "region": "neck"
       },
       {
-       "id": "tempo",
-       "label": "Rushing the reps",
-       "region": "torso"
+       "id": "knees",
+       "label": "Knees bend",
+       "region": "knees"
+      },
+      {
+       "id": "high",
+       "label": "Lower back is pulled too far",
+       "region": "back"
       }
      ]
     }
@@ -13689,24 +13759,16 @@
    "groupOrder": 5,
    "level": 2,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Static hold, no rocking.",
+   "note": "",
    "animations": [
     {
-     "clip": "hollow-body-hold",
+     "clip": "hollow-rock",
      "muscles": [
       {
        "name": "Core",
        "share": 1.0
-      },
-      {
-       "name": "Hip Flexors",
-       "share": 0.4
-      },
-      {
-       "name": "Obliques",
-       "share": 0.4
       },
       {
        "name": "Hip Flexors",
@@ -13716,18 +13778,18 @@
      "mistakes": [
       {
        "id": "arch",
-       "label": "Lower back lifts off the floor",
+       "label": "Lower back arches",
        "region": "back"
       },
       {
-       "id": "neck",
-       "label": "Chin is pulled to the chest",
-       "region": "neck"
+       "id": "knees",
+       "label": "Knees bend",
+       "region": "knees"
       },
       {
-       "id": "tempo",
-       "label": "Rushing the reps",
-       "region": "torso"
+       "id": "low",
+       "label": "Shoulders stay on the floor",
+       "region": "shoulders"
       }
      ]
     }
@@ -14333,10 +14395,49 @@
    "groupOrder": 5,
    "level": 2,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "ab-wheel-plank",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.5
+      },
+      {
+       "name": "Glutes",
+       "share": 0.4
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arch",
+       "label": "Lower back arches",
+       "region": "back"
+      },
+      {
+       "id": "pike",
+       "label": "Hips fold",
+       "region": "hips"
+      },
+      {
+       "id": "neck",
+       "label": "Head hangs down",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -14362,12 +14463,12 @@
    "groupOrder": 6,
    "level": 2,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Feet in straps, not on an ab wheel.",
+   "note": "",
    "animations": [
     {
-     "clip": "suspension-knee-tuck",
+     "clip": "ab-wheel-knee-tuck",
      "muscles": [
       {
        "name": "Core",
@@ -14379,7 +14480,11 @@
       },
       {
        "name": "Front Delts",
-       "share": 0.4
+       "share": 0.5
+      },
+      {
+       "name": "Quads",
+       "share": 0.3
       }
      ],
      "mistakes": [
@@ -14394,9 +14499,9 @@
        "region": "hips"
       },
       {
-       "id": "neck",
-       "label": "Head drops forward",
-       "region": "neck"
+       "id": "back",
+       "label": "Shoulders drift back",
+       "region": "shoulders"
       }
      ]
     }
@@ -14423,10 +14528,53 @@
    "groupOrder": 2,
    "level": 3,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "standing-ab-wheel-rollout",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.8
+      },
+      {
+       "name": "Triceps",
+       "share": 0.5
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.5
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "arch",
+       "label": "Lower back arches",
+       "region": "back"
+      },
+      {
+       "id": "pike",
+       "label": "Hips stay high",
+       "region": "hips"
+      },
+      {
+       "id": "half",
+       "label": "Only half of the way",
+       "region": "hips"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -14452,12 +14600,12 @@
    "groupOrder": 1,
    "level": 2,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "With straps, not a wheel or barbell.",
+   "note": "",
    "animations": [
     {
-     "clip": "suspension-kneeling-rollout",
+     "clip": "kneeling-ab-wheel-rollout",
      "muscles": [
       {
        "name": "Core",
@@ -14465,7 +14613,7 @@
       },
       {
        "name": "Lats",
-       "share": 0.6
+       "share": 0.7
       },
       {
        "name": "Triceps",
@@ -14478,19 +14626,19 @@
      ],
      "mistakes": [
       {
-       "id": "sag",
-       "label": "Hips sag",
+       "id": "arch",
+       "label": "Lower back arches",
+       "region": "back"
+      },
+      {
+       "id": "pike",
+       "label": "Hips fold",
        "region": "hips"
       },
       {
        "id": "half",
        "label": "Only half of the way",
-       "region": "shoulders"
-      },
-      {
-       "id": "neck",
-       "label": "Head drops forward",
-       "region": "neck"
+       "region": "hips"
       }
      ]
     }
@@ -14589,10 +14737,45 @@
    "groupOrder": 7,
    "level": 2,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "side-v-up",
+     "muscles": [
+      {
+       "name": "Obliques",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.7
+      },
+      {
+       "name": "Abductors",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Only a small lift",
+       "region": "hips"
+      },
+      {
+       "id": "roll",
+       "label": "Body rolls back",
+       "region": "torso"
+      },
+      {
+       "id": "knees",
+       "label": "Knees bend",
+       "region": "knees"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -14707,12 +14890,12 @@
    "groupOrder": 1,
    "level": 1,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Normal speed, not slow.",
+   "note": "",
    "animations": [
     {
-     "clip": "mountain-climber",
+     "clip": "slow-mountain-climber",
      "muscles": [
       {
        "name": "Core",
@@ -14720,32 +14903,28 @@
       },
       {
        "name": "Hip Flexors",
-       "share": 0.8
+       "share": 0.7
       },
       {
        "name": "Front Delts",
        "share": 0.5
-      },
-      {
-       "name": "Quads",
-       "share": 0.4
       }
      ],
      "mistakes": [
       {
        "id": "pike",
-       "label": "Hips are too high",
+       "label": "Hips go up",
        "region": "hips"
       },
       {
-       "id": "neck",
-       "label": "Head drops forward",
-       "region": "neck"
+       "id": "half",
+       "label": "Knee comes only half of the way",
+       "region": "knees"
       },
       {
-       "id": "tempo",
-       "label": "Rushing the reps",
-       "region": "torso"
+       "id": "bent",
+       "label": "Elbows bend",
+       "region": "elbows"
       }
      ]
     }
@@ -14904,10 +15083,45 @@
    "groupOrder": 4,
    "level": 2,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "lying-windshield-wiper",
+     "muscles": [
+      {
+       "name": "Obliques",
+       "share": 1.0
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.6
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "lift",
+       "label": "Shoulder lifts off the floor",
+       "region": "shoulders"
+      },
+      {
+       "id": "half",
+       "label": "Only half of the way",
+       "region": "hips"
+      },
+      {
+       "id": "knees",
+       "label": "Knees bend",
+       "region": "knees"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -14934,10 +15148,49 @@
    "groupOrder": 6,
    "level": 2,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "three-point-and-two-point-plank",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Obliques",
+       "share": 0.7
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.6
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "roll",
+       "label": "Hips turn",
+       "region": "hips"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      },
+      {
+       "id": "neck",
+       "label": "Head hangs down",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -15037,10 +15290,53 @@
    "groupOrder": 7,
    "level": 2,
    "status": "new",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "high-plank-with-opposite-arm-and-leg-raise",
+     "muscles": [
+      {
+       "name": "Core",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.7
+      },
+      {
+       "name": "Obliques",
+       "share": 0.6
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "roll",
+       "label": "Hips turn",
+       "region": "hips"
+      },
+      {
+       "id": "sag",
+       "label": "Hips sag",
+       "region": "hips"
+      },
+      {
+       "id": "neck",
+       "label": "Head hangs down",
+       "region": "neck"
+      }
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],

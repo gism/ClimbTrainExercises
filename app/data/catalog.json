@@ -11878,5 +11878,577 @@
   "frames": 150,
   "fps": 30,
   "set": "sling-core"
+ },
+ {
+  "id": "ab-wheel-knee-tuck",
+  "name": "Ab Wheel Knee Tuck",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.7
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Quads",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "hips"
+   },
+   {
+    "id": "back",
+    "label": "Shoulders drift back",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 132,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "ab-wheel-plank",
+  "name": "Ab Wheel Plank",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.5
+   },
+   {
+    "name": "Glutes",
+    "share": 0.4
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "Lower back arches",
+    "region": "back"
+   },
+   {
+    "id": "pike",
+    "label": "Hips fold",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "Head hangs down",
+    "region": "neck"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "flutter-kicks",
+  "name": "Flutter Kicks",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.9
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "Lower back arches",
+    "region": "back"
+   },
+   {
+    "id": "high",
+    "label": "Legs kick too high",
+    "region": "hips"
+   },
+   {
+    "id": "knees",
+    "label": "Knees bend",
+    "region": "knees"
+   }
+  ],
+  "frames": 48,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "high-plank-with-opposite-arm-and-leg-raise",
+  "name": "High Plank with Opposite Arm and Leg Raise",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.7
+   },
+   {
+    "name": "Obliques",
+    "share": 0.6
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "roll",
+    "label": "Hips turn",
+    "region": "hips"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "Head hangs down",
+    "region": "neck"
+   }
+  ],
+  "frames": 210,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "hollow-rock",
+  "name": "Hollow Rock",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "Lower back arches",
+    "region": "back"
+   },
+   {
+    "id": "knees",
+    "label": "Knees bend",
+    "region": "knees"
+   },
+   {
+    "id": "low",
+    "label": "Shoulders stay on the floor",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 60,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "kneeling-ab-wheel-rollout",
+  "name": "Kneeling Ab Wheel Rollout",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.7
+   },
+   {
+    "name": "Triceps",
+    "share": 0.4
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "Lower back arches",
+    "region": "back"
+   },
+   {
+    "id": "pike",
+    "label": "Hips fold",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "hips"
+   }
+  ],
+  "frames": 132,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "long-lever-plank",
+  "name": "Long-Lever Plank",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Lats",
+    "share": 0.4
+   },
+   {
+    "name": "Glutes",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "sag",
+    "label": "Lower back sags",
+    "region": "back"
+   },
+   {
+    "id": "pike",
+    "label": "Hips are too high",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "Head hangs down",
+    "region": "neck"
+   }
+  ],
+  "frames": 120,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "lying-windshield-wiper",
+  "name": "Lying Windshield Wiper",
+  "muscles": [
+   {
+    "name": "Obliques",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "lift",
+    "label": "Shoulder lifts off the floor",
+    "region": "shoulders"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "hips"
+   },
+   {
+    "id": "knees",
+    "label": "Knees bend",
+    "region": "knees"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "plank-pull-through",
+  "name": "Plank Pull-Through",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Obliques",
+    "share": 0.8
+   },
+   {
+    "name": "Lats",
+    "share": 0.5
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "roll",
+    "label": "Hips turn",
+    "region": "hips"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "Hips are too high",
+    "region": "hips"
+   }
+  ],
+  "frames": 192,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "side-v-up",
+  "name": "Side V-Up",
+  "muscles": [
+   {
+    "name": "Obliques",
+    "share": 1.0
+   },
+   {
+    "name": "Core",
+    "share": 0.7
+   },
+   {
+    "name": "Abductors",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Only a small lift",
+    "region": "hips"
+   },
+   {
+    "id": "roll",
+    "label": "Body rolls back",
+    "region": "torso"
+   },
+   {
+    "id": "knees",
+    "label": "Knees bend",
+    "region": "knees"
+   }
+  ],
+  "frames": 96,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "slow-mountain-climber",
+  "name": "Slow Mountain Climber",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.7
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "pike",
+    "label": "Hips go up",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Knee comes only half of the way",
+    "region": "knees"
+   },
+   {
+    "id": "bent",
+    "label": "Elbows bend",
+    "region": "elbows"
+   }
+  ],
+  "frames": 210,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "standing-ab-wheel-rollout",
+  "name": "Standing Ab Wheel Rollout",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.8
+   },
+   {
+    "name": "Triceps",
+    "share": 0.5
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.5
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "Lower back arches",
+    "region": "back"
+   },
+   {
+    "id": "pike",
+    "label": "Hips stay high",
+    "region": "hips"
+   },
+   {
+    "id": "half",
+    "label": "Only half of the way",
+    "region": "hips"
+   }
+  ],
+  "frames": 162,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "swimming-superman",
+  "name": "Swimming Superman",
+  "muscles": [
+   {
+    "name": "Lower Back",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.5
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "neck",
+    "label": "Head tips back",
+    "region": "neck"
+   },
+   {
+    "id": "knees",
+    "label": "Knees bend",
+    "region": "knees"
+   },
+   {
+    "id": "high",
+    "label": "Lower back is pulled too far",
+    "region": "back"
+   }
+  ],
+  "frames": 150,
+  "fps": 30,
+  "set": "floor-core"
+ },
+ {
+  "id": "three-point-and-two-point-plank",
+  "name": "Three-Point and Two-Point Plank",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Obliques",
+    "share": 0.7
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.6
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "roll",
+    "label": "Hips turn",
+    "region": "hips"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "neck",
+    "label": "Head hangs down",
+    "region": "neck"
+   }
+  ],
+  "frames": 270,
+  "fps": 30,
+  "set": "floor-core"
  }
 ]
