@@ -9628,5 +9628,505 @@
   "frames": 378,
   "fps": 30,
   "set": "climbasics"
+ },
+ {
+  "id": "max-lift-half-crimp",
+  "name": "Max Lift, Half-Crimp",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
+ },
+ {
+  "id": "max-lift-open-hand",
+  "name": "Max Lift, Open Hand",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
+ },
+ {
+  "id": "max-lift-front-three",
+  "name": "Max Lift, Front Three",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
+ },
+ {
+  "id": "max-lift-back-three",
+  "name": "Max Lift, Back Three",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
+ },
+ {
+  "id": "max-lift-front-two",
+  "name": "Max Lift, Front Two",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
+ },
+ {
+  "id": "max-lift-middle-two",
+  "name": "Max Lift, Middle Two",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
+ },
+ {
+  "id": "max-lift-back-two",
+  "name": "Max Lift, Back Two",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
+ },
+ {
+  "id": "max-lift-sloper",
+  "name": "Max Lift, Sloper",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
+ },
+ {
+  "id": "max-lift-wide-pinch",
+  "name": "Max Lift, Wide Pinch",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
+ },
+ {
+  "id": "max-lift-narrow-pinch",
+  "name": "Max Lift, Narrow Pinch",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max-lift"
  }
 ]

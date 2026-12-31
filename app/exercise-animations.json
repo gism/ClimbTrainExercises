@@ -4877,10 +4877,61 @@
    "groupOrder": 9,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-wide-pinch",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -4909,10 +4960,61 @@
    "groupOrder": 10,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-narrow-pinch",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -4941,10 +5043,61 @@
    "groupOrder": 1,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-half-crimp",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -4973,10 +5126,61 @@
    "groupOrder": 2,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-open-hand",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5005,10 +5209,61 @@
    "groupOrder": 3,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-front-three",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5037,10 +5292,61 @@
    "groupOrder": 4,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-back-three",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5069,10 +5375,61 @@
    "groupOrder": 8,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-sloper",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5101,10 +5458,61 @@
    "groupOrder": 5,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-front-two",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5133,10 +5541,61 @@
    "groupOrder": 6,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-middle-two",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
@@ -5165,10 +5624,61 @@
    "groupOrder": 7,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "none",
+   "animationMatch": "exact",
    "holdFrame": null,
    "note": "",
-   "animations": [],
+   "animations": [
+    {
+     "clip": "max-lift-back-two",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ],
+     "hold": [
+      52,
+      214
+     ]
+    }
+   ],
    "sources": [
     "marc"
    ],
