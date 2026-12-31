@@ -24634,6 +24634,567 @@
    "requirementTags": "Hangboard, Door Frame",
    "type": "fitness",
    "muscleGroups": "Forearm flexors, Core, Obliques, Latissimus dorsi, Gluteus medius"
+  },
+  {
+   "_id": null,
+   "sheetRow": 15,
+   "displayName": "Front Lever Row",
+   "aliases": [
+    "Front Lever Pull-Up",
+    "Tuck Front Lever Row",
+    "Front Lever Rows"
+   ],
+   "category": "Pull",
+   "group": "Lat Pulldown & Lever",
+   "groupOrder": 4,
+   "level": 3,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "The first animation is with the knees bent (advanced tuck), the second with the full front lever.",
+   "animations": [
+    {
+     "clip": "front-lever-row",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.9
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.6
+      },
+      {
+       "name": "Forearms",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "The bar stays far from the body",
+       "region": "elbows"
+      },
+      {
+       "id": "arch",
+       "label": "Lower back arches and the hips drop",
+       "region": "back"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    },
+    {
+     "clip": "front-lever-row-full",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.9
+      },
+      {
+       "name": "Core",
+       "share": 0.9
+      },
+      {
+       "name": "Biceps",
+       "share": 0.7
+      },
+      {
+       "name": "Rear Delts",
+       "share": 0.6
+      },
+      {
+       "name": "Forearms",
+       "share": 0.5
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "The bar stays far from the body",
+       "region": "elbows"
+      },
+      {
+       "id": "arch",
+       "label": "Lower back arches and the hips drop",
+       "region": "back"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Upper Body, Core",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Hang from a bar with an overhand (pronated) grip, a little wider than the shoulders.</p></li><li><p>Go up into a front lever that you can hold for at least 8 seconds: tuck, advanced tuck or full.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Keep the back horizontal and pull the bar towards the lower ribs, with the elbows going down along the body.</p></li><li><p>Hold for half a second, then lower slowly until the arms are straight.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>3–5 sets of 3–6 repetitions, with 3 minutes of rest.</p></li><li><p>Move to a harder lever only when all the repetitions stay horizontal.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>The hips stay at the height of the shoulders the whole time.</p></li><li><p>Learn the hold first, with Front Lever Progressions.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The bar stays far from the body.</p></li><li><p>The lower back arches and the hips drop.</p></li><li><p>Shoulders creep up to the ears.</p></li></ul></li></ol>",
+   "shortDescription": "A pull-up with the body held horizontal in a front lever. Trains pulling and body tension for steep walls.",
+   "notes": "",
+   "requirementTags": "Pull-Up bar, Rings",
+   "type": "fitness",
+   "muscleGroups": "Latissimus dorsi, Rhomboids, Rear deltoid, Biceps, Core"
+  },
+  {
+   "_id": null,
+   "sheetRow": 16,
+   "displayName": "Rope Climb",
+   "aliases": [
+    "Gym Rope Climb",
+    "Legless Rope Climb",
+    "Arms-Only Rope Climb"
+   ],
+   "category": "Pull",
+   "group": "Power Pull-Up",
+   "groupOrder": 9,
+   "level": 3,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Shown over a short distance, without the legs.",
+   "animations": [
+    {
+     "clip": "rope-climb",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.9
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.6
+      },
+      {
+       "name": "Hip Flexors",
+       "share": 0.3
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "kick",
+       "label": "Legs kick to help",
+       "region": "knees"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Power, Upper Body",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Hold a thick gym rope with both hands, one above the other, with the arms almost straight.</p></li><li><p>Lift the feet and keep the knees a little bent in front of the body.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Pull the upper hand down to the chest and reach up with the other hand.</p></li><li><p>Climb hand over hand with fast, even pulls and without the legs.</p></li><li><p>Come down slowly, hand under hand.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>3–8 climbs, with at least 3 minutes of rest. A few fast climbs are better than many slow ones.</p></li><li><p>To make it easier, clamp the rope with the feet or climb only half of it.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>Never slide or drop down. It loads the elbows and the shoulders suddenly and burns the hands.</p></li><li><p>If you lose control, clamp the rope with the feet at once.</p></li><li><p>Use a mat under the rope and stop before the arms fail.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The body swings.</p></li><li><p>The legs kick to help.</p></li><li><p>Shoulders creep up to the ears.</p></li></ul></li></ol>",
+   "shortDescription": "Climbs a gym rope with the arms only. Trains pulling power, lock-off and grip together.",
+   "notes": "",
+   "requirementTags": "Gym Rope, Mat",
+   "type": "fitness",
+   "muscleGroups": "Latissimus dorsi, Biceps, Brachialis, Forearm flexors, Core"
+  },
+  {
+   "_id": null,
+   "sheetRow": 17,
+   "displayName": "Bachar Ladder",
+   "aliases": [
+    "Inverted Ladder",
+    "Rope Ladder Climb",
+    "Bachar Ladder Climb"
+   ],
+   "category": "Climbing Power",
+   "group": "Campus Ladder",
+   "groupOrder": 5,
+   "level": 3,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "",
+   "animations": [
+    {
+     "clip": "bachar-ladder",
+     "muscles": [
+      {
+       "name": "Lats",
+       "share": 1.0
+      },
+      {
+       "name": "Biceps",
+       "share": 0.9
+      },
+      {
+       "name": "Forearms",
+       "share": 0.8
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.8
+      },
+      {
+       "name": "Core",
+       "share": 0.7
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "swing",
+       "label": "Body swings",
+       "region": "hips"
+      },
+      {
+       "id": "loose",
+       "label": "Hanging on loose, straight arms",
+       "region": "elbows"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Power, Upper Body",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Use a ladder with round rungs that hangs at an angle over you, about 20–45 degrees from vertical.</p></li><li><p>Stand under it, hold a rung with both hands and lift the feet.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Pull up and reach the next rung with one hand, then the one after it with the other hand.</p></li><li><p>Climb hand over hand without the feet.</p></li><li><p>Come down the same way, slowly and with bent arms.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>3–5 climbs of 6–10 moves, with 3–5 minutes of rest.</p></li><li><p>No more than twice a week.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>The ladder moves, so keep the core tight.</p></li><li><p>Known for elbow and shoulder overload when it is used too much. Start with few climbs, and stop at any pain there.</p></li><li><p>First be able to do Campus Ladder, Big Rungs with control.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The body swings.</p></li><li><p>Hanging on loose, straight arms.</p></li><li><p>Shoulders creep up to the ears.</p></li></ul></li></ol>",
+   "shortDescription": "Climbs the underside of a leaning rope ladder with the arms only. Trains pulling and lock-off on something that moves.",
+   "notes": "",
+   "requirementTags": "Bachar Ladder, Mat",
+   "type": "fitness",
+   "muscleGroups": "Latissimus dorsi, Biceps, Rhomboids, Forearm flexors, Core"
+  },
+  {
+   "_id": null,
+   "sheetRow": 18,
+   "displayName": "Compression Squeeze",
+   "aliases": [
+    "Ball Squeeze",
+    "Swiss Ball Squeeze",
+    "Compression Hold"
+   ],
+   "category": "Push",
+   "group": "Chest Press",
+   "groupOrder": 7,
+   "level": 1,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "The hold is shorter here than in the text.",
+   "animations": [
+    {
+     "clip": "compression-squeeze",
+     "muscles": [
+      {
+       "name": "Chest",
+       "share": 1.0
+      },
+      {
+       "name": "Front Delts",
+       "share": 0.7
+      },
+      {
+       "name": "Biceps",
+       "share": 0.7
+      },
+      {
+       "name": "Core",
+       "share": 0.5
+      },
+      {
+       "name": "Forearms",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "half",
+       "label": "Only a light press",
+       "region": "wrists"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      },
+      {
+       "id": "back",
+       "label": "Upper body leans back",
+       "region": "back"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Upper Body, Bouldering",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Stand with the knees a little bent and hold a big ball in front of the chest, one palm on each side.</p></li><li><p>The elbows are a little bent and the shoulders down.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Press the palms together as hard as you can hold for the whole time.</p></li><li><p>Breathe, then let go slowly.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>4–6 holds of 8–15 seconds, with 1–2 minutes of rest.</p></li><li><p>To make it harder, use a wide box or volume that you cannot squash, lift it, or lower the hands.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>Think of an arete or a round volume: the force goes inwards, from the chest.</p></li><li><p>Change the width and the height of the hands between sets, because strength improves most in the position you train.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>Only a light press.</p></li><li><p>Shoulders creep up to the ears.</p></li><li><p>The upper body leans back.</p></li></ul></li></ol>",
+   "shortDescription": "Squeezes a big ball between the palms. Trains the inward force for aretes, volumes and compression boulders.",
+   "notes": "",
+   "requirementTags": "Stability Ball",
+   "type": "fitness",
+   "muscleGroups": "Pectoralis major, Anterior deltoid, Biceps, Serratus anterior, Core"
+  },
+  {
+   "_id": null,
+   "sheetRow": 19,
+   "displayName": "Max Hang, Full Crimp",
+   "aliases": [
+    "Full Crimp Hang",
+    "Full Crimp Max Hang",
+    "Closed Crimp Hang"
+   ],
+   "category": "Fingers & Grip",
+   "group": "Max Hang",
+   "groupOrder": 14,
+   "level": 3,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Only for very experienced climbers. Read the key points first.",
+   "animations": [
+    {
+     "clip": "max-hang-full-crimp",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.5
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.4
+      },
+      {
+       "name": "Core",
+       "share": 0.2
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Elbows are straight",
+       "region": "elbows"
+      },
+      {
+       "id": "shoulders",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      },
+      {
+       "id": "grip",
+       "label": "The grip opens",
+       "region": "wrists"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Finger Strength",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Put the fingertips on an edge of about 20 mm, bend the middle joints sharply so that the end joints bend back, and lay the thumb over the index finger.</p></li><li><p>Shoulders down, elbows a little bent.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Lift the feet slowly and hold without moving.</p></li><li><p>Step down before the grip opens.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>Start with the feet on the floor or with a pulley: 3 hangs of 5–7 seconds at about half of your half-crimp load, once a week.</p></li><li><p>Later: 3–5 hangs of 5–7 seconds with a margin of 3 seconds, and at least 3 minutes of rest. Raise the load slowly over months.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>This grip puts very high force on the joints and pulleys of the fingers. Lattice Training advises to train it on the wall instead of a hangboard, unless you are very experienced.</p></li><li><p>Only for adults with several years of finger training and no finger injury.</p></li><li><p>Stop at once at any pain or a pop in a finger, and see a doctor or physiotherapist.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>Elbows are straight.</p></li><li><p>Shoulders creep up to the ears.</p></li><li><p>The grip opens.</p></li></ul></li></ol>",
+   "shortDescription": "A short hang with a closed crimp and the thumb over the index finger. High load, only for very experienced climbers.",
+   "notes": "",
+   "requirementTags": "Hangboard",
+   "type": "fitness",
+   "muscleGroups": "Flexor digitorum profundus, Flexor digitorum superficialis, Forearm flexors, Thumb flexors"
+  },
+  {
+   "_id": null,
+   "sheetRow": 20,
+   "displayName": "Minimum Edge Hang",
+   "aliases": [
+    "Minimum Edge Hangs",
+    "MED Hangs",
+    "Small Edge Hang"
+   ],
+   "category": "Fingers & Grip",
+   "group": "Max Hang",
+   "groupOrder": 15,
+   "level": 3,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Shown on an edge of 10 mm. The hang is shorter here than in the text.",
+   "animations": [
+    {
+     "clip": "minimum-edge-hang",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Lats",
+       "share": 0.5
+      },
+      {
+       "name": "Upper Back",
+       "share": 0.4
+      },
+      {
+       "name": "Core",
+       "share": 0.2
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "straight",
+       "label": "Elbows are straight",
+       "region": "elbows"
+      },
+      {
+       "id": "shoulders",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
+      },
+      {
+       "id": "grip",
+       "label": "The grip opens",
+       "region": "wrists"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Finger Strength, Half-Crimp",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Find the smallest edge that you can hold for about 15 seconds without added weight.</p></li><li><p>Use a half-crimp, with the shoulders down and the elbows a little bent.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Lift the feet slowly and hang for 12 seconds, so that about 3 seconds are left.</p></li><li><p>Step down with control before the grip opens.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>2–5 hangs of 5–15 seconds, leaving 1–5 seconds in reserve, with 3–5 minutes of rest.</p></li><li><p>To make it harder, use a smaller edge instead of more weight.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>Skin and sharp edges limit this exercise. Use a rounded edge and stop when the skin hurts.</p></li><li><p>Usually done for some weeks after a block of hangs with added weight.</p></li><li><p>Not a first hangboard exercise. Be used to Max Hang, Half-Crimp first.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>Elbows are straight.</p></li><li><p>Shoulders creep up to the ears.</p></li><li><p>The grip opens.</p></li></ul></li></ol>",
+   "shortDescription": "A hang without added weight on the smallest edge you can hold. Trains finger strength for small holds.",
+   "notes": "",
+   "requirementTags": "Hangboard",
+   "type": "fitness",
+   "muscleGroups": "Flexor digitorum profundus, Flexor digitorum superficialis, Forearm flexors"
+  },
+  {
+   "_id": null,
+   "sheetRow": 21,
+   "displayName": "Max Lift, Full Crimp",
+   "aliases": [
+    "Full Crimp Lift",
+    "Full Crimp No-Hang",
+    "Closed Crimp Lift"
+   ],
+   "category": "Fingers & Grip",
+   "group": "Max Lift (No-Hang)",
+   "groupOrder": 12,
+   "level": 3,
+   "status": "proposed",
+   "animationMatch": "exact",
+   "holdFrame": null,
+   "note": "Only for very experienced climbers. Read the key points first.",
+   "animations": [
+    {
+     "clip": "max-lift-full-crimp",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
+       "id": "back",
+       "label": "The lower back rounds",
+       "region": "back"
+      },
+      {
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "climbing"
+   ],
+   "videoId": null,
+   "tag": "Strength, Finger Strength",
+   "description": "<ol><li><p><strong>Starting Position:</strong></p><ul><li><p>Hang weight from a portable edge. Put the fingertips on the edge, bend the middle joints sharply and lay the thumb over the index finger.</p></li><li><p>Keep the back and the arm straight.</p></li></ul></li><li><p><strong>Execution:</strong></p><ul><li><p>Build up the force slowly and lift the weight by pushing with the legs.</p></li><li><p>Hold for 5–7 seconds and put it down with control.</p></li></ul></li><li><p><strong>Sets and Load:</strong></p><ul><li><p>Start: 3 lifts with each hand at about half of your half-crimp load, once a week.</p></li><li><p>Later: 3–5 lifts of 5–7 seconds with a margin of 3 seconds, and at least 3 minutes of rest. Raise the load slowly over months.</p></li></ul></li><li><p><strong>Key Points:</strong></p><ul><li><p>The load can be set exactly, so it is the safer way to start with this grip than hanging.</p></li><li><p>The grip puts very high force on the joints and pulleys of the fingers. Only for adults with several years of finger training and no finger injury.</p></li><li><p>Stop at once at any pain or a pop in a finger, and see a doctor or physiotherapist.</p></li></ul></li><li><p><strong>Common Mistakes:</strong></p><ul><li><p>The lower back rounds.</p></li><li><p>The arm bends to pull.</p></li><li><p>The body leans to the side.</p></li></ul></li></ol>",
+   "shortDescription": "A one-hand lift from the floor with a closed crimp and the thumb over the index finger. Only for very experienced climbers.",
+   "notes": "",
+   "requirementTags": "Portable Hangboard, Weight Plates",
+   "type": "fitness",
+   "muscleGroups": "Flexor digitorum profundus, Flexor digitorum superficialis, Forearm flexors, Thumb flexors"
   }
  ],
  "workbook": "climbasics_20261231.xlsm"

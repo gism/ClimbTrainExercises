@@ -14076,5 +14076,381 @@
   "frames": 150,
   "fps": 30,
   "set": "climbing strength"
+ },
+ {
+  "id": "bachar-ladder",
+  "name": "Bachar Ladder",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Forearms",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.7
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "loose",
+    "label": "Hanging on loose, straight arms",
+    "region": "elbows"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 244,
+  "fps": 30,
+  "set": "climbing pulls"
+ },
+ {
+  "id": "compression-squeeze",
+  "name": "Compression Squeeze",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.7
+   },
+   {
+    "name": "Biceps",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   },
+   {
+    "name": "Forearms",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Only a light press",
+    "region": "wrists"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "back",
+    "label": "Upper body leans back",
+    "region": "back"
+   }
+  ],
+  "frames": 240,
+  "fps": 30,
+  "set": "climbing pulls"
+ },
+ {
+  "id": "front-lever-row-full",
+  "name": "Front Lever Row",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.7
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Forearms",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "The bar stays far from the body",
+    "region": "elbows"
+   },
+   {
+    "id": "arch",
+    "label": "Lower back arches and the hips drop",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 387,
+  "fps": 30,
+  "set": "climbing pulls"
+ },
+ {
+  "id": "front-lever-row",
+  "name": "Front Lever Row",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.9
+   },
+   {
+    "name": "Core",
+    "share": 0.9
+   },
+   {
+    "name": "Biceps",
+    "share": 0.7
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.6
+   },
+   {
+    "name": "Forearms",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "The bar stays far from the body",
+    "region": "elbows"
+   },
+   {
+    "id": "arch",
+    "label": "Lower back arches and the hips drop",
+    "region": "back"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 387,
+  "fps": 30,
+  "set": "climbing pulls"
+ },
+ {
+  "id": "rope-climb",
+  "name": "Rope Climb",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.9
+   },
+   {
+    "name": "Forearms",
+    "share": 0.9
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.7
+   },
+   {
+    "name": "Core",
+    "share": 0.6
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "kick",
+    "label": "Legs kick to help",
+    "region": "knees"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 260,
+  "fps": 30,
+  "set": "climbing pulls"
+ },
+ {
+  "id": "max-hang-full-crimp",
+  "name": "Max Hang, Full Crimp",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.5
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.2
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Elbows are straight",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "grip",
+    "label": "The grip opens",
+    "region": "wrists"
+   }
+  ],
+  "frames": 372,
+  "fps": 30,
+  "set": "finger health"
+ },
+ {
+  "id": "minimum-edge-hang",
+  "name": "Minimum Edge Hang",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.5
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.2
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Elbows are straight",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "grip",
+    "label": "The grip opens",
+    "region": "wrists"
+   }
+  ],
+  "frames": 372,
+  "fps": 30,
+  "set": "finger health"
+ },
+ {
+  "id": "max-lift-full-crimp",
+  "name": "Max Lift, Full Crimp",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.6
+   },
+   {
+    "name": "Lower Back",
+    "share": 0.6
+   },
+   {
+    "name": "Quads",
+    "share": 0.5
+   },
+   {
+    "name": "Traps",
+    "share": 0.4
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "back",
+    "label": "The lower back rounds",
+    "region": "back"
+   },
+   {
+    "id": "elbows",
+    "label": "The arm bends to pull",
+    "region": "elbows"
+   },
+   {
+    "id": "torso",
+    "label": "The body leans to the side",
+    "region": "torso"
+   }
+  ],
+  "frames": 525,
+  "fps": 30,
+  "set": "max lift"
  }
 ]

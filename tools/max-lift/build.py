@@ -1,6 +1,6 @@
-"""Builds the ten finger lifts from the floor (max lifts, no-hangs): a block or a portable board on a loading pin, first the left hand, then the right.
+"""Builds the eleven finger lifts from the floor (max lifts, no-hangs): a block or a portable board on a loading pin, first the left hand, then the right.
 
-    TALKTOFIT=/path/to/talktofit-3d-exercises APP=app/data OUT=out python3 tools/max-lift/build.py
+    TALKTOFIT=/path/to/talktofit-3d-exercises APP=app/data OUT=out python3 tools/max-lift/build.py [half-crimp ...]
 
 The movement of the body comes from the tools of talktofit-3d-exercises (commit bb23e63), the hands with finger joints from tools/hangboard/grips.py.
 Needs numpy and scipy, and numba to be fast. Copy `clips` and `equipment` from OUT into app/data. The bodies are the ones of grips.py.
@@ -76,6 +76,17 @@ def crimp(H):
     return pose, top, deep.max(), np.mean([q[:, 0].mean() for q in T]), yaw, [round(1000 * float(d - deep.max() + .032)) for d in deep], roll
 
 
+def full_crimp(H):
+    """Like the half-crimp, with the end joints bent back and the thumb over the index finger. Returns the same as crimp."""
+    pose, _, _, _, _, _, roll = crimp(H); k = H.k['L']; lean = G.rz(roll); bend = [[a + 14, b + 14, -26] for a, b, _ in pose['bend']]; bend[3] = [bend[2][0] + 10, bend[2][1] + 4, -24]; pose = dict(pose, bend=bend, thumb=[((-.45, .80, -.40), (.6, -.1, -.8)), ((-.05, .93, -.36), (.7, .1, -.7)), ((.35, .90, -.22), (.6, .2, -.75))])
+    tip = lambda i: (H.points(pose) @ lean.T)[(k['own'] == i) & (k['W'][:, 3 + 3 * i] > .8)]; top = min(np.percentile(tip(i)[:, 1], 6) for i in range(4))
+    for i in range(4):          # every finger as high as the shortest one
+        lo, hi = bend[i][0] - 5, bend[i][0] + 40
+        for _ in range(14): bend[i][0] = (lo + hi) / 2; lo, hi = (bend[i][0], hi) if np.percentile(tip(i)[:, 1], 6) > top else (lo, bend[i][0])
+        bend[i][0] = lo
+    turned = lambda a: [tip(i) @ Rn.from_euler('y', a, degrees=True).as_matrix().T for i in range(4)]; yaw = min(range(-6, 25), key=lambda a: np.ptp([q[:, 2].min() for q in turned(a)])); T = turned(yaw); deep = np.array([-q[:, 2].min() for q in T]); return pose, top, deep.max(), np.mean([q[:, 0].mean() for q in T]), yaw, [round(1000 * float(d - deep.max() + .032)) for d in deep], roll
+
+
 def grip(H, name):
     """pose, turns, and the block: mesh, middle of the pads along it, its place from the hand (y, z) in the room, how far it goes up and down from there"""
     if name in ('wide-pinch', 'narrow-pinch'):
@@ -84,7 +95,7 @@ def grip(H, name):
         a = np.radians(45); pose, line, mid, P = G.slope(H, 45.); z = -.02
         for _ in range(20): y = (line - z * np.cos(a)) / np.sin(a); z = np.percentile(P[(P[:, 1] < y - .002) & (P[:, 1] > y - .055), 2], 1) - .001
         return pose, {}, 'sloper-block', mid, -y + SLOPE[1][0], z - SLOPE[1][1], .026, .094
-    if name == 'half-crimp': pose, up, deep, mid, yaw, on, roll = crimp(H)
+    if name in ('half-crimp', 'full-crimp'): pose, up, deep, mid, yaw, on, roll = (crimp if name == 'half-crimp' else full_crimp)(H)
     else: g = G.GRIPS['hangboard-hang-' + name]; roll = g['roll']; pose, up, deep, mid, yaw, on = G.edge(H, g)
     Q = H.points(pose) @ (Rn.from_euler('y', yaw, degrees=True).as_matrix() @ G.rz(roll)).T; y, z = Q[:, 1] - up + LIP, Q[:, 2] + deep + FLOOR + .002; room = float(np.clip((FRONT - z[(y < LIP - .002) & (y > LIP - WALL)]).max(initial=0) - .0025, 0, max(min(on) / 1000 - .008, 0)))
     print(f'   {name}: bends', [[round(float(a)) for a in b] for b in pose['bend']], 'mm on the edge', on, f'room {1000 * room:.0f}')
@@ -177,7 +188,7 @@ def timeline():
     way = [(40, 0), (40, .4), (20, 1.7), (20, .35), (0, 1.3), (0, 2.0), (20, 1.4), (20, .25), (40, 1.4), (40, .3), (60, 1.7), (60, .35), (80, 1.3), (80, 2.0), (60, 1.4), (60, .25), (40, 1.4)]; T = np.cumsum([s for _, s in way]); t = np.arange(round(T[-1] * 30)) / 30; return (np.interp(t, T, [k for k, _ in way]) / 80).astype('<f4')
 
 
-NAMES = ('half-crimp', 'open-hand', 'front-three', 'back-three', 'front-two', 'middle-two', 'back-two', 'sloper', 'wide-pinch', 'narrow-pinch')
+NAMES = ('half-crimp', 'full-crimp', 'open-hand', 'front-three', 'back-three', 'front-two', 'middle-two', 'back-two', 'sloper', 'wide-pinch', 'narrow-pinch')
 def main():
     tmp = OUT / 'tmp'
     for d in ('clips', 'equipment', 'tmp/clips', 'tmp/equipment'): (OUT / d).mkdir(parents=True, exist_ok=True)
@@ -185,7 +196,7 @@ def main():
     of = mistakes.of; mistakes.of = lambda e: WRONG if e['set'] == 'max-lift' else of(e)
     for sex in ('male', 'female'):
         base = body(sex, tmp); R, H, J, names, _ = G.body(sex); assert J == base[3], (J, base[3]); sha = clip_head(G.APP + f'clips/hangboard-hang-sloper-{sex}.bin')['rigHash']
-        for name in NAMES: print(name, sex); lift(name, sex, base, R, H, names, sha)
+        for name in sys.argv[1:] or NAMES: print(name, sex); lift(name, sex, base, R, H, names, sha)
 def clip_head(f): b = Path(f).read_bytes(); return json.loads(b[8:struct.unpack('<I', b[4:8])[0]])
 
 

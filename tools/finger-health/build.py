@@ -1,5 +1,5 @@
 """Builds the finger extension with a rubber band, the tendon glides, the wide pinch with wrist extension, the recruitment pull, the low-intensity hang,
-the one-arm hang on an edge and the one-arm tension hold in a door frame.
+the one-arm hang on an edge, the one-arm tension hold in a door frame, the full crimp hang and the hang on a small edge.
 
     TALKTOFIT=/path/to/talktofit-3d-exercises APP=app/data OUT=out python3 tools/finger-health/build.py [name ...]
 
@@ -117,6 +117,20 @@ def easy_hang(sex):
     top = float(arrays['goodRigid'][0, 0, 1]); home = h['camera']['from']; arrays.update(F.seeds(sex, 'hips', 'wrists', 'shoulders')); h.update(paths={k: k for k in P}, guides=dict(load=F.view((0, 1.10 * s, .05), 2.3 * s, home, .7, .12), grip=F.view((.225, top - .02, 0), .55, (.75, .20, -.65), 1., .055), shrug=h['guides']['shoulders'])); F.write('low-intensity-hang', sex, h, arrays)
 
 
+# --- hangs of 7 seconds: with a full crimp, and with a half-crimp on an edge of 10 mm
+def small_board(m): L.prism(m, [(-.055, 0), (.085, 0), (.085, -.018), (-.055, -.018)], .30, .005, L.WOOD); L.prism(m, [(-.024, .010), (0, .010), (0, -.004), (-.024, -.004)], .29, .003, 0xB58F5E)
+def hang(sex, name):
+    hands = F.Hands(sex); H = hands.H; h, sec = F.read(f'{G.APP}clips/repeaters-{sex}.bin'); _, _, old = G.old(sex); S, X = sized(sex), .225; half = L.crimp(H); full = L.full_crimp(H); g = G.GRIPS['hangboard-hang-open-hand']; o = G.edge(H, g); opened = (*o[:5], None, g['roll']); ix = hands.J.index
+    lift = next(i for i in range(57) if old['good'][i][ix('footL')][1, 3] - old['good'][0][ix('footL')][1, 3] > .002 or i > 41); w = ss((np.arange(63) - lift) / (56 - lift)); print(name, sex, 'bends', [[round(float(a)) for a in b] for b in full[0]['bend']], 'mm on the edge', full[5])
+    def path(M, grip, rise):
+        pose, up, deep, mid, yaw, _, roll = grip; M = M.copy(); M[:, :, 1, 3] += (rise * w)[:, None]; return G.moved(M, sex, hands.J, H, hands.names, pose, X - mid, -yaw, roll=roll, drop=half[1] - up - rise * w, depth=half[2] - deep)
+    crimped = name == 'max-hang-full-crimp'; own, other_ = (full, half) if crimped else (half, opened); low = lambda q: .021 * S - (q[1] - half[1]); P = {'good': path(old['good'], own, low(own)), 'straight': path(old['good'], own, low(own) - .025), 'shoulders': path(old['shoulders'], own, half[1] - own[1]), 'grip': path(old['good'], other_, low(other_))}
+    arrays = dict(depth=F.cycle([(0, 0), (0, .3), (56, 2.6), (62, 1.8), (56, 1.7), (62, 1.8), (56, 1.7), (0, 2.2), (0, .3)]) / 62, faces=sec['faces'])
+    for k, m in P.items(): arrays[k] = m.astype('<f4'); arrays[k + 'Parts'] = sec['goodParts']; arrays[k + 'Rigid'] = sec['goodRigid']
+    arrays.update(F.seeds(sex, 'elbows', 'shoulders', 'wrists')); top = float(np.frombuffer(sec['goodRigid'], '<f4').reshape(63, -1, 7)[0, 0, 1])
+    h.update(rigid=['hangboard-20-mm' if crimped else 'hangboard-10-mm'], paths={k: k for k in P}, guides=dict(straight=dict(h['guides']['elbows']), shoulders=h['guides']['shoulders'], grip=F.view((.225, top - .02, 0), .55, (.75, .20, -.65), 1., .055))); F.write(name, sex, h, arrays)
+
+
 # --- one arm on an edge of 20 mm. The climber looks to z+, the edge ends at z = 0
 RATE, HALF = 24, .20
 HIGH = dict(edge=2.30, door=2.16)
@@ -160,12 +174,14 @@ def one_arm(sex, crimp, kind):
 
 
 def main():
-    tmp = OUT / 'tmp'; want = sys.argv[1:] or ['band', 'glides', 'pinch', 'recruit', 'easy', 'edge', 'door']
+    tmp = OUT / 'tmp'; want = sys.argv[1:] or ['band', 'glides', 'pinch', 'recruit', 'easy', 'edge', 'door', 'full', 'small']
     for d in ('clips', 'equipment', 'tmp/clips', 'tmp/equipment'): (OUT / d).mkdir(parents=True, exist_ok=True)
-    B.DATA = tmp; of = mistakes.of; mistakes.of = lambda e: WRONG[e['id']] if e['set'] == SET else of(e); L.shapes.make(anchor).save(OUT / 'equipment', 'floor-anchor')
+    B.DATA = tmp; of = mistakes.of; mistakes.of = lambda e: WRONG[e['id']] if e['set'] == SET else of(e); L.shapes.make(anchor).save(OUT / 'equipment', 'floor-anchor'); L.shapes.make(small_board).save(OUT / 'equipment', 'hangboard-10-mm')
     for sex in ('male', 'female'):
         for name, make in (('band', band), ('glides', glides), ('pinch', wide_pinch), ('recruit', recruit), ('easy', easy_hang)):
             if name in want: make(sex)
+        if 'full' in want: hang(sex, 'max-hang-full-crimp')
+        if 'small' in want: hang(sex, 'minimum-edge-hang')
         if {'edge', 'door'} & set(want):
             crimp = C.Crimp(sex); [one_arm(sex, crimp, k) for k in ('edge', 'door') if k in want]
 
