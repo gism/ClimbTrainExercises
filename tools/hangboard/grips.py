@@ -178,14 +178,15 @@ def between(a, b, t):
     return dict(bend=[mixv(p, q) for p, q in zip(a['bend'], b['bend'])], spread=np.array(a['spread']) * (1 - t) + np.array(b['spread']) * t, thumb=[(mixv(p[0], q[0]), mixv(p[1], q[1])) for p, q in zip(a['thumb'], b['thumb'])])
 
 
-def moved(M, sex, J, H, names, pose, x, turn, tilt=0., roll=0., drop=0.):
-    """The hang with the hands at +-x, turned by `turn` around the forearm, closing into `pose`. M: key poses of the old clip."""
+def moved(M, sex, J, H, names, pose, x, turn, tilt=0., roll=0., drop=0., depth=0.):
+    """The hang with the hands at +-x, turned by `turn` around the forearm, closing into `pose`. M: key poses of the old clip. drop: how far the hands go up, one number or one for each key pose; depth: and towards the climber."""
+    drop = np.broadcast_to(drop, len(M))
     ix = J.index; _, CG = consts(sex, False); _, CP = consts(sex, True); n1 = 57; out = np.zeros((len(M), len(names), 3, 4)); out[:, :19] = M; fr = lambda a, n: np.stack([un(a), un(n), np.cross(un(a), un(n))], 1)
     for s, g in (('L', -1), ('R', 1)):
         S0, E0 = CG[s][:2]; Op, Rp = CP[s][3], CP[s][2]; axis = un(Op - E0); end = M[n1 - 1, ix('grip' + s)][:, 3]; last = None
         for i, m in enumerate(M):
             u = min(i / (n1 - 1), 1); reach = np.clip(u / .56, 0, 1); f = ss(reach); U, F, G = (m[ix(n + s)] for n in ('upper', 'fore0', 'grip')); S, E, W = ap(U, S0), ap(U, E0), G[:, 3].copy(); l1, l2 = np.linalg.norm(E - S), np.linalg.norm(W - E)
-            new = W + np.array([g * x - end[0], drop, 0]) * f; v = new - S; d = min(np.linalg.norm(v), (l1 + l2) * .9995); a = un(v); pole = E - S; pole = un(pole - (pole @ a) * a); ca = (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d); E2 = S + a * l1 * ca + pole * l1 * np.sqrt(max(0, 1 - ca * ca)); W2 = S + a * d
+            new = W + np.array([g * x - end[0], drop[i], depth]) * f; v = new - S; d = min(np.linalg.norm(v), (l1 + l2) * .9995); a = un(v); pole = E - S; pole = un(pole - (pole @ a) * a); ca = (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d); E2 = S + a * l1 * ca + pole * l1 * np.sqrt(max(0, 1 - ca * ca)); W2 = S + a * d
             n0, n = np.cross(E - S, W - E), np.cross(E2 - S, W2 - E2); RU = fr(E2 - S, n) @ fr(E - S, n0).T @ U[:, :3]; RF = fr(W2 - E2, n) @ fr(W - E, n0).T @ F[:, :3]
             local = Rn.from_euler('y', g * turn * f, degrees=True).as_matrix() @ rx(tilt * f) @ rz(g * -1 * roll * f); Gk = G[:, :3] @ local
             q = Rn.from_matrix(RF.T @ Gk @ Rp.T).as_quat(); tw = 2 * np.arctan2(q[:3] @ axis, q[3])

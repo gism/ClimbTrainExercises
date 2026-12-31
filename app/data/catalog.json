@@ -13356,5 +13356,299 @@
   "frames": 102,
   "fps": 30,
   "set": "finger-curls"
+ },
+ {
+  "id": "clap-push-up",
+  "name": "Clap Push-Up",
+  "muscles": [
+   {
+    "name": "Chest",
+    "share": 1.0
+   },
+   {
+    "name": "Triceps",
+    "share": 0.9
+   },
+   {
+    "name": "Front Delts",
+    "share": 0.8
+   },
+   {
+    "name": "Core",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "none",
+    "label": "Hands do not meet",
+    "region": "wrists"
+   },
+   {
+    "id": "sag",
+    "label": "Hips sag",
+    "region": "hips"
+   },
+   {
+    "id": "pike",
+    "label": "Hips are too high",
+    "region": "hips"
+   }
+  ],
+  "frames": 113,
+  "fps": 30,
+  "set": "holds and tempo"
+ },
+ {
+  "id": "deep-squat-hold",
+  "name": "Deep Squat Hold",
+  "muscles": [
+   {
+    "name": "Adductors",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.7
+   },
+   {
+    "name": "Quads",
+    "share": 0.6
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "heels",
+    "label": "Heels come up",
+    "region": "feet"
+   },
+   {
+    "id": "knees",
+    "label": "Knees fall in",
+    "region": "knees"
+   },
+   {
+    "id": "round",
+    "label": "Back rounds",
+    "region": "back"
+   }
+  ],
+  "frames": 300,
+  "fps": 30,
+  "set": "holds and tempo"
+ },
+ {
+  "id": "density-hang",
+  "name": "Density Hang",
+  "muscles": [
+   {
+    "name": "Forearms",
+    "share": 1.0
+   },
+   {
+    "name": "Lats",
+    "share": 0.5
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.4
+   },
+   {
+    "name": "Core",
+    "share": 0.2
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "straight",
+    "label": "Elbows are straight",
+    "region": "elbows"
+   },
+   {
+    "id": "shoulders",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   },
+   {
+    "id": "grip",
+    "label": "The grip opens",
+    "region": "wrists"
+   }
+  ],
+  "frames": 390,
+  "fps": 30,
+  "set": "holds and tempo"
+ },
+ {
+  "id": "hanging-leg-raise-to-l-sit",
+  "name": "Hanging Leg Raise to L-Sit",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.9
+   },
+   {
+    "name": "Forearms",
+    "share": 0.4
+   },
+   {
+    "name": "Quads",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Legs stay too low",
+    "region": "hips"
+   },
+   {
+    "id": "knees",
+    "label": "Knees bend",
+    "region": "knees"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 240,
+  "fps": 30,
+  "set": "holds and tempo"
+ },
+ {
+  "id": "hip-flexor-stretch",
+  "name": "Hip Flexor Stretch",
+  "muscles": [
+   {
+    "name": "Hip Flexors",
+    "share": 1.0
+   },
+   {
+    "name": "Quads",
+    "share": 0.7
+   },
+   {
+    "name": "Glutes",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "arch",
+    "label": "Lower back arches, the pelvis is not tucked",
+    "region": "back"
+   },
+   {
+    "id": "lean",
+    "label": "Chest leans forward",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "Hips stay too far back",
+    "region": "hips"
+   }
+  ],
+  "frames": 300,
+  "fps": 30,
+  "set": "holds and tempo"
+ },
+ {
+  "id": "knees-to-elbows",
+  "name": "Knees to Elbows",
+  "muscles": [
+   {
+    "name": "Core",
+    "share": 1.0
+   },
+   {
+    "name": "Hip Flexors",
+    "share": 0.9
+   },
+   {
+    "name": "Lats",
+    "share": 0.7
+   },
+   {
+    "name": "Forearms",
+    "share": 0.5
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Knees stay far from the elbows",
+    "region": "knees"
+   },
+   {
+    "id": "sink",
+    "label": "Upper body drops",
+    "region": "back"
+   },
+   {
+    "id": "straight",
+    "label": "Knees stay straight",
+    "region": "knees"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "holds and tempo"
+ },
+ {
+  "id": "tempo-pull-up",
+  "name": "Tempo Pull-Up",
+  "muscles": [
+   {
+    "name": "Lats",
+    "share": 1.0
+   },
+   {
+    "name": "Biceps",
+    "share": 0.8
+   },
+   {
+    "name": "Upper Back",
+    "share": 0.6
+   },
+   {
+    "name": "Rear Delts",
+    "share": 0.4
+   },
+   {
+    "name": "Forearms",
+    "share": 0.4
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "half",
+    "label": "Chin stays below the bar",
+    "region": "elbows"
+   },
+   {
+    "id": "swing",
+    "label": "Body swings",
+    "region": "hips"
+   },
+   {
+    "id": "shrug",
+    "label": "Shoulders creep up to the ears",
+    "region": "shoulders"
+   }
+  ],
+  "frames": 360,
+  "fps": 30,
+  "set": "holds and tempo"
  }
 ]

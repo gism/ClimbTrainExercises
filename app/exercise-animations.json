@@ -4176,24 +4176,24 @@
    "groupOrder": 12,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Normal speed, not slow tempo.",
+   "note": "Shown as 4 seconds up, 2 seconds at the top and 4 seconds down. Use the times of your session.",
    "animations": [
     {
-     "clip": "pull-ups",
+     "clip": "tempo-pull-up",
      "muscles": [
       {
        "name": "Lats",
        "share": 1.0
       },
       {
-       "name": "Upper Back",
+       "name": "Biceps",
        "share": 0.8
       },
       {
-       "name": "Biceps",
-       "share": 0.7
+       "name": "Upper Back",
+       "share": 0.6
       },
       {
        "name": "Rear Delts",
@@ -4201,11 +4201,7 @@
       },
       {
        "name": "Forearms",
-       "share": 0.5
-      },
-      {
-       "name": "Traps",
-       "share": 0.3
+       "share": 0.4
       }
      ],
      "mistakes": [
@@ -4215,14 +4211,14 @@
        "region": "elbows"
       },
       {
-       "id": "kick",
-       "label": "Legs kick to help",
+       "id": "swing",
+       "label": "Body swings",
        "region": "hips"
       },
       {
-       "id": "neck",
-       "label": "Chin reaches for the bar",
-       "region": "neck"
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
       }
      ]
     }
@@ -9468,12 +9464,12 @@
    "groupOrder": 1,
    "level": 2,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Knees do not reach the elbows.",
+   "note": "",
    "animations": [
     {
-     "clip": "hanging-knee-raises",
+     "clip": "knees-to-elbows",
      "muscles": [
       {
        "name": "Core",
@@ -9481,23 +9477,32 @@
       },
       {
        "name": "Hip Flexors",
-       "share": 0.8
+       "share": 0.9
+      },
+      {
+       "name": "Lats",
+       "share": 0.7
       },
       {
        "name": "Forearms",
-       "share": 0.3
+       "share": 0.5
       }
      ],
      "mistakes": [
       {
        "id": "half",
-       "label": "Legs lift only a little",
-       "region": "hips"
+       "label": "Knees stay far from the elbows",
+       "region": "knees"
       },
       {
-       "id": "swing",
-       "label": "Body swings",
-       "region": "torso"
+       "id": "sink",
+       "label": "Upper body drops",
+       "region": "back"
+      },
+      {
+       "id": "straight",
+       "label": "Knees stay straight",
+       "region": "knees"
       }
      ]
     }
@@ -10864,12 +10869,12 @@
    "groupOrder": 6,
    "level": 3,
    "status": "in-app",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Explosive push-up without the clap.",
+   "note": "Shown a little slower than real, so that the clap can be seen.",
    "animations": [
     {
-     "clip": "plyometric-push-up-test",
+     "clip": "clap-push-up",
      "muscles": [
       {
        "name": "Chest",
@@ -10890,6 +10895,11 @@
      ],
      "mistakes": [
       {
+       "id": "none",
+       "label": "Hands do not meet",
+       "region": "wrists"
+      },
+      {
        "id": "sag",
        "label": "Hips sag",
        "region": "hips"
@@ -10898,11 +10908,6 @@
        "id": "pike",
        "label": "Hips are too high",
        "region": "hips"
-      },
-      {
-       "id": "neck",
-       "label": "Head drops forward",
-       "region": "neck"
       }
      ]
     }
@@ -14752,12 +14757,12 @@
    "groupOrder": 4,
    "level": 2,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "No hold in the L position.",
+   "note": "",
    "animations": [
     {
-     "clip": "hanging-leg-raise",
+     "clip": "hanging-leg-raise-to-l-sit",
      "muscles": [
       {
        "name": "Core",
@@ -14769,19 +14774,28 @@
       },
       {
        "name": "Forearms",
-       "share": 0.3
+       "share": 0.4
+      },
+      {
+       "name": "Quads",
+       "share": 0.4
       }
      ],
      "mistakes": [
       {
        "id": "half",
-       "label": "Legs lift only a little",
+       "label": "Legs stay too low",
        "region": "hips"
       },
       {
-       "id": "swing",
-       "label": "Body swings",
-       "region": "torso"
+       "id": "knees",
+       "label": "Knees bend",
+       "region": "knees"
+      },
+      {
+       "id": "shrug",
+       "label": "Shoulders creep up to the ears",
+       "region": "shoulders"
       }
      ]
     }
@@ -18076,12 +18090,12 @@
    "groupOrder": 1,
    "level": 1,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Rocks in and out, not a static hold.",
+   "note": "Shown on one side. Repeat on the other side. The hold is shorter here than in the text.",
    "animations": [
     {
-     "clip": "half-kneeling-hip-flexor-rock",
+     "clip": "hip-flexor-stretch",
      "muscles": [
       {
        "name": "Hip Flexors",
@@ -18098,19 +18112,19 @@
      ],
      "mistakes": [
       {
-       "id": "slouch",
-       "label": "Upper back slouches",
+       "id": "arch",
+       "label": "Lower back arches, the pelvis is not tucked",
        "region": "back"
       },
       {
-       "id": "half",
-       "label": "Not far enough",
-       "region": "hips"
+       "id": "lean",
+       "label": "Chest leans forward",
+       "region": "torso"
       },
       {
-       "id": "tempo",
-       "label": "Rushing the reps",
-       "region": "torso"
+       "id": "half",
+       "label": "Hips stay too far back",
+       "region": "hips"
       }
      ]
     }
@@ -18332,12 +18346,12 @@
    "groupOrder": 3,
    "level": 1,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Holding a kettlebell.",
+   "note": "The hold is shorter here than in the text.",
    "animations": [
     {
-     "clip": "goblet-squat-prying-hold",
+     "clip": "deep-squat-hold",
      "muscles": [
       {
        "name": "Adductors",
@@ -18345,11 +18359,11 @@
       },
       {
        "name": "Glutes",
-       "share": 0.8
+       "share": 0.7
       },
       {
        "name": "Quads",
-       "share": 0.7
+       "share": 0.6
       },
       {
        "name": "Hip Flexors",
@@ -18358,17 +18372,17 @@
      ],
      "mistakes": [
       {
-       "id": "knees",
-       "label": "Knees cave in",
-       "region": "knees"
-      },
-      {
        "id": "heels",
-       "label": "Heels come off the floor",
+       "label": "Heels come up",
        "region": "feet"
       },
       {
-       "id": "back",
+       "id": "knees",
+       "label": "Knees fall in",
+       "region": "knees"
+      },
+      {
+       "id": "round",
        "label": "Back rounds",
        "region": "back"
       }
@@ -18895,12 +18909,12 @@
    "groupOrder": 1,
    "level": 2,
    "status": "new",
-   "animationMatch": "close",
+   "animationMatch": "exact",
    "holdFrame": null,
-   "note": "Shows the hang. The no-hang version is not shown.",
+   "note": "The hang is shorter here: hold it for 20 to 40 seconds. The second animation is the version with a no-hang device, where the feet stay on the floor.",
    "animations": [
     {
-     "clip": "hangboard-hang",
+     "clip": "density-hang",
      "muscles": [
       {
        "name": "Forearms",
@@ -18908,38 +18922,83 @@
       },
       {
        "name": "Lats",
-       "share": 0.4
+       "share": 0.5
       },
       {
        "name": "Upper Back",
-       "share": 0.3
+       "share": 0.4
+      },
+      {
+       "name": "Core",
+       "share": 0.2
       }
      ],
      "mistakes": [
       {
-       "id": "elbows",
-       "label": "Elbows bend too much",
+       "id": "straight",
+       "label": "Elbows are straight",
        "region": "elbows"
       },
       {
        "id": "shoulders",
-       "label": "Shoulders sink up to the ears",
+       "label": "Shoulders creep up to the ears",
        "region": "shoulders"
       },
       {
+       "id": "grip",
+       "label": "The grip opens",
+       "region": "wrists"
+      }
+     ]
+    },
+    {
+     "clip": "max-lift-half-crimp",
+     "muscles": [
+      {
+       "name": "Forearms",
+       "share": 1.0
+      },
+      {
+       "name": "Glutes",
+       "share": 0.6
+      },
+      {
+       "name": "Lower Back",
+       "share": 0.6
+      },
+      {
+       "name": "Quads",
+       "share": 0.5
+      },
+      {
+       "name": "Traps",
+       "share": 0.4
+      },
+      {
+       "name": "Hamstrings",
+       "share": 0.4
+      }
+     ],
+     "mistakes": [
+      {
        "id": "back",
-       "label": "Lower back arches",
+       "label": "The lower back rounds",
        "region": "back"
       },
       {
-       "id": "neck",
-       "label": "Head pokes forward",
-       "region": "neck"
+       "id": "elbows",
+       "label": "The arm bends to pull",
+       "region": "elbows"
+      },
+      {
+       "id": "torso",
+       "label": "The body leans to the side",
+       "region": "torso"
       }
      ],
      "hold": [
-      120,
-      281
+      52,
+      214
      ]
     }
    ],
