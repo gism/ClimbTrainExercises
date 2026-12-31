@@ -91,11 +91,11 @@ def grip(H, name):
     return pose, dict(turn=-yaw, roll=roll), 'finger-board', mid, -up + LIP, -(deep + FLOOR + .002 + room), -LIP + WALL, ROOF + WALL
 
 
-AHEAD = dict(male=V(.080, 0, .135), female=V(.070, 0, .125))          # at the top the block is so far out and in front of where it stood: the arm needs room in front of the hip
+AHEAD = dict(male=V(.080, 0, .04), female=V(.070, 0, .03))          # at the top the block is so far out and in front of where it stood: the arm needs room in front of the hip
 
 
 # --- the body: 81 key poses. 0 left hand has lifted, 20 it is on the block, 40 standing, 60 right hand on the block, 80 it has lifted
-STAND = dict(drop=.004, lean=0, u=(.27, -1, .08), el=(.3, 0, -1), eb=12, tw=90); LOW = dict(drop=.165, lean=50, nod=-10, u=(.34, -1, .16), el=(.3, 0, -1), eb=14, tw=95); UP = dict(STAND, lean=3, sh=(0, -.004, .030)); TIMES = [(0, 0), (.2, 1), (.4, 2), (.6, 3), (.8, 4), (1, 0)]
+STAND = dict(drop=.004, lean=0, u=(.27, -1, .08), el=(.3, 0, -1), eb=12, tw=90); LOW = dict(drop=.165, lean=50, nod=-10, u=(.34, -1, .16), el=(.3, 0, -1), eb=14, tw=95); UP = dict(STAND, lean=10, sh=(0, -.004, .045)); TIMES = [(0, 0), (.2, 1), (.4, 2), (.6, 3), (.8, 4), (1, 0)]
 MUSCLES = 'fa g.6 lb.6 q.5 tp.4 h.4'; M = mistakes.M
 def rounds(K, w):
     for k in (K[1], K[3]): k['bend'] = 42; k['lean'] = float(k['lean']) - 8; k['nod'] = 18
@@ -112,40 +112,44 @@ def body(sex, tmp):
     J = B.body('palm-flat', sex)[0].rig.joints; return h, sec, {k: np.frombuffer(sec[k], '<f4').reshape(-1, len(J), 3, 4)[:81].astype(float) for k in h['paths']}, J
 
 
+WRIST = .070                             # the place of the hand is in the palm, the wrist is so far behind it: there the hand bends
 FLIP = np.diag([-1., -1, 1])             # the hand hangs down, the palm looks to the legs
 def lift(name, sex, base, R, H, names, sha):
     h, sec, paths, J = base; ix = J.index; _, CG = consts(sex, False); _, CP = consts(sex, True); pose, turns, mesh, mid, dy, dz, above, below = grip(H, name); fr = lambda a, n: np.stack([un(a), un(n), np.cross(un(a), un(n))], 1)
     size = h_of(sex) / 1.82; good = paths['good']; rig = B.body('palm-flat', sex)[0].rig
     sides = {'R': (1, range(40, -1, -1)), 'L': (-1, range(40, 81))}
-    long = {s: np.linalg.norm(CG[s][1] - CG[s][0]) + np.linalg.norm(CP[s][3] - CG[s][1]) for s in 'LR'}
+    wrist = {s: CP[s][3] - WRIST * un(CP[s][3] - CG[s][1]) for s in 'LR'}; behind = {s: CP[s][2].T @ (wrist[s] - CP[s][3]) for s in 'LR'}          # in the body at rest, and from the hand
+    turned = {s: FLIP @ Rn.from_euler('y', g * turns.get('turn', 0), degrees=True).as_matrix() @ G.rx(turns.get('tilt', 0)) @ G.rz(-g * turns.get('roll', 0)) for s, (g, _) in sides.items()}
+    long = {s: np.linalg.norm(CG[s][1] - CG[s][0]) + np.linalg.norm(wrist[s] - CG[s][1]) for s in 'LR'}
     skin = rig.pose(good[40]); z_leg = lambda y0, y1: skin[(skin[:, 1] > y0) & (skin[:, 1] < y1) & (abs(skin[:, 0]) < .10) & (skin[:, 2] > -.05), 2].max()
     def straight(m, s, W, share):          # the height of the hand with a straight arm
-        p = ap(m[ix('upper' + s)], CG[s][0]); return p[1] - np.sqrt(max((long[s] * share) ** 2 - (W[0] - p[0]) ** 2 - (W[2] - p[2]) ** 2, 0))
+        p = ap(m[ix('upper' + s)], CG[s][0]) - turned[s] @ behind[s]; return p[1] - np.sqrt(max((long[s] * share) ** 2 - (W[0] - p[0]) ** 2 - (W[2] - p[2]) ** 2, 0))
     # the hand goes straight up in front of the legs, the block nearly touches them
+    aside = .022 if sex == 'male' and name in ('front-two', 'wide-pinch') else 0          # these two hands sit closer to the middle
     y = straight(good[0], 'R', V(0, 0, .15), .997); back = {'finger-board': FLOOR - BACK, 'sloper-block': -.048, 'pinch-block-wide': -WIDE / 2, 'pinch-block-narrow': -NARROW / 2}[mesh]; zb = z_leg(y + dy - below, y + dy + above) + .010 - back; zh = zb - dz; at = {s: V(-g * mid, 0, zh) for s, (g, _) in sides.items()}; floor = straight(good[20], 'R', at['R'], .997)
     tracks = {}; result = {}
     for path, Ms in paths.items():
         out = np.zeros((81, len(names), 3, 4)); out[:, :19] = Ms; move = np.zeros((81, 3))
         for s, (g, seq) in sides.items():
-            S0, E0 = CG[s][:2]; Op, Rp = CP[s][3], CP[s][2]; axis = un(Op - E0); last = None; local = Rn.from_euler('y', g * turns.get('turn', 0), degrees=True).as_matrix() @ G.rx(turns.get('tilt', 0)) @ G.rz(-g * turns.get('roll', 0)); goal = FLIP @ local
+            S0, E0 = CG[s][:2]; Op, Rp = CP[s][3], CP[s][2]; axis = un(Op - E0); last = None; goal = turned[s]
             seq = list(seq); rest = [i for i in range(81) if i not in seq]
             for i in seq + rest:
-                m = Ms[i]; U, F, K = (m[ix(n + s)] for n in ('upper', 'fore0', 'grip')); S, E, W0 = ap(U, S0), ap(U, E0), K[:, 3]; l1, l2 = np.linalg.norm(E0 - S0), np.linalg.norm(Op - E0); step = abs(i - 40) / 20 if i in seq else 0.
-                W = at[s] + (AHEAD[sex] * V(g, 0, 1) + V(0, 0, .03 if mesh.startswith('pinch') else 0)) * ss(step - 1); short = .997 if path != 'elbows' else .997 - .13 * ss(step - 1)
+                m = Ms[i]; U, F, K = (m[ix(n + s)] for n in ('upper', 'fore0', 'grip')); S, E, W0 = ap(U, S0), ap(U, E0), K[:, 3]; C0 = K[:, :3] @ behind[s] + W0; l1, l2 = np.linalg.norm(E0 - S0), np.linalg.norm(wrist[s] - E0); step = abs(i - 40) / 20 if i in seq else 0.
+                W = at[s] + (AHEAD[sex] * V(g, 0, 1) + V(g * aside, 0, 0) + V(0, 0, .06 if mesh.startswith('pinch') else 0)) * ss(step - 1); short = .997 if path != 'elbows' else .997 - .13 * ss(step - 1)
                 own = straight(m, s, W, short); low = straight(Ms[20 if s == 'R' else 60], s, W, .997); W[1] = own + (floor - low) * (1 - ss(step - 1)) if step >= 1 else floor
                 if step >= 1: move[i] = W - V(at[s][0], floor, at[s][2])
                 f = ss(step / .72); slide = 1 - ss((step - .66) / .30)          # first in front of the block, then into it
                 W = W + V(0, -.004, .075) * slide; new = W0 * (1 - f) + W * f + V(g * .05, 0, .13) * np.sin(np.pi * np.clip(step / .80, 0, 1)) ** 2 * (1 - .3 * f); R0 = Rn.from_matrix(np.stack([K[:, :3], goal])); Gk = K[:, :3] if f == 0 else G.Slerp([0, 1], R0)([f]).as_matrix()[0]
-                v = new - S; d = min(np.linalg.norm(v), (l1 + l2) * .9995); a = un(v); pole = E - S; pole = un(pole - (pole @ a) * a) * (1 - f) + V(g * .75, 0, -.65) * f; pole = un(pole - (pole @ a) * a); ca = (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d); E2 = S + a * l1 * ca + pole * l1 * np.sqrt(max(0, 1 - ca * ca)); W2 = S + a * d
-                n0, n = np.cross(E - S, W0 - E), np.cross(E2 - S, W2 - E2); RU = fr(E2 - S, n) @ fr(E - S, n0).T @ U[:, :3]; RF = fr(W2 - E2, n) @ fr(W0 - E, n0).T @ F[:, :3]
+                off = Gk @ behind[s]; v = new + off - S; d = min(np.linalg.norm(v), (l1 + l2) * .9995); a = un(v); pole = E - S; pole = un(pole - (pole @ a) * a) * (1 - f) + V(g * .75, 0, -.65) * f; pole = un(pole - (pole @ a) * a); ca = (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d); E2 = S + a * l1 * ca + pole * l1 * np.sqrt(max(0, 1 - ca * ca)); W2 = S + a * d
+                n0, n = np.cross(E - S, C0 - E), np.cross(E2 - S, W2 - E2); RU = fr(E2 - S, n) @ fr(E - S, n0).T @ U[:, :3]; RF = fr(W2 - E2, n) @ fr(C0 - E, n0).T @ F[:, :3]
                 q = Rn.from_matrix(RF.T @ Gk @ Rp.T).as_quat(); tw = 2 * np.arctan2(q[:3] @ axis, q[3])
                 if last is None or i == rest[0]: last = Rn.from_matrix(m[ix('fore0' + s)][:, :3].T @ m[ix('fore2' + s)][:, :3]).as_rotvec() @ axis / .84
                 tw += 2 * np.pi * np.round((last - tw) / (2 * np.pi)); last = tw; out[i, ix('upper' + s)] = np.c_[RU, S - RU @ S0]
                 for c, w in enumerate((0, .42, .84)): r = RF @ Rn.from_rotvec(axis * tw * w).as_matrix(); out[i, ix(f'fore{c}{s}')] = np.c_[r, E2 - r @ E0]
-                hnd = np.c_[Gk, W2]; out[i, ix('grip' + s)] = hnd; T = H.turns(G.between(G.REST, pose, ss((step - .30) / .40)))
+                hnd = np.c_[Gk, W2 - off]; out[i, ix('grip' + s)] = hnd; T = H.turns(G.between(G.REST, pose, ss((step - .30) / .40)))
                 if s == 'R': T = T * np.array([[1, -1, -1, -1], [-1, 1, 1, 1], [-1, 1, 1, 1]])
                 for k, nme in enumerate(G.FINGER): out[i, names.index(nme + s)] = G.mul(hnd, T[k])
-                if path == 'good' and i in (0, 20, 80): print(f"      {s} {i}: elbow {np.degrees(np.arccos(un(S - E2) @ un(W2 - E2))):.0f} twist {np.degrees(tw):.0f} hand {W2.round(3).tolist()} short {1000 * np.linalg.norm(W2 - new):.0f} mm")
+                if path == 'good' and i in (0, 20, 80): print(f"      {s} {i}: elbow {np.degrees(np.arccos(un(S - E2) @ un(W2 - E2))):.0f} twist {np.degrees(tw):.0f} bend {np.degrees(np.arccos(np.clip(un(W2 - E2) @ un(-off), -1, 1))):.0f} hand {(W2 - off).round(3).tolist()} short {1000 * np.linalg.norm(W2 - off - new):.0f} mm")
         result[path] = out; tracks[path] = move
     By = floor + dy; bottom = By - below; flip = [0, 0, 1, 0] if mesh in ('finger-board', 'sloper-block') else [1, 0, 0, 0]          # the pinch blocks are the same both ways round
     ring = bottom - .070; rods = [[0, .022, .022, IRON, (0, .09, zb), (0, ring, zb)]]
