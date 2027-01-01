@@ -4,13 +4,13 @@ window.startPage = async ({ loadExercises, createPlayer, show, showMistake, setB
   const el = (tag, text, className) => { const n = document.createElement(tag); if (text != null) n.textContent = text; if (className) n.className = className; return n }
   // The animation shows another grip or equipment, or only a related exercise: somebody has to review it.
   const review = (e) => e.animations.length > 0 && (e.animationMatch === 'close' || e.animationMatch === 'related')
-  // One row per filter. `short` is the flag shown next to every exercise in the list.
+  // One row per filter. `short` is the flag shown next to every exercise in the list, `mark` the one shown only where it applies.
   const FILTERS = [
     { id: 'video', label: 'Video available', short: 'Video', test: (e) => Boolean(e.videoId) },
     { id: 'animation', label: 'Animation available', short: '3D', test: (e) => e.animations.length > 0 },
     { id: 'review', label: 'Animation to review (3D?)', test: review },
-    { id: 'app', label: 'Already in the app', test: (e) => Boolean(e._id) },
-    { id: 'marc', label: 'Marc proposal', test: (e) => e.sources.includes('marc') },
+    { id: 'app', label: 'Already in the app', mark: 'App', test: (e) => Boolean(e._id) },
+    { id: 'marc', label: 'Marc proposal', mark: 'Marc', test: (e) => e.sources.includes('marc') },
     { id: 'talktofit', label: 'TalktoFit library', test: (e) => e.sources.includes('talktofit') },
     { id: 'climbing', label: 'New climbing proposal', test: (e) => e.sources.includes('climbing') },
   ]
@@ -70,6 +70,7 @@ window.startPage = async ({ loadExercises, createPlayer, show, showMistake, setB
       const box = el('div', null, 'in'); $('list').append(box)
       for (const e of m) {
         const b = el('button', null, 'ex'); b.type = 'button'; b.dataset.key = 'e:' + e.group + e.displayName; b.append(el('span', e.displayName))
+        for (const f of FILTERS) if (f.mark && f.test(e)) { const n = el('span', f.mark, 'flag ' + f.id); n.title = f.label; b.append(n) }
         for (const f of FILTERS) if (f.short) { if (f.id === 'animation' && review(e)) { b.append(toReview('3D?')); continue } const yes = f.test(e); b.append(flag(yes, f.short, `${f.label}: ${yes ? 'yes' : 'no'}`)) }
         b.setAttribute('aria-current', e === now); b.onclick = () => { which = 0; open(e) }; box.append(b)
       }
